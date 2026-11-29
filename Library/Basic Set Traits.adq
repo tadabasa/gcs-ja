@@ -856,14 +856,14 @@
 						},
 						{
 							"id": "mi_QyUGGaRxUnLB-I",
-							"name": "気絶 (Unconsciousness)",
+							"name": "意識不明 (Unconsciousness)",
 							"reference": "B429",
 							"cost_adj": "200%",
 							"disabled": true
 						},
 						{
 							"id": "m92wct_niZWgHViHK",
-							"name": "副次の気絶 (Secondary Unconsciousness)",
+							"name": "副次の意識不明 (Secondary Unconsciousness)",
 							"reference": "B429",
 							"cost_adj": "40%",
 							"disabled": true
@@ -973,7 +973,7 @@
 						},
 						{
 							"id": "mJ1Ycao7WUVHu1AM6",
-							"name": "ひどい痛み (Terrible Pain)",
+							"name": "大激痛 (Terrible Pain)",
 							"reference": "B428",
 							"local_notes": "すべてのDX・IQ・技能・自制判定に-6",
 							"cost_adj": "60%",
@@ -981,7 +981,7 @@
 						},
 						{
 							"id": "mSlHrX9HNeS0rupjU",
-							"name": "副次のひどい痛み (Secondary Terrible Pain)",
+							"name": "副次の大激痛 (Secondary Terrible Pain)",
 							"reference": "B428",
 							"local_notes": "すべてのDX・IQ・技能・自制判定に-6",
 							"cost_adj": "12%",
@@ -5039,7 +5039,7 @@
 		},
 		{
 			"id": "tXJ60phAKJZOz3Pv5",
-			"name": "強迫行動 (@行動@) (Compulsive Behaviour)",
+			"name": "強迫行為 (@行動@) (Compulsive Behaviour)",
 			"reference": "B128",
 			"tags": [
 				"Disadvantage",
@@ -12342,7 +12342,7 @@
 			"modifiers": [
 				{
 					"id": "mGNK9-KVdILSggamo",
-					"name": "精密な操作器官なし (No Fine Manipulators)",
+					"name": "手がない (No Fine Manipulators)",
 					"cost_adj": "-40%",
 					"disabled": true
 				}
@@ -12550,7 +12550,7 @@
 			"modifiers": [
 				{
 					"id": "mCA2V9-fl20NO8UjK",
-					"name": "精密な操作器官なし (No Fine Manipulators)",
+					"name": "手がない (No Fine Manipulators)",
 					"reference": "B15",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -21461,7 +21461,7 @@
 			"modifiers": [
 				{
 					"id": "mMnp4uuhgolnkH4TO",
-					"name": "精密な操作器官なし (No Fine Manipulators)",
+					"name": "手がない (No Fine Manipulators)",
 					"reference": "B15",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -28802,7 +28802,7 @@
 		},
 		{
 			"id": "tYdqy1uPSGI8VqvLV",
-			"name": "自尊心が強い (Selfish)",
+			"name": "尊大 (Selfish)",
 			"reference": "B153",
 			"local_notes": "はっきりした社会的な侮辱や「無視」を受けるたびに自制判定を行う。失敗すれば、短気であるかのように、その相手に食ってかかる。",
 			"tags": [
@@ -30309,7 +30309,7 @@
 		},
 		{
 			"id": "tzEXfvFpH9GIhQHJd",
-			"name": "感染症 (Social Disease)",
+			"name": "社会病 (Social Disease)",
 			"reference": "B155",
 			"local_notes": "それを知る者は、あなたの誘惑に自動的に抵抗する",
 			"tags": [
@@ -31005,7 +31005,7 @@
 		},
 		{
 			"id": "trz9QJbCgpzx7SYZt",
-			"name": "気持ち悪いものが嫌い (Squeamish)",
+			"name": "グロが嫌い (Squeamish)",
 			"reference": "B156",
 			"tags": [
 				"Disadvantage",
@@ -31197,7 +31197,7 @@
 			"modifiers": [
 				{
 					"id": "mrwY7GUU_azOnL6Um",
-					"name": "精密な操作器官なし (No Fine Manipulators)",
+					"name": "手がない (No Fine Manipulators)",
 					"cost_adj": "-40%",
 					"disabled": true
 				},
@@ -31708,7 +31708,7 @@
 		},
 		{
 			"id": "t1iVqO3Y2rUkguVzt",
-			"name": "超常的な特性 (Supernatural Features)",
+			"name": "面妖 (Supernatural Features)",
 			"reference": "B157",
 			"tags": [
 				"Disadvantage",

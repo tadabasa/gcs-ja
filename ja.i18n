@@ -2068,7 +2068,7 @@ k:"Base Value"
 v:"基本価格"
 
 k:"Basic Damage"
-v:"基本ダメージ"
+v:"基本致傷力"
 
 k:"Basic Lift"
 v:"荷重基本値 (BL)"
@@ -2848,7 +2848,7 @@ k:"Cut"
 v:"切り取り"
 
 k:"Damage"
-v:"ダメージ"
+v:"威力"
 
 k:"damage"
 v:"ダメージ"
@@ -2887,7 +2887,7 @@ k:"damage type, e.g. cr"
 v:"攻撃型、例: cr"
 
 k:"Damage:"
-v:"ダメージ:"
+v:"威力:"
 
 k:"Dark"
 v:"暗い"

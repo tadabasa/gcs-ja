@@ -1932,7 +1932,7 @@
 				},
 				{
 					"id": "mq6kg6TTUqUu4QCtX",
-					"name": "一度オンにしたら維持 (Once On, Stays On)",
+					"name": "形態維持 (Once On, Stays On)",
 					"reference": "P75",
 					"cost_adj": "50%",
 					"affects": "base_only",
@@ -1956,7 +1956,7 @@
 				},
 				{
 					"id": "mp7YPYBQH0LtrfqCU",
-					"name": "余分に時間がかかる (Takes Extra Time)",
+					"name": "準備時間増加 (Takes Extra Time)",
 					"reference": "B115",
 					"cost_adj": "-10%",
 					"affects": "base_only",
@@ -2875,7 +2875,7 @@
 			"modifiers": [
 				{
 					"id": "m3x6s9NHaBBEpMTwt",
-					"name": "緩和要因 (Mitigator)",
+					"name": "緩和条件 (Mitigator)",
 					"local_notes": "眼鏡",
 					"cost_adj": "-60%",
 					"disabled": true
@@ -2910,7 +2910,7 @@
 			"modifiers": [
 				{
 					"id": "mchsjBy56rzneoikt",
-					"name": "緩和要因 (Mitigator)",
+					"name": "緩和条件 (Mitigator)",
 					"local_notes": "眼鏡",
 					"cost_adj": "-60%",
 					"disabled": true
@@ -3889,7 +3889,7 @@
 				},
 				{
 					"id": "menSYGPyAQfxhfp3g",
-					"name": "常時オン (Always On)",
+					"name": "常時起動 (Always On)",
 					"reference": "B41",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -4382,7 +4382,7 @@
 			"modifiers": [
 				{
 					"id": "magikdsavk9LYG0kK",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "B43",
 					"local_notes": "@一般的な素材@",
 					"cost_adj": "-40%",
@@ -4390,7 +4390,7 @@
 				},
 				{
 					"id": "mRyqUqrgfAjhaVT4H",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "B43",
 					"local_notes": "@珍しい素材@",
 					"cost_adj": "-60%",
@@ -4398,7 +4398,7 @@
 				},
 				{
 					"id": "mnRJvVPaMQlk-C26e",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "B43",
 					"local_notes": "@途方もない素材@",
 					"cost_adj": "-80%",
@@ -4413,7 +4413,7 @@
 				},
 				{
 					"id": "mSE8tjf31sW8PaTqB",
-					"name": "低重力が必要 (Requires Low Gravity)",
+					"name": "要低重力 (Requires Low Gravity)",
 					"reference": "P45",
 					"cost_adj": "-5%",
 					"levels": 1,
@@ -6010,7 +6010,7 @@
 						},
 						{
 							"id": "mKZQfoJhVcaw04aPy",
-							"name": "フォースフィールド (Force Field)",
+							"name": "力場状 (Force Field)",
 							"reference": "B47",
 							"cost_adj": "20%",
 							"disabled": true
@@ -8675,7 +8675,7 @@
 				},
 				{
 					"id": "mQ9k53eHlycoo488S",
-					"name": "全力 (All-Out)",
+					"name": "要全力 (All-Out)",
 					"reference": "P49",
 					"cost_adj": "-20%",
 					"disabled": true
@@ -9518,7 +9518,7 @@
 				},
 				{
 					"id": "mmj9HGnD_2zqmB5hM",
-					"name": "属性付き (Aspected)",
+					"name": "分野限定 (Aspected)",
 					"reference": "B66",
 					"local_notes": "@属性@",
 					"cost_adj": "-20%",
@@ -9540,7 +9540,7 @@
 				},
 				{
 					"id": "m-pdnEt9Bqj6y2sD8",
-					"name": "ゲーム内時間 (Game Time)",
+					"name": "劇中時間換算 (Game Time)",
 					"reference": "P108",
 					"local_notes": "1ゲーム日あたりの使用回数は、実時間1時間あたりの最大使用回数に等しい",
 					"disabled": true
@@ -13063,14 +13063,14 @@
 				},
 				{
 					"id": "mZh0q7gwdZQ8XGqpy",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "mdsa7cv0wwCGM6kyk",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -13775,14 +13775,14 @@
 				},
 				{
 					"id": "mgDRwbNdFzwKAHRzQ",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "mQuTJ4wHQ_13rIYAc",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -13865,7 +13865,7 @@
 				},
 				{
 					"id": "mNMY_5ostS6hVfsmY",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -14373,14 +14373,14 @@
 				},
 				{
 					"id": "mDtE2va-9Yq9B4vpE",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "mxmzb7ick0d4kJK7O",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -14463,7 +14463,7 @@
 				},
 				{
 					"id": "m3D5NG3GlNuRgAXV0",
-					"name": "ノックバックなし (No Knockback)",
+					"name": "突き飛ばしなし (No Knockback)",
 					"reference": "B111",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -14477,14 +14477,14 @@
 				},
 				{
 					"id": "m1jVErD-Qc045L_y7",
-					"name": "ノックバック2倍 (Double Knockback)",
+					"name": "突き飛ばし2倍 (Double Knockback)",
 					"reference": "B104",
 					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mhwF4pWq9Pgc_BhIQ",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -15000,14 +15000,14 @@
 				},
 				{
 					"id": "mh_aDjgP3BDHfNQ8N",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "m9SxKR3YR_iMq5pZ_",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -15090,7 +15090,7 @@
 				},
 				{
 					"id": "meYVq2LPM5N35C_rc",
-					"name": "ノックバックなし (No Knockback)",
+					"name": "突き飛ばしなし (No Knockback)",
 					"reference": "B111",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -15104,7 +15104,7 @@
 				},
 				{
 					"id": "m-s4290p-gfquWtOk",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -15718,14 +15718,14 @@
 				},
 				{
 					"id": "meLUrJbZ7DsJS6_SN",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "mh3NLnZMGPujX9cw3",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -15848,7 +15848,7 @@
 				},
 				{
 					"id": "mo39P6_NV_LvkUYmn",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -16363,14 +16363,14 @@
 				},
 				{
 					"id": "mElw-ZLI05t3Blc0R",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "m1OQB-0deQEJCFzfF",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -16460,7 +16460,7 @@
 				},
 				{
 					"id": "mmH-1pLqnsSc1KH2M",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -16982,14 +16982,14 @@
 				},
 				{
 					"id": "mLiPtgQl8qigXBe36",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "mgO7MkXhXMHwDudgX",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -17072,7 +17072,7 @@
 				},
 				{
 					"id": "m98U7DIZuTrSAKhfr",
-					"name": "ノックバックなし (No Knockback)",
+					"name": "突き飛ばしなし (No Knockback)",
 					"reference": "B111",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -17086,7 +17086,7 @@
 				},
 				{
 					"id": "m3fE8hR2V0h_AH1vb",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -17602,14 +17602,14 @@
 				},
 				{
 					"id": "m9gtqz12Q2FYH1vA-",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "msmFWD1ASerLDzoKe",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -17699,7 +17699,7 @@
 				},
 				{
 					"id": "mFznAY1vvwBSGgh9s",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -18236,14 +18236,14 @@
 				},
 				{
 					"id": "mYBAITrCIHyc-00Gv",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "m374LovXtm8se2j-v",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -18333,7 +18333,7 @@
 				},
 				{
 					"id": "mEfAnrJNL0H0vG6EM",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -18870,14 +18870,14 @@
 				},
 				{
 					"id": "mukOZKOmdsnYAadLZ",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "minvJwJQJIK4FbVzG",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -18967,7 +18967,7 @@
 				},
 				{
 					"id": "mDEAXEU4yasaTySGk",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -19603,14 +19603,14 @@
 				},
 				{
 					"id": "mTPA-WL_oW8x0FqCw",
-					"name": "副作用 (Side Effect)",
+					"name": "副次効果 (Side Effect)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
 				},
 				{
 					"id": "mI8K7QxhVr8BEiLHt",
-					"name": "症状 (Symptoms)",
+					"name": "徴候 (Symptoms)",
 					"reference": "B109",
 					"local_notes": "@効果@",
 					"disabled": true
@@ -19693,7 +19693,7 @@
 				},
 				{
 					"id": "mv2QIdD4qXM6gMhUu",
-					"name": "焼夷 (Incendiary)",
+					"name": "着火 (Incendiary)",
 					"reference": "B104",
 					"cost_adj": "10%",
 					"disabled": true
@@ -20267,14 +20267,14 @@
 				},
 				{
 					"id": "myVKQ7b36VdqxjVGC",
-					"name": "常時オン (Always On)",
+					"name": "常時起動 (Always On)",
 					"reference": "B63",
 					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mezQRzr7VTsc3sPXf",
-					"name": "通常はオン (Usually On)",
+					"name": "ほぼ常時起動 (Usually On)",
 					"reference": "B63",
 					"local_notes": "実体化にはFP 1/秒かかる",
 					"cost_adj": "-40%",
@@ -20510,7 +20510,7 @@
 				},
 				{
 					"id": "mmDRFNiSG6SuC5nvM",
-					"name": "通常はオン (Usually On)",
+					"name": "ほぼ常時起動 (Usually On)",
 					"reference": "B63",
 					"local_notes": "可視化にはFP 1/秒かかる",
 					"cost_adj": "5%",
@@ -20525,7 +20525,7 @@
 				},
 				{
 					"id": "mWdcMsSnpza9OleSa",
-					"name": "実体のみ (Substantial Only)",
+					"name": "実体にのみ (Substantial Only)",
 					"reference": "B63",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -22056,7 +22056,7 @@
 				},
 				{
 					"id": "mT27ehQerBrXmQbYl",
-					"name": "属性付き (Aspected)",
+					"name": "分野限定 (Aspected)",
 					"reference": "B66",
 					"local_notes": "@属性@",
 					"cost_adj": "-20%",
@@ -22078,7 +22078,7 @@
 				},
 				{
 					"id": "mhpGReLpFgqzLkyww",
-					"name": "ゲーム内時間 (Game Time)",
+					"name": "劇中時間換算 (Game Time)",
 					"reference": "P108",
 					"local_notes": "1ゲーム日あたりの使用回数は、実時間1時間あたりの最大使用回数に等しい",
 					"disabled": true
@@ -22481,7 +22481,7 @@
 			"modifiers": [
 				{
 					"id": "mNjHkrSqURDgbSpJ1",
-					"name": "範囲効果 (Area Effect)",
+					"name": "範囲に効果 (Area Effect)",
 					"reference": "B67",
 					"cost_adj": "50%",
 					"levels": 1,
@@ -22523,7 +22523,7 @@
 			"modifiers": [
 				{
 					"id": "moml6WVmE3aSRUzEF",
-					"name": "範囲効果 (Area Effect)",
+					"name": "範囲に効果 (Area Effect)",
 					"reference": "B68",
 					"cost_adj": "50%",
 					"levels": 1,
@@ -23248,7 +23248,7 @@
 				},
 				{
 					"id": "m5lPpbqdseunRPLtw",
-					"name": "常時オン (Always On)",
+					"name": "常時起動 (Always On)",
 					"reference": "PSI15",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -25573,7 +25573,7 @@
 				},
 				{
 					"id": "mbh3sIvQd50YbMNiy",
-					"name": "遠隔 (Ranged)",
+					"name": "離れた地点に効果 (Ranged)",
 					"reference": "B72",
 					"cost_adj": "50%",
 					"disabled": true
@@ -25587,7 +25587,7 @@
 				},
 				{
 					"id": "mKiGAYCiFzMVHDncE",
-					"name": "常時オン (Always On)",
+					"name": "常時起動 (Always On)",
 					"reference": "B72",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -26275,7 +26275,7 @@
 				},
 				{
 					"id": "mPhcnGGAW2EfxudMb",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "B74",
 					"local_notes": "@一般的な物質: レンガ、金属、木など@",
 					"cost_adj": "-40%",
@@ -26286,7 +26286,7 @@
 				},
 				{
 					"id": "mDWpQc14R-p5S8i_x",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "B74",
 					"local_notes": "@珍しい物質: 氷、アドベなど@",
 					"cost_adj": "-60%",
@@ -26297,7 +26297,7 @@
 				},
 				{
 					"id": "m5r8rs0QH8TOXhcDq",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "B74",
 					"local_notes": "@途方もない物質: チョコレート、絹など@",
 					"cost_adj": "-80%",
@@ -28226,7 +28226,7 @@
 				},
 				{
 					"id": "mr4peDqlXIMykY2b9",
-					"name": "属性付き (Aspected)",
+					"name": "分野限定 (Aspected)",
 					"reference": "B66",
 					"local_notes": "@属性@",
 					"cost_adj": "-20%",
@@ -28248,7 +28248,7 @@
 				},
 				{
 					"id": "mkXAjmLlsYArLa-IN",
-					"name": "ゲーム内時間 (Game Time)",
+					"name": "劇中時間換算 (Game Time)",
 					"reference": "P108",
 					"local_notes": "1ゲーム日あたりの使用回数は、実時間1時間あたりの最大使用回数に等しい",
 					"disabled": true
@@ -28963,7 +28963,7 @@
 				},
 				{
 					"id": "m1jM4iiI8x_bPodXf",
-					"name": "ゲーム内時間 (Game Time)",
+					"name": "劇中時間換算 (Game Time)",
 					"reference": "P108",
 					"local_notes": "1ゲーム週あたりの使用回数は、1セッションあたりの最大使用回数に等しい",
 					"disabled": true
@@ -29586,7 +29586,7 @@
 			"modifiers": [
 				{
 					"id": "m8-VKyFPNCHP3pDKL",
-					"name": "他者に効く (Affects Others)",
+					"name": "他人に影響 (Affects Others)",
 					"reference": "B85",
 					"local_notes": "他に1人",
 					"cost_adj": "50%",
@@ -29594,7 +29594,7 @@
 				},
 				{
 					"id": "mVAB_zJ-WV6v6jYc4",
-					"name": "他者に効く (Affects Others)",
+					"name": "他人に影響 (Affects Others)",
 					"reference": "B85",
 					"local_notes": "他に2人",
 					"cost_adj": "100%",
@@ -29602,7 +29602,7 @@
 				},
 				{
 					"id": "mFZcsXj8O61_SfflG",
-					"name": "他者に効く (Affects Others)",
+					"name": "他人に影響 (Affects Others)",
 					"reference": "B85",
 					"local_notes": "他に3人",
 					"cost_adj": "150%",
@@ -29610,7 +29610,7 @@
 				},
 				{
 					"id": "mFqgQYbUqs28MwRvO",
-					"name": "他者に効く (Affects Others)",
+					"name": "他人に影響 (Affects Others)",
 					"reference": "B85",
 					"local_notes": "他に4人",
 					"cost_adj": "200%",
@@ -31042,7 +31042,7 @@
 			"modifiers": [
 				{
 					"id": "mA9-GjGOwIZY_jLLh",
-					"name": "範囲効果 (Area Effect)",
+					"name": "範囲に効果 (Area Effect)",
 					"reference": "B78",
 					"cost_adj": "50%",
 					"levels": 1,
@@ -31509,7 +31509,7 @@
 			"modifiers": [
 				{
 					"id": "mtv53UJCnkGPcBUDK",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "P79",
 					"local_notes": "@一般的な表面@",
 					"cost_adj": "-40%",
@@ -31517,7 +31517,7 @@
 				},
 				{
 					"id": "m5aJdogZDzug1ozwN",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "P79",
 					"local_notes": "鉄系金属",
 					"cost_adj": "-50%",
@@ -31525,7 +31525,7 @@
 				},
 				{
 					"id": "mLRexydXWqBTt4vuv",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "P79",
 					"local_notes": "@珍しい表面@",
 					"cost_adj": "-60%",
@@ -31533,7 +31533,7 @@
 				},
 				{
 					"id": "mxJZ5idE9V6LKHpPC",
-					"name": "低重力が必要 (Requires Low Gravity)",
+					"name": "要低重力 (Requires Low Gravity)",
 					"reference": "P79",
 					"local_notes": "@しきい値@",
 					"disabled": true
@@ -31645,7 +31645,7 @@
 			"modifiers": [
 				{
 					"id": "mKfboAG9kanhfvVdJ",
-					"name": "属性付き (Aspected)",
+					"name": "分野限定 (Aspected)",
 					"reference": "B66",
 					"local_notes": "@属性@",
 					"cost_adj": "-20%",
@@ -31681,7 +31681,7 @@
 				},
 				{
 					"id": "mS5kKngzqla1kY6oz",
-					"name": "ゲーム内時間 (Game Time)",
+					"name": "劇中時間換算 (Game Time)",
 					"reference": "P108",
 					"local_notes": "1ゲーム日あたりの使用回数は、実時間1時間あたりの最大使用回数に等しい",
 					"disabled": true
@@ -34399,7 +34399,7 @@
 			"modifiers": [
 				{
 					"id": "mSoDdEdIjHUqc4EMj",
-					"name": "常時オン (Always On)",
+					"name": "常時起動 (Always On)",
 					"reference": "B93",
 					"cost_adj": "-20%",
 					"disabled": true
@@ -35022,7 +35022,7 @@
 				},
 				{
 					"id": "md9Hr_i7vpdSrEen9",
-					"name": "引き金 (Trigger)",
+					"name": "トリガー (Trigger)",
 					"reference": "B95",
 					"local_notes": "@まれな引き金@",
 					"cost_adj": "-25%",
@@ -35030,7 +35030,7 @@
 				},
 				{
 					"id": "m6hhTAE8ate_AIoMg",
-					"name": "引き金 (Trigger)",
+					"name": "トリガー (Trigger)",
 					"reference": "B95",
 					"local_notes": "@ときどきの引き金@",
 					"cost_adj": "-15%",
@@ -35038,7 +35038,7 @@
 				},
 				{
 					"id": "m37743mapPV2aVzVv",
-					"name": "引き金 (Trigger)",
+					"name": "トリガー (Trigger)",
 					"reference": "B95",
 					"local_notes": "@一般的な引き金@",
 					"cost_adj": "-5%",
@@ -35898,7 +35898,7 @@
 			"modifiers": [
 				{
 					"id": "mxyYZecFRoopl6poQ",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "P87",
 					"local_notes": "@物質@",
 					"cost_adj": "-40%",
@@ -35960,7 +35960,7 @@
 			"modifiers": [
 				{
 					"id": "m5WRWHS_01UPcqk_N",
-					"name": "特定 (Specific)",
+					"name": "素材特定 (Specific)",
 					"reference": "P88",
 					"local_notes": "水",
 					"cost_adj": "-10%",
@@ -36403,7 +36403,7 @@
 				},
 				{
 					"id": "mOoDNBjOZdM7KC3cy",
-					"name": "可変 (Variable)",
+					"name": "手加減可能 (Variable)",
 					"reference": "B161",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -36627,7 +36627,7 @@
 				},
 				{
 					"id": "m_YHXotgeOwpQ6eZG",
-					"name": "緊急時のみ (Emergencies Only)",
+					"name": "非常時のみ (Emergencies Only)",
 					"reference": "B100",
 					"cost_adj": "-30%",
 					"disabled": true
@@ -36663,7 +36663,7 @@
 				},
 				{
 					"id": "mlTDPKZ4sC-AeKIzM",
-					"name": "ゲーム内時間 (Game Time)",
+					"name": "劇中時間換算 (Game Time)",
 					"reference": "P108",
 					"local_notes": "1ゲーム週あたりの使用回数は、1セッションあたりの最大使用回数に等しい",
 					"disabled": true

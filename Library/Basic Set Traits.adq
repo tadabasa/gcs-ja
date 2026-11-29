@@ -98,7 +98,7 @@
 		},
 		{
 			"id": "trPM4mpwMJnj-tqdg",
-			"name": "@精神的くせ@",
+			"name": "@精神的癖@",
 			"reference": "B162, PU6:17",
 			"reference_highlight": "Mental Quirks",
 			"tags": [
@@ -112,7 +112,7 @@
 		},
 		{
 			"id": "tHv97hIejdmH2l3xH",
-			"name": "@肉体的くせ@",
+			"name": "@肉体的癖@",
 			"reference": "B165, PU6:22",
 			"reference_highlight": "Physical Quirks",
 			"tags": [
@@ -126,7 +126,7 @@
 		},
 		{
 			"id": "tL2-Lhu39oX2g5Wan",
-			"name": "@社会的くせ@",
+			"name": "@社会的癖@",
 			"reference": "B162, PU6:32",
 			"reference_highlight": "Quirks",
 			"tags": [
@@ -140,7 +140,7 @@
 		},
 		{
 			"id": "tBdGajq0OpXSg-Rz7",
-			"name": "@超常的くせ@",
+			"name": "@超常的癖@",
 			"reference": "B162, PU6:33",
 			"reference_highlight": "Quirks",
 			"tags": [
@@ -267,7 +267,7 @@
 							},
 							"specialization": {
 								"compare": "is",
-								"qualifier": "ハイパースペース (Hyperspace)"
+								"qualifier": "超空間 (Hyperspace)"
 							},
 							"amount": 2
 						},
@@ -321,7 +321,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "陸上 (Land)"
+						"qualifier": "地上 (Land)"
 					},
 					"amount": 3
 				},
@@ -334,7 +334,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "海 (Sea)"
+						"qualifier": "海上 (Sea)"
 					},
 					"amount": 3
 				}
@@ -621,7 +621,7 @@
 		},
 		{
 			"id": "t9fwzDbdQy1S9CHUx",
-			"name": "苦痛付与 (Affliction)",
+			"name": "特殊効果 (Affliction)",
 			"reference": "B35,P39,PSI13",
 			"tags": [
 				"Advantage",
@@ -943,7 +943,7 @@
 							"id": "mUfze4Gfsa6P6w-_k",
 							"name": "吐き気 (Nauseated)",
 							"reference": "B428",
-							"local_notes": "すべての能力値判定と技能判定に-2、積極的防御に-1",
+							"local_notes": "すべての能力値判定と技能判定に-2、能動防御に-1",
 							"cost_adj": "30%",
 							"disabled": true
 						},
@@ -951,7 +951,7 @@
 							"id": "mIO_hO693Q4KcqFNi",
 							"name": "副次の吐き気 (Secondary Nauseated)",
 							"reference": "B428",
-							"local_notes": "すべての能力値判定と技能判定に-2、積極的防御に-1",
+							"local_notes": "すべての能力値判定と技能判定に-2、能動防御に-1",
 							"cost_adj": "6%",
 							"disabled": true
 						},
@@ -1800,7 +1800,7 @@
 							"id": "mTIE-3CENLK8echsM",
 							"name": "共感 (Sympathy)",
 							"reference": "B38",
-							"local_notes": "一方が死ぬと、もう一方のHPが0になり、傷害は仲間に影響するがあなたには影響しない",
+							"local_notes": "一方が死ぬと、もう一方のHPが0になり、負傷は仲間に影響するがあなたには影響しない",
 							"cost_adj": "-5%",
 							"disabled": true
 						},
@@ -1816,7 +1816,7 @@
 							"id": "m7G5HzH-gyoFsOk3s",
 							"name": "共感 (Sympathy)",
 							"reference": "B38",
-							"local_notes": "一方が死ぬと、もう一方も死に、傷害は仲間に影響するがあなたには影響しない",
+							"local_notes": "一方が死ぬと、もう一方も死に、負傷は仲間に影響するがあなたには影響しない",
 							"cost_adj": "-10%",
 							"disabled": true
 						}
@@ -2244,7 +2244,7 @@
 							"selection_type": "skills_with_name",
 							"name": {
 								"compare": "is",
-								"qualifier": "威圧 (Intimidation)"
+								"qualifier": "脅迫 (Intimidation)"
 							},
 							"amount": 2
 						},
@@ -2267,7 +2267,7 @@
 							"selection_type": "skills_with_name",
 							"name": {
 								"compare": "is",
-								"qualifier": "威圧 (Intimidation)"
+								"qualifier": "脅迫 (Intimidation)"
 							},
 							"amount": 4
 						},
@@ -2296,7 +2296,7 @@
 							"selection_type": "skills_with_name",
 							"name": {
 								"compare": "is",
-								"qualifier": "威圧 (Intimidation)"
+								"qualifier": "脅迫 (Intimidation)"
 							},
 							"amount": 3
 						},
@@ -2639,7 +2639,7 @@
 			"name": "標準 (Average Wealth)",
 			"reference": "B25, L8, DFA54, DW33",
 			"reference_highlight": "Average",
-			"local_notes": "開始時の富は通常どおり",
+			"local_notes": "開始時の財産は通常どおり",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -2890,7 +2890,7 @@
 				},
 				{
 					"type": "conditional_modifier",
-					"situation": "接近した手作業すべて (接近戦を含む) のDXに",
+					"situation": "接近した手作業すべて (近接戦闘を含む) のDXに",
 					"amount": -3
 				}
 			],
@@ -3739,7 +3739,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "教授 (Teaching)"
+						"qualifier": "指導 (Teaching)"
 					},
 					"amount": -3
 				},
@@ -3750,7 +3750,7 @@
 				},
 				{
 					"type": "conditional_modifier",
-					"situation": "脅しや拷問を用いるときの尋問と威圧の判定に",
+					"situation": "脅しや拷問を用いるときの尋問と脅迫の判定に",
 					"amount": 1
 				}
 			],
@@ -3974,7 +3974,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -4451,7 +4451,7 @@
 				},
 				{
 					"type": "conditional_modifier",
-					"situation": "色気への抵抗に",
+					"situation": "性的誘惑への抵抗に",
 					"amount": 4
 				}
 			],
@@ -4854,7 +4854,7 @@
 			"name": "快適 (Comfortable Wealth)",
 			"reference": "B25, L8, DFA54, DW33",
 			"reference_highlight": "Comfortable",
-			"local_notes": "開始時の富は通常の2倍",
+			"local_notes": "開始時の財産は通常の2倍",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -5410,7 +5410,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "威圧 (Intimidation)"
+							"qualifier": "脅迫 (Intimidation)"
 						}
 					},
 					{
@@ -5418,7 +5418,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					},
 					{
@@ -5474,7 +5474,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "色気 (Sex Appeal)"
+							"qualifier": "性的誘惑 (Sex Appeal)"
 						}
 					},
 					{
@@ -5490,7 +5490,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "教授 (Teaching)"
+							"qualifier": "指導 (Teaching)"
 						}
 					}
 				]
@@ -5538,7 +5538,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"amount": -4
 				},
@@ -5547,7 +5547,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -4
 				},
@@ -5610,7 +5610,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -4
 				},
@@ -5628,7 +5628,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "教授 (Teaching)"
+						"qualifier": "指導 (Teaching)"
 					},
 					"amount": -4
 				}
@@ -6024,7 +6024,7 @@
 							"levels": 1,
 							"disabled": true,
 							"calc": {
-								"resolved_notes": "装甲除数を1段階下げる: 「DR無視」→100→10→5→3→2→「除数なし」"
+								"resolved_notes": "徹甲除数を1段階下げる: 「DR無視」→100→10→5→3→2→「除数なし」"
 							}
 						},
 						{
@@ -6540,7 +6540,7 @@
 			"id": "tw71iZfV_lekRjlBO",
 			"name": "どん底 (Dead Broke)",
 			"reference": "B25, L8, DFA67, DW33",
-			"local_notes": "開始時の富は0",
+			"local_notes": "開始時の財産は0",
 			"tags": [
 				"Disadvantage",
 				"Social",
@@ -7141,7 +7141,7 @@
 			"modifiers": [
 				{
 					"id": "MqTvOMTajOQI-4luf",
-					"name": "能力 (Competence)",
+					"name": "理解度 (Competence)",
 					"children": [
 						{
 							"id": "my8Irwi4mke6tV0cT",
@@ -7716,7 +7716,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -2
 				},
@@ -8271,12 +8271,12 @@
 			"features": [
 				{
 					"type": "conditional_modifier",
-					"situation": "あなたの意図や言葉の真偽を見抜く、他者の共感、ボディランゲージ、心理学のすべての判定に",
+					"situation": "あなたの意図や言葉の真偽を見抜く、他者の共感、仕草読み、心理学のすべての判定に",
 					"amount": 4
 				},
 				{
 					"type": "conditional_modifier",
-					"situation": "嘘をついたりはったりをかけたりするときの、あなたの演技、口先、賭博技能との即決勝負における、他者のIQ、嘘発見、賭博の判定に",
+					"situation": "嘘をついたりはったりをかけたりするときの、あなたの演技、言いくるめ、賭博技能との即決勝負における、他者のIQ、嘘発見、賭博の判定に",
 					"amount": 4
 				}
 			],
@@ -9849,7 +9849,7 @@
 			"id": "tqzd8zGIvcYp0FgjE",
 			"name": "富豪 (Filthy Rich)",
 			"reference": "B25, L8, DFRC2:49, DW33",
-			"local_notes": "開始時の富は通常の100倍",
+			"local_notes": "開始時の財産は通常の100倍",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -9928,7 +9928,7 @@
 			"modifiers": [
 				{
 					"id": "mxxXX0DiOkPBXV89H",
-					"name": "富が地位を与える (Wealth grants Status)",
+					"name": "財産が地位を与える (Wealth grants Status)",
 					"reference": "B26",
 					"reference_highlight": "Wealth and Status",
 					"features": [
@@ -10041,7 +10041,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "性技 (Erotic Art)"
+						"qualifier": "性愛術 (Erotic Art)"
 					},
 					"amount": 3
 				},
@@ -10088,7 +10088,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "性技 (Erotic Art)"
+						"qualifier": "性愛術 (Erotic Art)"
 					},
 					"amount": 5
 				},
@@ -10878,7 +10878,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "結び (Knot-Tying)"
+						"qualifier": "紐結び (Knot-Tying)"
 					},
 					"amount": -3,
 					"per_level": true
@@ -10908,7 +10908,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"amount": -3,
 					"per_level": true
@@ -10938,7 +10938,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": -3
 				},
@@ -10947,7 +10947,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"amount": -3
 				},
@@ -11424,7 +11424,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "結び (Knot-Tying)"
+						"qualifier": "紐結び (Knot-Tying)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -11454,7 +11454,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -11484,7 +11484,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -11494,7 +11494,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -12733,7 +12733,7 @@
 					"id": "mmNNvnxjiTDKejRV0",
 					"name": "拡散 (Diffuse)",
 					"reference": "B60",
-					"local_notes": "行動を妨げる傷害を受けない。脳、重要器官、鼠径部は狙えない。ほとんどの敵はあなたを突き飛ばしたり組み付いたりできない (GMの判断)。出血しない。血液を介する毒の影響を受けない。体の一部への血流を断つ攻撃の影響を受けない。刺し・貫通攻撃は、貫通したダメージにかかわらず、どの大きさでも負傷はHP 1以下。その他の攻撃は負傷がHP 2以下。例外: 範囲攻撃、円錐攻撃、爆発攻撃は通常の傷害を与える",
+					"local_notes": "行動を妨げる負傷を受けない。脳、重要器官、鼠径部は狙えない。ほとんどの敵はあなたを突き飛ばしたり組み付いたりできない (GMの判断)。出血しない。血液を介する毒の影響を受けない。体の一部への血流を断つ攻撃の影響を受けない。刺し・貫通攻撃は、貫通したダメージにかかわらず、どの大きさでも負傷はHP 1以下。その他の攻撃は負傷がHP 2以下。例外: 範囲攻撃、円錐攻撃、爆発攻撃は通常の負傷を与える",
 					"cost_adj": "100",
 					"disabled": true
 				},
@@ -12741,7 +12741,7 @@
 					"id": "mWZ94aEkMmxYd7uwx",
 					"name": "均質 (Homogenous)",
 					"reference": "B60",
-					"local_notes": "傷害修正の変更: 刺しと貫通++はx1/2、貫通+はx1/3、貫通はx1/5、貫通-はx1/10",
+					"local_notes": "致傷修正の変更: 刺しと貫通++はx1/2、貫通+はx1/3、貫通はx1/5、貫通-はx1/10",
 					"cost_adj": "40",
 					"disabled": true
 				},
@@ -12797,7 +12797,7 @@
 					"id": "m_m2GNV0JSNZjPj-C",
 					"name": "非生物 (Unliving)",
 					"reference": "B61",
-					"local_notes": "傷害修正の変更: 刺しと貫通++はx1、貫通+はx1/2、貫通はx1/3、貫通-はx1/5",
+					"local_notes": "致傷修正の変更: 刺しと貫通++はx1、貫通+はx1/2、貫通はx1/3、貫通-はx1/5",
 					"cost_adj": "20",
 					"disabled": true
 				}
@@ -12976,7 +12976,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -12999,7 +12999,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -13022,7 +13022,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -13045,7 +13045,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -13082,7 +13082,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -13105,7 +13105,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -13128,7 +13128,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -13146,7 +13146,7 @@
 				},
 				{
 					"id": "mB0Zhl1VmGZtsdP2q",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -13688,7 +13688,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -13711,7 +13711,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -13734,7 +13734,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -13757,7 +13757,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -13794,7 +13794,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -13817,7 +13817,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -13840,7 +13840,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -13858,7 +13858,7 @@
 				},
 				{
 					"id": "mnfGv9sHheJKSszel",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -14286,7 +14286,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -14309,7 +14309,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -14332,7 +14332,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -14355,7 +14355,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -14392,7 +14392,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -14415,7 +14415,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -14438,7 +14438,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -14470,7 +14470,7 @@
 				},
 				{
 					"id": "mMeqaOmwYKHytmC77",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -14913,7 +14913,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -14936,7 +14936,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -14959,7 +14959,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -14982,7 +14982,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -15019,7 +15019,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -15042,7 +15042,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -15065,7 +15065,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -15097,7 +15097,7 @@
 				},
 				{
 					"id": "mJC6bp9ElrG-Xa27H",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -15631,7 +15631,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -15654,7 +15654,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -15677,7 +15677,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -15700,7 +15700,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -15737,7 +15737,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -15760,7 +15760,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -15783,7 +15783,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -15801,7 +15801,7 @@
 				},
 				{
 					"id": "mLgyzHAj3ebYqaC_6",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -16276,7 +16276,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -16299,7 +16299,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -16322,7 +16322,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -16345,7 +16345,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -16382,7 +16382,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -16405,7 +16405,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -16428,7 +16428,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -16453,7 +16453,7 @@
 				},
 				{
 					"id": "mUej4AZEp1wsiNfwX",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -16895,7 +16895,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -16918,7 +16918,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -16941,7 +16941,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -16964,7 +16964,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -17001,7 +17001,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -17024,7 +17024,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -17047,7 +17047,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -17079,7 +17079,7 @@
 				},
 				{
 					"id": "me-WZyREfAAi5OYJU",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -17515,7 +17515,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -17538,7 +17538,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -17561,7 +17561,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -17584,7 +17584,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -17621,7 +17621,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -17644,7 +17644,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -17667,7 +17667,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -17692,7 +17692,7 @@
 				},
 				{
 					"id": "mKGMo1hna2P2OvBfv",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -18149,7 +18149,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -18172,7 +18172,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -18195,7 +18195,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -18218,7 +18218,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -18255,7 +18255,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -18278,7 +18278,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -18301,7 +18301,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -18326,7 +18326,7 @@
 				},
 				{
 					"id": "m-p1FMEvAUkORHjOl",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -18783,7 +18783,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -18806,7 +18806,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -18829,7 +18829,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -18852,7 +18852,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -18889,7 +18889,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -18912,7 +18912,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -18935,7 +18935,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -18960,7 +18960,7 @@
 				},
 				{
 					"id": "mkXUzKkuHXfg-qIGy",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -19516,7 +19516,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mA3P30XALk8RFhXPu"
 					},
-					"name": "装甲除数 (2) (Armor Divisor (2))",
+					"name": "徹甲除数 (2) (Armor Divisor (2))",
 					"reference": "B102",
 					"cost_adj": "50%",
 					"features": [
@@ -19539,7 +19539,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mQfaGES8eczw5tTm8"
 					},
-					"name": "装甲除数 (3) (Armor Divisor (3))",
+					"name": "徹甲除数 (3) (Armor Divisor (3))",
 					"reference": "B102",
 					"cost_adj": "100%",
 					"features": [
@@ -19562,7 +19562,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mPgo9nVLD1zpboOGa"
 					},
-					"name": "装甲除数 (5) (Armor Divisor (5))",
+					"name": "徹甲除数 (5) (Armor Divisor (5))",
 					"reference": "B102",
 					"cost_adj": "150%",
 					"features": [
@@ -19585,7 +19585,7 @@
 						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
 						"id": "mvK1VHqf6irw2gc9u"
 					},
-					"name": "装甲除数 (10) (Armor Divisor (10))",
+					"name": "徹甲除数 (10) (Armor Divisor (10))",
 					"reference": "B102",
 					"cost_adj": "200%",
 					"features": [
@@ -19622,7 +19622,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mMxeLBDhFxzj_SAXu"
 					},
-					"name": "装甲除数 (0.5) (Armor Divisor (0.5))",
+					"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
 					"reference": "B110",
 					"cost_adj": "-30%",
 					"features": [
@@ -19645,7 +19645,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "miemwwFj1CggW6Wbg"
 					},
-					"name": "装甲除数 (0.2) (Armor Divisor (0.2))",
+					"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
 					"reference": "B110",
 					"cost_adj": "-50%",
 					"features": [
@@ -19668,7 +19668,7 @@
 						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 						"id": "mamiwClCwXH9ZrOKV"
 					},
-					"name": "装甲除数 (0.1) (Armor Divisor (0.1))",
+					"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
 					"reference": "B110",
 					"cost_adj": "-70%",
 					"features": [
@@ -19686,7 +19686,7 @@
 				},
 				{
 					"id": "m84aSSv_jEG3s77d3",
-					"name": "傷害なし (No Wounding)",
+					"name": "負傷なし (No Wounding)",
 					"reference": "B111",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -20835,7 +20835,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "性技 (Erotic Art)"
+						"qualifier": "性愛術 (Erotic Art)"
 					},
 					"amount": -3
 				},
@@ -21843,7 +21843,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "虜化 (Enthrallment)"
+						"qualifier": "話術 (Enthrallment)"
 					},
 					"amount": -3
 				},
@@ -21870,7 +21870,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -3
 				},
@@ -21915,7 +21915,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -3
 				},
@@ -22767,7 +22767,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"amount": -1
 				},
@@ -22776,7 +22776,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -1
 				},
@@ -22839,7 +22839,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -1
 				},
@@ -22857,7 +22857,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "教授 (Teaching)"
+						"qualifier": "指導 (Teaching)"
 					},
 					"amount": -1
 				}
@@ -23993,7 +23993,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "潜水艦乗り (Submariner)"
+							"qualifier": "潜水艦乗員 (Submariner)"
 						}
 					},
 					{
@@ -24079,7 +24079,7 @@
 			"id": "tc2Bw-0JpkS5K2zxY",
 			"name": "大富豪 (Multimillionaire)",
 			"reference": "B25, DFRC2:49, DW33",
-			"local_notes": "開始時の富は通常の<script>\n// Partial Multimillionaire Levels (SS2:26) allows Multimillionaire level to be any multiple of 0.2.\nlet whole = Math.trunc(self.level), partial = Math.round((self.level - whole)* 10) || 1;\nformatNum(10 ** ( whole + 2) * partial, true, false)\n</script>倍",
+			"local_notes": "開始時の財産は通常の<script>\n// Partial Multimillionaire Levels (SS2:26) allows Multimillionaire level to be any multiple of 0.2.\nlet whole = Math.trunc(self.level), partial = Math.round((self.level - whole)* 10) || 1;\nformatNum(10 ** ( whole + 2) * partial, true, false)\n</script>倍",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -24091,7 +24091,7 @@
 				"prereqs": [
 					{
 						"type": "script_prereq",
-						"script": "const statusModifier = self.findActiveModifier(\"富が地位を与える (Wealth grants Status)\");\nif (statusModifier && statusModifier.level == 2 && (self.level < 1 || self.level >= 2)) {\n  \"「富が地位を与える」2の場合、億万長者のレベルは1以上2未満でなければなりません\"\n} else if (statusModifier && statusModifier.level == 3 && self.level < 2) {\n  \"「富が地位を与える」3の場合、億万長者のレベルは2以上でなければなりません\"\n} else { \n  \"\"\n}"
+						"script": "const statusModifier = self.findActiveModifier(\"財産が地位を与える (Wealth grants Status)\");\nif (statusModifier && statusModifier.level == 2 && (self.level < 1 || self.level >= 2)) {\n  \"「財産が地位を与える」2の場合、大富豪のレベルは1以上2未満でなければなりません\"\n} else if (statusModifier && statusModifier.level == 3 && self.level < 2) {\n  \"「財産が地位を与える」3の場合、大富豪のレベルは2以上でなければなりません\"\n} else { \n  \"\"\n}"
 					},
 					{
 						"type": "trait_prereq",
@@ -24162,11 +24162,11 @@
 			"modifiers": [
 				{
 					"id": "MDbXjHSLTEvlrARdu",
-					"name": "億万長者1のみ (Multimillionaire 1 only)",
+					"name": "大富豪1のみ (Multimillionaire 1 only)",
 					"children": [
 						{
 							"id": "mdJkLsMNq2c-yG7ls",
-							"name": "富が地位を与える (Wealth grants Status)",
+							"name": "財産が地位を与える (Wealth grants Status)",
 							"reference": "B26",
 							"reference_highlight": "Wealth and Status",
 							"features": [
@@ -24186,11 +24186,11 @@
 				},
 				{
 					"id": "MSOGTpGSxmAFTvtm2",
-					"name": "億万長者2以上 (Multimillionaire 2+)",
+					"name": "大富豪2以上 (Multimillionaire 2+)",
 					"children": [
 						{
 							"id": "mnL5Zw8FlrpWv1wdY",
-							"name": "富が地位を与える (Wealth grants Status)",
+							"name": "財産が地位を与える (Wealth grants Status)",
 							"reference": "B26",
 							"reference_highlight": "Wealth and Status",
 							"features": [
@@ -24215,7 +24215,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 75,
-				"resolved_notes": "開始時の富は通常の1,000倍",
+				"resolved_notes": "開始時の財産は通常の1,000倍",
 				"level": 1,
 				"current_level": 1
 			}
@@ -24300,7 +24300,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"amount": -6
 				},
@@ -24318,7 +24318,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "結び (Knot-Tying)"
+						"qualifier": "紐結び (Knot-Tying)"
 					},
 					"amount": -6
 				},
@@ -24345,7 +24345,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"amount": -6
 				},
@@ -24372,7 +24372,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": -6
 				},
@@ -24390,7 +24390,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -6
 				},
@@ -24417,7 +24417,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -6
 				}
@@ -24441,7 +24441,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"amount": -2
 				},
@@ -24459,7 +24459,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "結び (Knot-Tying)"
+						"qualifier": "紐結び (Knot-Tying)"
 					},
 					"amount": -2
 				},
@@ -24486,7 +24486,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"amount": -2
 				},
@@ -24513,7 +24513,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": -2
 				},
@@ -24531,7 +24531,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -2
 				},
@@ -24558,7 +24558,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -2
 				}
@@ -24583,7 +24583,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"amount": -6
 				},
@@ -24601,7 +24601,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "結び (Knot-Tying)"
+						"qualifier": "紐結び (Knot-Tying)"
 					},
 					"amount": -6
 				},
@@ -24628,7 +24628,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"amount": -6
 				},
@@ -24655,7 +24655,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": -6
 				},
@@ -24673,7 +24673,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -6
 				},
@@ -24700,7 +24700,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -6
 				}
@@ -24724,7 +24724,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"amount": -4
 				},
@@ -24742,7 +24742,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "結び (Knot-Tying)"
+						"qualifier": "紐結び (Knot-Tying)"
 					},
 					"amount": -4
 				},
@@ -24769,7 +24769,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"amount": -4
 				},
@@ -24796,7 +24796,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": -4
 				},
@@ -24814,7 +24814,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -4
 				},
@@ -24841,7 +24841,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -4
 				}
@@ -25420,7 +25420,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "象徴描画 (Symbol Drawing)"
+							"qualifier": "魔法シンボル (Symbol Drawing)"
 						}
 					},
 					{
@@ -25436,7 +25436,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "地図作成 (Cartography)"
+							"qualifier": "地図作製 (Cartography)"
 						}
 					}
 				]
@@ -25505,7 +25505,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"amount": -1
 				},
@@ -25523,7 +25523,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -1
 				},
@@ -25538,7 +25538,7 @@
 				},
 				{
 					"type": "reaction_bonus",
-					"situation": "影響力の技能 (外交、口先、威圧、礼儀作法、色気、裏社会) への抵抗に",
+					"situation": "影響力の技能 (外交、言いくるめ、威圧、礼儀作法、色気、裏社会) への抵抗に",
 					"amount": -1
 				}
 			],
@@ -26076,7 +26076,7 @@
 						},
 						{
 							"id": "m5-b47C-xSXCF1mvf",
-							"name": "@誰: 開始時の富の1,000倍以上の資産を持つ組織@",
+							"name": "@誰: 開始時の財産の1,000倍以上の資産を持つ組織@",
 							"reference": "B72",
 							"cost_adj": "10",
 							"disabled": true
@@ -26090,7 +26090,7 @@
 						},
 						{
 							"id": "mDXGvoZr9Khdz7hlF",
-							"name": "@誰: 開始時の富の10,000倍以上の資産を持つ組織@",
+							"name": "@誰: 開始時の財産の10,000倍以上の資産を持つ組織@",
 							"reference": "B72",
 							"cost_adj": "15",
 							"disabled": true
@@ -26104,14 +26104,14 @@
 						},
 						{
 							"id": "mjNuAZAZ2LQfhLdiM",
-							"name": "@誰: 開始時の富の100,000倍以上の資産を持つ組織@",
+							"name": "@誰: 開始時の財産の100,000倍以上の資産を持つ組織@",
 							"reference": "B72",
 							"cost_adj": "20",
 							"disabled": true
 						},
 						{
 							"id": "m8OJBYhMw6pe-ZpGJ",
-							"name": "@誰: 開始時の富の1,000,000倍以上の資産を持つ組織@",
+							"name": "@誰: 開始時の財産の1,000,000倍以上の資産を持つ組織@",
 							"reference": "B72",
 							"cost_adj": "25",
 							"disabled": true
@@ -26136,7 +26136,7 @@
 					"id": "mnv8XKe5NxlEXdF-d",
 					"name": "装備 (Equipment)",
 					"reference": "B73",
-					"local_notes": "@平均的な開始時の富以下の価値の装備@",
+					"local_notes": "@平均的な開始時の財産以下の価値の装備@",
 					"cost_adj": "50%",
 					"disabled": true
 				},
@@ -26144,7 +26144,7 @@
 					"id": "mLrZLcGxYxJP7OkOR",
 					"name": "装備 (Equipment)",
 					"reference": "B73",
-					"local_notes": "@平均的な開始時の富を超える価値の装備@",
+					"local_notes": "@平均的な開始時の財産を超える価値の装備@",
 					"cost_adj": "100%",
 					"disabled": true
 				},
@@ -26209,7 +26209,7 @@
 			"id": "t7a13kFVl53ZfbkrK",
 			"name": "ペイロード (Payload)",
 			"reference": "B74",
-			"local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"キャラクターシートに追加されたときに積載量が計算されます\"\n}\n</script>",
+			"local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"キャラクター・シートに追加されたときに積載量が計算されます\"\n}\n</script>",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -26229,7 +26229,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
-				"resolved_notes": "キャラクターシートに追加されたときに積載量が計算されます",
+				"resolved_notes": "キャラクター・シートに追加されたときに積載量が計算されます",
 				"level": 1,
 				"current_level": 1
 			}
@@ -26770,7 +26770,7 @@
 			"id": "t-X2ObErkLG1c_UzW",
 			"name": "赤貧 (Poor)",
 			"reference": "B25, L8, DFA67, DW33",
-			"local_notes": "開始時の富は通常の1/5",
+			"local_notes": "開始時の財産は通常の1/5",
 			"tags": [
 				"Disadvantage",
 				"Social",
@@ -29030,7 +29030,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"amount": -2
 				},
@@ -29039,7 +29039,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": -2
 				},
@@ -29102,7 +29102,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -2
 				},
@@ -29120,7 +29120,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "教授 (Teaching)"
+						"qualifier": "指導 (Teaching)"
 					},
 					"amount": -2
 				}
@@ -30621,7 +30621,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"amount": 1
 				},
@@ -31275,7 +31275,7 @@
 			"id": "trgleL6LZZ7FUDMEB",
 			"name": "貧乏 (Struggling)",
 			"reference": "B25, L8, DFA67, DW33",
-			"local_notes": "開始時の富は通常の1/2",
+			"local_notes": "開始時の財産は通常の1/2",
 			"tags": [
 				"Disadvantage",
 				"Social",
@@ -31427,7 +31427,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": -2
 				},
@@ -32384,7 +32384,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "鷹狩り (Falconry)"
+						"qualifier": "鷹匠 (Falconry)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32510,7 +32510,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32682,7 +32682,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32712,7 +32712,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "写真 (Photography)"
+						"qualifier": "写真撮影 (Photography)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32776,7 +32776,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "農業 (Farming)"
+						"qualifier": "農園 (Farming)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32786,7 +32786,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "園芸 (Gardening)"
+						"qualifier": "造園 (Gardening)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32796,7 +32796,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "薬草知識 (Herb Lore)"
+						"qualifier": "草木秘伝 (Herb Lore)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -32949,7 +32949,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33130,7 +33130,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33154,7 +33154,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "医療 (Medical)"
+						"qualifier": "医療機器 (Medical)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33168,7 +33168,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "疫学 (Epidemiology)"
+						"qualifier": "免疫学 (Epidemiology)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33349,7 +33349,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "音楽の影響力 (Musical Influence)"
+						"qualifier": "超演奏 (Musical Influence)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33440,7 +33440,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "物真似 (Mimicry)"
+						"qualifier": "声まね (Mimicry)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33581,7 +33581,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33591,7 +33591,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "指導力 (Leadership)"
+						"qualifier": "指揮 (Leadership)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -33641,7 +33641,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": 1,
 					"per_level": true
@@ -34221,7 +34221,7 @@
 			"id": "touwUIFalnae02BUl",
 			"name": "気温の変化に強い (Temperature Tolerance)",
 			"reference": "B93",
-			"local_notes": "<script>\nif (entity.exists) {\n  var degreesHotter = 0;\n  var degreesColder = 0;\n  const hotMod = self.findActiveModifier(\"暑さ (Hot)\");\n  const coldMod = self.findActiveModifier(\"寒冷 (Cold)\");\n  const degreesHotterMod = self.findActiveModifier(\"暑い側の度数 (Degrees Hotter)\");\n  const degreesColderMod = self.findActiveModifier(\"寒い側の度数 (Degrees Colder)\");\n  if (hotMod) {\n    degreesHotter = $ht * self.level;\n  }\n  if (coldMod) {\n    degreesColder = $ht *self.level;\n  } \n  if (degreesHotterMod) {\n    degreesHotter = degreesHotterMod.level;\n  }\n  if (degreesColderMod) {\n    degreesColder = degreesColderMod.level;\n  }\n  if (degreesHotter == 0 && degreesColder == 0) {\n    degreesHotter = $ht *self.level / 2;\n    degreesColder = $ht *self.level / 2;\n  }\n  var strings = [];\n  if (degreesHotter != 0) {\n    strings.push(degreesHotter + \"°高温側\");\n  }\n  if (degreesColder != 0) {\n    strings.push(degreesColder +\"°低温側\");;\n  }\n  strings.join(\"、\")\n} else {\n  \"キャラクターシートに追加されたときに、快適温度域がどれだけ広がるかが計算されます\"\n}\n</script>",
+			"local_notes": "<script>\nif (entity.exists) {\n  var degreesHotter = 0;\n  var degreesColder = 0;\n  const hotMod = self.findActiveModifier(\"暑さ (Hot)\");\n  const coldMod = self.findActiveModifier(\"寒冷 (Cold)\");\n  const degreesHotterMod = self.findActiveModifier(\"暑い側の度数 (Degrees Hotter)\");\n  const degreesColderMod = self.findActiveModifier(\"寒い側の度数 (Degrees Colder)\");\n  if (hotMod) {\n    degreesHotter = $ht * self.level;\n  }\n  if (coldMod) {\n    degreesColder = $ht *self.level;\n  } \n  if (degreesHotterMod) {\n    degreesHotter = degreesHotterMod.level;\n  }\n  if (degreesColderMod) {\n    degreesColder = degreesColderMod.level;\n  }\n  if (degreesHotter == 0 && degreesColder == 0) {\n    degreesHotter = $ht *self.level / 2;\n    degreesColder = $ht *self.level / 2;\n  }\n  var strings = [];\n  if (degreesHotter != 0) {\n    strings.push(degreesHotter + \"°高温側\");\n  }\n  if (degreesColder != 0) {\n    strings.push(degreesColder +\"°低温側\");;\n  }\n  strings.join(\"、\")\n} else {\n  \"キャラクター・シートに追加されたときに、快適温度域がどれだけ広がるかが計算されます\"\n}\n</script>",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -34274,7 +34274,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
-				"resolved_notes": "キャラクターシートに追加されたときに、快適温度域がどれだけ広がるかが計算されます",
+				"resolved_notes": "キャラクター・シートに追加されたときに、快適温度域がどれだけ広がるかが計算されます",
 				"level": 1,
 				"current_level": 1
 			}
@@ -35371,7 +35371,7 @@
 			"id": "tgNjs3lrycmChMxRC",
 			"name": "大金持 (Very Wealthy)",
 			"reference": "B25, L8, DFA54, DW33",
-			"local_notes": "開始時の富は通常の20倍",
+			"local_notes": "開始時の財産は通常の20倍",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -35450,7 +35450,7 @@
 			"modifiers": [
 				{
 					"id": "m3GIvK8sm3D6wM63W",
-					"name": "富が地位を与える (Wealth grants Status)",
+					"name": "財産が地位を与える (Wealth grants Status)",
 					"reference": "B26",
 					"reference_highlight": "Wealth and Status",
 					"features": [
@@ -35618,7 +35618,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "色気 (Sex Appeal)"
+						"qualifier": "性的誘惑 (Sex Appeal)"
 					},
 					"amount": 2
 				},
@@ -35830,7 +35830,7 @@
 				},
 				{
 					"id": "MamCAhXrCzdeu1OTV",
-					"name": "傷害倍率 (Wounding Multiplier)",
+					"name": "致傷修正 (Wounding Multiplier)",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -36417,7 +36417,7 @@
 			"id": "t55UZnC4Hxsvl7-ri",
 			"name": "富裕 (Wealthy)",
 			"reference": "B25, L8, DFA54, DW33",
-			"local_notes": "開始時の富は通常の5倍",
+			"local_notes": "開始時の財産は通常の5倍",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -36496,7 +36496,7 @@
 			"modifiers": [
 				{
 					"id": "m83yyP9vajaeUHLAH",
-					"name": "富が地位を与える (Wealth grants Status)",
+					"name": "財産が地位を与える (Wealth grants Status)",
 					"reference": "B26",
 					"reference_highlight": "Wealth and Status",
 					"features": [

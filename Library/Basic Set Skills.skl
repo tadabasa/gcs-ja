@@ -31,7 +31,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "統計学 (Statistics)"
+						"qualifier": "統計 (Statistics)"
 					},
 					"modifier": -5
 				},
@@ -222,7 +222,7 @@
 			"tags": [
 				"Animal"
 			],
-			"specialization": "大型ネコ科 (Big Cats)",
+			"specialization": "大型猫類 (Big Cats)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -256,7 +256,7 @@
 			"tags": [
 				"Animal"
 			],
-			"specialization": "ウマ科 (Equines)",
+			"specialization": "馬 (Equines)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -306,7 +306,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "古人類学 (Paleoanthropology)"
+						"qualifier": "古代人類学 (Paleoanthropology)"
 					},
 					"modifier": -2
 				},
@@ -416,7 +416,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -447,7 +447,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -474,7 +474,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -505,7 +505,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -532,7 +532,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -563,7 +563,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -590,7 +590,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -621,7 +621,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -648,7 +648,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -679,7 +679,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -706,7 +706,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -737,7 +737,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -764,7 +764,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -795,7 +795,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -822,7 +822,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -853,7 +853,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -880,7 +880,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -911,7 +911,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1092,7 +1092,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -3,
 					"when_tl": {
@@ -1145,7 +1145,7 @@
 				"Military",
 				"Repair"
 			],
-			"specialization": "重火器 (Heavy Weapons)",
+			"specialization": "重兵器 (Heavy Weapons)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -1232,7 +1232,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -3,
 					"when_tl": {
@@ -1253,7 +1253,7 @@
 				"Military",
 				"Repair"
 			],
-			"specialization": "投射武器 (Missile Weapons)",
+			"specialization": "長射程武器 (Missile Weapons)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -1308,7 +1308,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5,
 					"when_tl": {
@@ -1329,7 +1329,7 @@
 				"Military",
 				"Repair"
 			],
-			"specialization": "車両装甲 (Vehicular Armor)",
+			"specialization": "装甲 (Vehicular Armor)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -1494,7 +1494,7 @@
 		},
 		{
 			"id": "sxaqO49XK7d4W5JEK",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1511,7 +1511,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1520,7 +1520,7 @@
 		},
 		{
 			"id": "sfK9axZ_b-gCStIjJ",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1537,7 +1537,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1547,7 +1547,7 @@
 		},
 		{
 			"id": "sJtFqogZvXvdp98HU",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1564,7 +1564,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1576,7 +1576,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1588,11 +1588,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -4
 				},
@@ -1600,7 +1600,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1612,7 +1612,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1621,7 +1621,7 @@
 		},
 		{
 			"id": "siHDPnzTG7zagkf_U",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1638,7 +1638,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1650,7 +1650,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1662,11 +1662,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -4
 				},
@@ -1674,7 +1674,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1686,7 +1686,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1696,7 +1696,7 @@
 		},
 		{
 			"id": "s8KuGe3C7Fi8BECZl",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1713,7 +1713,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1725,11 +1725,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -2
 				},
@@ -1737,7 +1737,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1749,7 +1749,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1761,7 +1761,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1770,7 +1770,7 @@
 		},
 		{
 			"id": "s6tvgrKxkCCqdNUgB",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1787,7 +1787,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1799,11 +1799,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -2
 				},
@@ -1811,7 +1811,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1823,7 +1823,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1835,7 +1835,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1845,7 +1845,7 @@
 		},
 		{
 			"id": "sY280WwWVjW5xMSDT",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1862,7 +1862,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1874,11 +1874,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -2
 				},
@@ -1886,7 +1886,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1898,7 +1898,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1910,7 +1910,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1919,7 +1919,7 @@
 		},
 		{
 			"id": "sixGcxJUCjtVjNvvw",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -1936,7 +1936,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1948,11 +1948,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -2
 				},
@@ -1960,7 +1960,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1972,7 +1972,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -1984,7 +1984,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -1994,13 +1994,13 @@
 		},
 		{
 			"id": "s3lIVQrT-Ta5bnc4D",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "装飾写本 (Illumination)",
+			"specialization": "写本装飾 (Illumination)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2011,7 +2011,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2023,7 +2023,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2035,7 +2035,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2047,7 +2047,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2059,7 +2059,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2068,13 +2068,13 @@
 		},
 		{
 			"id": "slv6Ngy1wrsxNPERt",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "装飾写本 (Illumination)",
+			"specialization": "写本装飾 (Illumination)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2085,7 +2085,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2097,7 +2097,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2109,7 +2109,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2121,7 +2121,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2133,7 +2133,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2143,13 +2143,13 @@
 		},
 		{
 			"id": "sfTqnqvKxU4iwgY5n",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "イリュージョン (Illusion)",
+			"specialization": "幻影 (Illusion)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2160,7 +2160,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2169,13 +2169,13 @@
 		},
 		{
 			"id": "sXXHhjn0fqCZn_fQv",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "イリュージョン (Illusion)",
+			"specialization": "幻影 (Illusion)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2186,7 +2186,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2196,13 +2196,13 @@
 		},
 		{
 			"id": "sTYnd1Hfq4_eb2LK1",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "インテリア装飾 (Interior Decorating)",
+			"specialization": "インテリア (Interior Decorating)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2221,11 +2221,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "舞台美術 (Scene Design)"
+						"qualifier": "舞台設営 (Scene Design)"
 					},
 					"modifier": -4
 				},
@@ -2233,7 +2233,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2245,7 +2245,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2254,13 +2254,13 @@
 		},
 		{
 			"id": "sM_6o84xKEAf8cjRu",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "インテリア装飾 (Interior Decorating)",
+			"specialization": "インテリア (Interior Decorating)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2279,11 +2279,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "舞台美術 (Scene Design)"
+						"qualifier": "舞台設営 (Scene Design)"
 					},
 					"modifier": -4
 				},
@@ -2291,7 +2291,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2303,7 +2303,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2313,7 +2313,7 @@
 		},
 		{
 			"id": "sXeh3UaLcnvHFiKmu",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2330,7 +2330,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2342,7 +2342,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2354,11 +2354,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -2
 				},
@@ -2366,7 +2366,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2378,7 +2378,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2387,7 +2387,7 @@
 		},
 		{
 			"id": "s5IQwnsVXcIl3d_Nf",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2404,7 +2404,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2416,7 +2416,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2428,11 +2428,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "装飾写本 (Illumination)"
+						"qualifier": "写本装飾 (Illumination)"
 					},
 					"modifier": -2
 				},
@@ -2440,7 +2440,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2452,7 +2452,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2462,7 +2462,7 @@
 		},
 		{
 			"id": "skVQStZ2N2L_MyNFv",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2480,7 +2480,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2489,7 +2489,7 @@
 		},
 		{
 			"id": "swsFR9PpagVmDICzd",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2507,7 +2507,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2517,13 +2517,13 @@
 		},
 		{
 			"id": "sJOrjo0jHAGua61_P",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "舞台美術 (Scene Design)",
+			"specialization": "舞台設営 (Scene Design)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2542,11 +2542,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "インテリア装飾 (Interior Decorating)"
+						"qualifier": "インテリア (Interior Decorating)"
 					},
 					"modifier": -4
 				},
@@ -2554,7 +2554,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2566,7 +2566,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2575,13 +2575,13 @@
 		},
 		{
 			"id": "ssND2-0x5rr4cQzv7",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "舞台美術 (Scene Design)",
+			"specialization": "舞台設営 (Scene Design)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -2600,11 +2600,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "インテリア装飾 (Interior Decorating)"
+						"qualifier": "インテリア (Interior Decorating)"
 					},
 					"modifier": -4
 				},
@@ -2612,7 +2612,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
@@ -2624,7 +2624,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2634,7 +2634,7 @@
 		},
 		{
 			"id": "sRgf9-5G92sPN0tZs",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2652,7 +2652,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2661,7 +2661,7 @@
 		},
 		{
 			"id": "sM_di9y39TqbTQokP",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2679,7 +2679,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2689,7 +2689,7 @@
 		},
 		{
 			"id": "s38HO2qYj0r9TPpp9",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2715,11 +2715,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "インテリア装飾 (Interior Decorating)"
+						"qualifier": "インテリア (Interior Decorating)"
 					},
 					"modifier": -4
 				},
@@ -2727,11 +2727,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "舞台美術 (Scene Design)"
+						"qualifier": "舞台設営 (Scene Design)"
 					},
 					"modifier": -4
 				},
@@ -2739,7 +2739,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2748,7 +2748,7 @@
 		},
 		{
 			"id": "scbjqPHc79vyk21Vs",
-			"name": "芸術家 (Artist)",
+			"name": "美術 (Artist)",
 			"reference": "B179",
 			"tags": [
 				"Arts",
@@ -2774,11 +2774,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "インテリア装飾 (Interior Decorating)"
+						"qualifier": "インテリア (Interior Decorating)"
 					},
 					"modifier": -4
 				},
@@ -2786,11 +2786,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "舞台美術 (Scene Design)"
+						"qualifier": "舞台設営 (Scene Design)"
 					},
 					"modifier": -4
 				},
@@ -2798,7 +2798,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "芸術家 (Artist)"
+						"qualifier": "美術 (Artist)"
 					},
 					"modifier": -6
 				}
@@ -2833,7 +2833,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -2856,7 +2856,7 @@
 					"modifier": -6
 				}
 			],
-			"optional_specialization": "観察的 (Observational)",
+			"optional_specialization": "天体観測 (Observational)",
 			"tech_level": "",
 			"points": 1
 		},
@@ -3049,7 +3049,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -4
 				}
@@ -3066,7 +3066,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "拳銃 (Pistol)",
+			"specialization": "ピストル (Pistol)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -3089,7 +3089,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -4
 				}
@@ -3106,7 +3106,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "投射器 (Projector)",
+			"specialization": "プロジェクター (Projector)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -3233,7 +3233,7 @@
 				"Design",
 				"Invention"
 			],
-			"specialization": "クローニング (Cloning)",
+			"specialization": "クローン (Cloning)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -3295,7 +3295,7 @@
 				"Design",
 				"Invention"
 			],
-			"specialization": "組織工学 (Tissue Engineering)",
+			"specialization": "細胞工学 (Tissue Engineering)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -3631,7 +3631,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "ガス巨星 (Gas Giants)",
+			"specialization": "ガスジャイアント (Gas Giants)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3658,7 +3658,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "ガス巨星 (Gas Giants)",
+			"specialization": "ガスジャイアント (Gas Giants)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3686,7 +3686,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "過酷な地球型 (Hostile Terrestrial)",
+			"specialization": "有害大気 (Hostile Terrestrial)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3713,7 +3713,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "過酷な地球型 (Hostile Terrestrial)",
+			"specialization": "有害大気 (Hostile Terrestrial)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3741,7 +3741,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "氷矮星 (Ice Dwarfs)",
+			"specialization": "氷小惑星 (Ice Dwarfs)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3768,7 +3768,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "氷矮星 (Ice Dwarfs)",
+			"specialization": "氷小惑星 (Ice Dwarfs)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3796,7 +3796,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "氷の世界 (Ice Worlds)",
+			"specialization": "氷結世界 (Ice Worlds)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3823,7 +3823,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "氷の世界 (Ice Worlds)",
+			"specialization": "氷結世界 (Ice Worlds)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3851,7 +3851,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "岩石の世界 (Rock Worlds)",
+			"specialization": "岩石世界 (Rock Worlds)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3878,7 +3878,7 @@
 				"Natural Science",
 				"Plant"
 			],
-			"specialization": "岩石の世界 (Rock Worlds)",
+			"specialization": "岩石世界 (Rock Worlds)",
 			"difficulty": "iq/vh",
 			"defaults": [
 				{
@@ -3998,7 +3998,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "無動力 (Unpowered)"
+						"qualifier": "手こぎボート (Unpowered)"
 					},
 					"modifier": -4
 				},
@@ -4021,7 +4021,7 @@
 			"tags": [
 				"Vehicle"
 			],
-			"specialization": "大型パワーボート (Large Powerboat)",
+			"specialization": "大型発動機艇 (Large Powerboat)",
 			"difficulty": "dx/a",
 			"defaults": [
 				{
@@ -4064,7 +4064,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "無動力 (Unpowered)"
+						"qualifier": "手こぎボート (Unpowered)"
 					},
 					"modifier": -4
 				},
@@ -4106,7 +4106,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "大型パワーボート (Large Powerboat)"
+						"qualifier": "大型発動機艇 (Large Powerboat)"
 					},
 					"modifier": -2
 				},
@@ -4130,7 +4130,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "無動力 (Unpowered)"
+						"qualifier": "手こぎボート (Unpowered)"
 					},
 					"modifier": -3
 				}
@@ -4164,7 +4164,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "大型パワーボート (Large Powerboat)"
+						"qualifier": "大型発動機艇 (Large Powerboat)"
 					},
 					"modifier": -4
 				},
@@ -4188,7 +4188,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "無動力 (Unpowered)"
+						"qualifier": "手こぎボート (Unpowered)"
 					},
 					"modifier": -3
 				}
@@ -4203,7 +4203,7 @@
 			"tags": [
 				"Vehicle"
 			],
-			"specialization": "無動力 (Unpowered)",
+			"specialization": "手こぎボート (Unpowered)",
 			"difficulty": "dx/a",
 			"defaults": [
 				{
@@ -4222,7 +4222,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "大型パワーボート (Large Powerboat)"
+						"qualifier": "大型発動機艇 (Large Powerboat)"
 					},
 					"modifier": -4
 				},
@@ -4422,7 +4422,7 @@
 		},
 		{
 			"id": "s2z3WzGni2usyAjf3",
-			"name": "脳ハッキング (Brain Hacking)",
+			"name": "電脳侵入 (Brain Hacking)",
 			"reference": "B182",
 			"tags": [
 				"Criminal",
@@ -4489,7 +4489,7 @@
 		},
 		{
 			"id": "s1SqXRnoxCuktkPzv",
-			"name": "破壊打 (Breaking Blow)",
+			"name": "砕打 (Breaking Blow)",
 			"reference": "B182,MA55",
 			"tags": [
 				"Esoteric"
@@ -4607,7 +4607,7 @@
 		},
 		{
 			"id": "sZxAnSamN8pYyz6Iw",
-			"name": "魅了 (Captivate)",
+			"name": "聴衆魅了 (Captivate)",
 			"reference": "B191",
 			"tags": [
 				"Esoteric"
@@ -4622,7 +4622,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "暗示 (Suggest)"
+							"qualifier": "聴衆教唆 (Suggest)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -4693,7 +4693,7 @@
 		},
 		{
 			"id": "sB28HTR_MZyXLP90w",
-			"name": "地図作成 (Cartography)",
+			"name": "地図作製 (Cartography)",
 			"reference": "B183",
 			"tags": [
 				"Exploration",
@@ -4711,7 +4711,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -2
 				},
@@ -5248,7 +5248,7 @@
 				"Knowledge",
 				"Social"
 			],
-			"specialization": "ダンス (Dance)",
+			"specialization": "舞踊 (Dance)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -5283,7 +5283,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "詩作 (Poetry)"
+						"qualifier": "作詞 (Poetry)"
 					},
 					"modifier": -3
 				},
@@ -5291,7 +5291,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "文章作成 (Writing)"
+						"qualifier": "記録 (Writing)"
 					},
 					"modifier": -3
 				},
@@ -5360,7 +5360,7 @@
 				"Knowledge",
 				"Social"
 			],
-			"specialization": "視覚芸術 (Visual Arts)",
+			"specialization": "美術 (Visual Arts)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -5392,7 +5392,7 @@
 		},
 		{
 			"id": "sxglmNWmcsR5YcSDw",
-			"name": "料理 (Cooking)",
+			"name": "調理 (Cooking)",
 			"reference": "B185",
 			"tags": [
 				"Everyman"
@@ -5403,7 +5403,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "料理 (Cooking)"
+						"qualifier": "調理 (Cooking)"
 					},
 					"modifier": -2
 				},
@@ -5424,7 +5424,7 @@
 		},
 		{
 			"id": "sQ6d6Vd_CsdeNzbiV",
-			"name": "料理 (Cooking)",
+			"name": "調理 (Cooking)",
 			"reference": "B185",
 			"tags": [
 				"Everyman"
@@ -5449,7 +5449,7 @@
 		},
 		{
 			"id": "spcD4n1qGEgtMUX7M",
-			"name": "料理 (Cooking)",
+			"name": "調理 (Cooking)",
 			"reference": "B185",
 			"tags": [
 				"Everyman"
@@ -5474,7 +5474,7 @@
 		},
 		{
 			"id": "sZcWieaQhitPQdZ6m",
-			"name": "料理 (Cooking)",
+			"name": "調理 (Cooking)",
 			"reference": "B185",
 			"tags": [
 				"Everyman"
@@ -5586,7 +5586,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "暗号学 (Cryptology)"
+						"qualifier": "暗号研究 (Cryptology)"
 					},
 					"modifier": -5
 				}
@@ -5612,7 +5612,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "暗号学 (Cryptology)"
+						"qualifier": "暗号研究 (Cryptology)"
 					},
 					"modifier": -5
 				}
@@ -5639,7 +5639,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "暗号学 (Cryptology)"
+						"qualifier": "暗号研究 (Cryptology)"
 					},
 					"modifier": -5
 				}
@@ -5731,7 +5731,7 @@
 				"Knowledge",
 				"Social"
 			],
-			"specialization": "主要ニュース (Headline News)",
+			"specialization": "重大ニュース (Headline News)",
 			"difficulty": "iq/e",
 			"defaults": [
 				{
@@ -5769,7 +5769,7 @@
 				"Knowledge",
 				"Social"
 			],
-			"specialization": "ハイカルチャー (High Culture)",
+			"specialization": "上流社会 (High Culture)",
 			"difficulty": "iq/e",
 			"defaults": [
 				{
@@ -5805,7 +5805,7 @@
 				"Knowledge",
 				"Social"
 			],
-			"specialization": "人物 (People)",
+			"specialization": "人名 (People)",
 			"difficulty": "iq/e",
 			"defaults": [
 				{
@@ -5915,7 +5915,7 @@
 				"Knowledge",
 				"Social"
 			],
-			"specialization": "地域 (Regional)",
+			"specialization": "地方 (Regional)",
 			"difficulty": "iq/e",
 			"defaults": [
 				{
@@ -6836,7 +6836,7 @@
 				},
 				"specialization": {
 					"compare": "is",
-					"qualifier": "拳銃 (Pistol)"
+					"qualifier": "ピストル (Pistol)"
 				},
 				"modifier": -4
 			},
@@ -7343,7 +7343,7 @@
 				"Medical",
 				"Technical"
 			],
-			"specialization": "医療 (Medical)",
+			"specialization": "医療機器 (Medical)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -7358,7 +7358,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "医療 (Medical)"
+						"qualifier": "医療機器 (Medical)"
 					},
 					"modifier": -5
 				},
@@ -7393,7 +7393,7 @@
 			"tags": [
 				"Technical"
 			],
-			"specialization": "次元装置 (Parachronic)",
+			"specialization": "次元移動機器 (Parachronic)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -7408,7 +7408,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "次元装置 (Parachronic)"
+						"qualifier": "次元移動機器 (Parachronic)"
 					},
 					"modifier": -5
 				},
@@ -7493,7 +7493,7 @@
 			"tags": [
 				"Technical"
 			],
-			"specialization": "科学 (Scientific)",
+			"specialization": "学術機器 (Scientific)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -7508,7 +7508,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "科学 (Scientific)"
+						"qualifier": "学術機器 (Scientific)"
 					},
 					"modifier": -5
 				},
@@ -7546,7 +7546,7 @@
 				"Street",
 				"Technical"
 			],
-			"specialization": "セキュリティ (Security)",
+			"specialization": "保安システム (Security)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -7561,7 +7561,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "セキュリティ (Security)"
+						"qualifier": "保安システム (Security)"
 					},
 					"modifier": -5
 				},
@@ -7698,7 +7698,7 @@
 				"Spy",
 				"Technical"
 			],
-			"specialization": "監視 (Surveillance)",
+			"specialization": "調査機器 (Surveillance)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -7713,7 +7713,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "監視 (Surveillance)"
+						"qualifier": "調査機器 (Surveillance)"
 					},
 					"modifier": -5
 				},
@@ -8153,7 +8153,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "医療 (Medical)",
+			"specialization": "医療機器 (Medical)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -8168,7 +8168,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "医療 (Medical)"
+						"qualifier": "医療機器 (Medical)"
 					},
 					"modifier": -3
 				},
@@ -8204,7 +8204,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "次元装置 (Parachronic)",
+			"specialization": "次元移動機器 (Parachronic)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -8219,7 +8219,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "次元装置 (Parachronic)"
+						"qualifier": "次元移動機器 (Parachronic)"
 					},
 					"modifier": -3
 				},
@@ -8306,7 +8306,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "科学 (Scientific)",
+			"specialization": "学術機器 (Scientific)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -8321,7 +8321,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "科学 (Scientific)"
+						"qualifier": "学術機器 (Scientific)"
 					},
 					"modifier": -3
 				},
@@ -8357,7 +8357,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "セキュリティ (Security)",
+			"specialization": "保安システム (Security)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -8372,7 +8372,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "セキュリティ (Security)"
+						"qualifier": "保安システム (Security)"
 					},
 					"modifier": -3
 				},
@@ -8510,7 +8510,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "監視 (Surveillance)",
+			"specialization": "調査機器 (Surveillance)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -8525,7 +8525,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "監視 (Surveillance)"
+						"qualifier": "調査機器 (Surveillance)"
 					},
 					"modifier": -3
 				},
@@ -8624,7 +8624,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "重火器 (Heavy Weapons)"
+						"qualifier": "重兵器 (Heavy Weapons)"
 					},
 					"modifier": -6
 				}
@@ -8646,7 +8646,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8674,7 +8674,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "重火器 (Heavy Weapons)"
+						"qualifier": "重兵器 (Heavy Weapons)"
 					},
 					"modifier": -6
 				}
@@ -8696,7 +8696,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8746,7 +8746,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8792,7 +8792,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8842,7 +8842,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8870,7 +8870,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "解体 (Demolition)"
+						"qualifier": "爆破 (Demolition)"
 					},
 					"modifier": -6
 				}
@@ -8892,7 +8892,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8938,7 +8938,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -8984,7 +8984,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9042,7 +9042,7 @@
 								},
 								"specialization": {
 									"compare": "is",
-									"qualifier": "応用 (Applied)"
+									"qualifier": "応用数学 (Applied)"
 								}
 							}
 						]
@@ -9116,7 +9116,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9144,7 +9144,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "解体 (Demolition)"
+						"qualifier": "爆破 (Demolition)"
 					},
 					"modifier": -6
 				},
@@ -9174,7 +9174,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9224,7 +9224,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9252,7 +9252,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "次元装置 (Parachronic)"
+						"qualifier": "次元移動機器 (Parachronic)"
 					},
 					"modifier": -6
 				}
@@ -9278,7 +9278,7 @@
 								},
 								"specialization": {
 									"compare": "is",
-									"qualifier": "応用 (Applied)"
+									"qualifier": "応用数学 (Applied)"
 								}
 							}
 						]
@@ -9338,7 +9338,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9388,7 +9388,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9438,7 +9438,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9488,7 +9488,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9538,7 +9538,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -9592,7 +9592,7 @@
 								},
 								"specialization": {
 									"compare": "is",
-									"qualifier": "応用 (Applied)"
+									"qualifier": "応用数学 (Applied)"
 								}
 							}
 						]
@@ -9612,7 +9612,7 @@
 		},
 		{
 			"id": "sdmOQoMqn3K1c3_ov",
-			"name": "虜化 (Enthrallment)",
+			"name": "話術 (Enthrallment)",
 			"reference": "B191",
 			"tags": [
 				"Esoteric"
@@ -9669,7 +9669,7 @@
 		},
 		{
 			"id": "srxSMYwpMihXMmD5a",
-			"name": "性技 (Erotic Art)",
+			"name": "性愛術 (Erotic Art)",
 			"reference": "B192",
 			"tags": [
 				"Social"
@@ -9775,7 +9775,7 @@
 				"Scholarly",
 				"Spy"
 			],
-			"specialization": "コンピュータセキュリティ (Computer Security)",
+			"specialization": "コンピュータ･セキュリティ (Computer Security)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9787,7 +9787,7 @@
 				"Knowledge",
 				"Scholarly"
 			],
-			"specialization": "陰謀論 (Conspiracy Theory)",
+			"specialization": "陰謀説 (Conspiracy Theory)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9815,7 +9815,7 @@
 				"Natural Science",
 				"Scholarly"
 			],
-			"specialization": "疫学 (Epidemiology)",
+			"specialization": "免疫学 (Epidemiology)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9841,7 +9841,7 @@
 				"Military",
 				"Scholarly"
 			],
-			"specialization": "軍事学 (Military Science)",
+			"specialization": "軍事科学 (Military Science)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9882,7 +9882,7 @@
 				"Occult",
 				"Scholarly"
 			],
-			"specialization": "超能力 (Psionics)",
+			"specialization": "超能力研究 (Psionics)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9896,7 +9896,7 @@
 				"Scholarly",
 				"Social Sciences"
 			],
-			"specialization": "死学 (Thanatology)",
+			"specialization": "冥界学 (Thanatology)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9910,7 +9910,7 @@
 				"Scholarly",
 				"Social Sciences"
 			],
-			"specialization": "異星生物学 (Xenology)",
+			"specialization": "異種族学 (Xenology)",
 			"difficulty": "iq/h",
 			"points": 1
 		},
@@ -9987,7 +9987,7 @@
 				"Street",
 				"Technical"
 			],
-			"specialization": "解体 (Demolition)",
+			"specialization": "爆破 (Demolition)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -10194,7 +10194,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "解体 (Demolition)"
+						"qualifier": "爆破 (Demolition)"
 					},
 					"modifier": -2
 				},
@@ -10212,7 +10212,7 @@
 		},
 		{
 			"id": "sy8miYImrH3fYmTAL",
-			"name": "鷹狩り (Falconry)",
+			"name": "鷹匠 (Falconry)",
 			"reference": "B194",
 			"tags": [
 				"Animal"
@@ -10240,7 +10240,7 @@
 		},
 		{
 			"id": "sxvdYLe6aBGDF208V",
-			"name": "農業 (Farming)",
+			"name": "農園 (Farming)",
 			"reference": "B194",
 			"tags": [
 				"Plant"
@@ -10263,7 +10263,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "園芸 (Gardening)"
+						"qualifier": "造園 (Gardening)"
 					},
 					"modifier": -3
 				}
@@ -10332,7 +10332,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "長物 (Long Arm)",
+			"specialization": "大型銃器 (Long Arm)",
 			"difficulty": "dx/e",
 			"points": 1
 		},
@@ -10345,7 +10345,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "拳銃 (Pistol)",
+			"specialization": "ピストル (Pistol)",
 			"difficulty": "dx/e",
 			"points": 1
 		},
@@ -10579,7 +10579,7 @@
 		},
 		{
 			"id": "s8xJ9sNlYaXiyd-va",
-			"name": "くすねる (Filch)",
+			"name": "窃盗 (Filch)",
 			"reference": "B195",
 			"tags": [
 				"Criminal",
@@ -10596,7 +10596,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "スリ (Pickpocket)"
+						"qualifier": "すり (Pickpocket)"
 					},
 					"modifier": -4
 				},
@@ -10671,7 +10671,7 @@
 		},
 		{
 			"id": "sQHalgIcHaJaMxuWp",
-			"name": "火吹き芸 (Fire Eating)",
+			"name": "火喰い (Fire Eating)",
 			"reference": "B195",
 			"tags": [
 				"Arts",
@@ -10957,7 +10957,7 @@
 		},
 		{
 			"id": "sxSlxLiSgB95HINP_",
-			"name": "押し入り (Forced Entry)",
+			"name": "強行突入 (Forced Entry)",
 			"reference": "B196",
 			"tags": [
 				"Criminal",
@@ -11253,7 +11253,7 @@
 		},
 		{
 			"id": "slL5EpCi-j8R3dv5U",
-			"name": "前進観測 (Forward Observer)",
+			"name": "前方観測 (Forward Observer)",
 			"reference": "B196",
 			"tags": [
 				"Military"
@@ -11337,7 +11337,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "統計学 (Statistics)"
+						"qualifier": "統計 (Statistics)"
 					},
 					"modifier": -5
 				}
@@ -11363,7 +11363,7 @@
 		},
 		{
 			"id": "sjjIH1hLuX-mkv5ZH",
-			"name": "園芸 (Gardening)",
+			"name": "造園 (Gardening)",
 			"reference": "B197",
 			"tags": [
 				"Plant"
@@ -11378,7 +11378,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "農業 (Farming)"
+						"qualifier": "農園 (Farming)"
 					},
 					"modifier": -3
 				}
@@ -11405,7 +11405,7 @@
 		},
 		{
 			"id": "saASfKGaX67ubxQZh",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
@@ -11446,7 +11446,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11456,13 +11456,13 @@
 		},
 		{
 			"id": "sBY8MYUbaEaP2O3Qz",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "物理, 地球型 (Physical, Earthlike)",
+			"specialization": "自然地理学、地球型 (Physical, Earthlike)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11497,7 +11497,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11507,13 +11507,13 @@
 		},
 		{
 			"id": "sPGhGb1l1nWtk_Onu",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "物理, ガス巨星 (Physical, Gas Giants)",
+			"specialization": "自然地理学、ガスジャイアント (Physical, Gas Giants)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11528,7 +11528,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ガス巨星 (Gas Giants)"
+						"qualifier": "ガスジャイアント (Gas Giants)"
 					},
 					"modifier": -4
 				},
@@ -11548,7 +11548,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11558,13 +11558,13 @@
 		},
 		{
 			"id": "sl1RJFqh65AyyKG2A",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "物理, 過酷な地球型 (Physical, Hostile Terrestrial)",
+			"specialization": "自然地理学、有害大気 (Physical, Hostile Terrestrial)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11579,7 +11579,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "過酷な地球型 (Hostile Terrestrial)"
+						"qualifier": "有害大気 (Hostile Terrestrial)"
 					},
 					"modifier": -4
 				},
@@ -11599,7 +11599,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11609,13 +11609,13 @@
 		},
 		{
 			"id": "sPCI0jVRB3E7KNudW",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "物理, 氷矮星 (Physical, Ice Dwarfs)",
+			"specialization": "自然地理学、氷小惑星 (Physical, Ice Dwarfs)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11630,7 +11630,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "氷矮星 (Ice Dwarfs)"
+						"qualifier": "氷小惑星 (Ice Dwarfs)"
 					},
 					"modifier": -4
 				},
@@ -11650,7 +11650,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11660,13 +11660,13 @@
 		},
 		{
 			"id": "shTROHFLzbwuPPhZZ",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "物理, 氷の世界 (Physical, Ice Worlds)",
+			"specialization": "自然地理学、氷結世界 (Physical, Ice Worlds)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11681,7 +11681,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "氷の世界 (Ice Worlds)"
+						"qualifier": "氷結世界 (Ice Worlds)"
 					},
 					"modifier": -4
 				},
@@ -11701,7 +11701,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11711,13 +11711,13 @@
 		},
 		{
 			"id": "s2GSiOkSFA_HOnafa",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "物理, 岩石の世界 (Physical, Rock Worlds)",
+			"specialization": "自然地理学、岩石世界 (Physical, Rock Worlds)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11732,7 +11732,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "岩石の世界 (Rock Worlds)"
+						"qualifier": "岩石世界 (Rock Worlds)"
 					},
 					"modifier": -4
 				},
@@ -11752,7 +11752,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11762,13 +11762,13 @@
 		},
 		{
 			"id": "sR-OvLtUXzXoPy9Ab",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "政治 (Political)",
+			"specialization": "政治地理学 (Political)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11787,7 +11787,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11797,13 +11797,13 @@
 		},
 		{
 			"id": "spB65Bj2vTHoTpCYE",
-			"name": "地理学 (Geography)",
+			"name": "地理 (Geography)",
 			"reference": "B198",
 			"tags": [
 				"Humanities",
 				"Social Sciences"
 			],
-			"specialization": "地域 (Regional)",
+			"specialization": "地方地理学 (Regional)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11822,7 +11822,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"modifier": -5
 				}
@@ -11848,11 +11848,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, 地球型 (Physical, Earthlike)"
+						"qualifier": "自然地理学、地球型 (Physical, Earthlike)"
 					},
 					"modifier": -4
 				},
@@ -11860,7 +11860,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -11886,11 +11886,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, 地球型 (Physical, Earthlike)"
+						"qualifier": "自然地理学、地球型 (Physical, Earthlike)"
 					},
 					"modifier": -4
 				},
@@ -11898,7 +11898,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -11913,7 +11913,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "ガス巨星 (Gas Giants)",
+			"specialization": "ガスジャイアント (Gas Giants)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11924,11 +11924,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, ガス巨星 (Physical, Gas Giants)"
+						"qualifier": "自然地理学、ガスジャイアント (Physical, Gas Giants)"
 					},
 					"modifier": -4
 				},
@@ -11936,7 +11936,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -11951,7 +11951,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "過酷な地球型 (Hostile Terrestrial)",
+			"specialization": "有害大気 (Hostile Terrestrial)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -11962,11 +11962,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, 過酷な地球型 (Physical, Hostile Terrestrial)"
+						"qualifier": "自然地理学、有害大気 (Physical, Hostile Terrestrial)"
 					},
 					"modifier": -4
 				},
@@ -11974,7 +11974,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -11989,7 +11989,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "氷矮星 (Ice Dwarfs)",
+			"specialization": "氷小惑星 (Ice Dwarfs)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -12000,11 +12000,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, 氷矮星 (Physical, Ice Dwarfs)"
+						"qualifier": "自然地理学、氷小惑星 (Physical, Ice Dwarfs)"
 					},
 					"modifier": -4
 				},
@@ -12012,7 +12012,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -12027,7 +12027,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "氷の世界 (Ice Worlds)",
+			"specialization": "氷結世界 (Ice Worlds)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -12038,11 +12038,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, 氷の世界 (Physical, Ice Worlds)"
+						"qualifier": "自然地理学、氷結世界 (Physical, Ice Worlds)"
 					},
 					"modifier": -4
 				},
@@ -12050,7 +12050,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -12065,7 +12065,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "岩石の世界 (Rock Worlds)",
+			"specialization": "岩石世界 (Rock Worlds)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -12076,11 +12076,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地理学 (Geography)"
+						"qualifier": "地理 (Geography)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "物理, 岩石の世界 (Physical, Rock Worlds)"
+						"qualifier": "自然地理学、岩石世界 (Physical, Rock Worlds)"
 					},
 					"modifier": -4
 				},
@@ -12088,7 +12088,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "探鉱 (Prospecting)"
+						"qualifier": "採掘 (Prospecting)"
 					},
 					"modifier": -5
 				}
@@ -12098,7 +12098,7 @@
 		},
 		{
 			"id": "sGz21GskAlJXL1hYP",
-			"name": "身振り (Gesture)",
+			"name": "身ぶり (Gesture)",
 			"reference": "B198",
 			"tags": [
 				"Social"
@@ -12303,7 +12303,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "威圧 (Intimidation)"
+									"qualifier": "脅迫 (Intimidation)"
 								}
 							},
 							{
@@ -12311,7 +12311,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "指導力 (Leadership)"
+									"qualifier": "指揮 (Leadership)"
 								}
 							}
 						]
@@ -12328,7 +12328,7 @@
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "振付 (Choreography)",
+			"specialization": "振り付け (Choreography)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -12365,7 +12365,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "威圧 (Intimidation)"
+									"qualifier": "脅迫 (Intimidation)"
 								}
 							},
 							{
@@ -12373,7 +12373,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "指導力 (Leadership)"
+									"qualifier": "指揮 (Leadership)"
 								}
 							}
 						]
@@ -12443,7 +12443,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "威圧 (Intimidation)"
+									"qualifier": "脅迫 (Intimidation)"
 								}
 							},
 							{
@@ -12451,7 +12451,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "指導力 (Leadership)"
+									"qualifier": "指揮 (Leadership)"
 								}
 							}
 						]
@@ -12518,7 +12518,7 @@
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "演出 (Directing)",
+			"specialization": "監督 (Directing)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -12555,7 +12555,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "威圧 (Intimidation)"
+									"qualifier": "脅迫 (Intimidation)"
 								}
 							},
 							{
@@ -12563,7 +12563,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "指導力 (Leadership)"
+									"qualifier": "指揮 (Leadership)"
 								}
 							}
 						]
@@ -12588,7 +12588,7 @@
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "殺陣振付 (Fight Choreography)",
+			"specialization": "アクション監督 (Fight Choreography)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -12625,7 +12625,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "威圧 (Intimidation)"
+									"qualifier": "脅迫 (Intimidation)"
 								}
 							},
 							{
@@ -12633,7 +12633,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "指導力 (Leadership)"
+									"qualifier": "指揮 (Leadership)"
 								}
 							}
 						]
@@ -12771,7 +12771,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "機関銃 (Machine Gun)",
+			"specialization": "マシンガン (Machine Gun)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -12883,7 +12883,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "ジャイロック (Gyroc)",
+			"specialization": "ロケット銃 (Gyroc)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -12966,7 +12966,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ジャイロック (Gyroc)"
+						"qualifier": "ロケット銃 (Gyroc)"
 					},
 					"modifier": -4
 				},
@@ -13002,7 +13002,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -2
 				},
@@ -13082,7 +13082,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ジャイロック (Gyroc)"
+						"qualifier": "ロケット銃 (Gyroc)"
 					},
 					"modifier": -4
 				},
@@ -13118,7 +13118,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -2
 				},
@@ -13171,7 +13171,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "拳銃 (Pistol)",
+			"specialization": "ピストル (Pistol)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -13198,7 +13198,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ジャイロック (Gyroc)"
+						"qualifier": "ロケット銃 (Gyroc)"
 					},
 					"modifier": -4
 				},
@@ -13246,7 +13246,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -4
 				},
@@ -13326,7 +13326,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ジャイロック (Gyroc)"
+						"qualifier": "ロケット銃 (Gyroc)"
 					},
 					"modifier": -4
 				},
@@ -13374,7 +13374,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -2
 				},
@@ -13454,7 +13454,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ジャイロック (Gyroc)"
+						"qualifier": "ロケット銃 (Gyroc)"
 					},
 					"modifier": -4
 				},
@@ -13502,7 +13502,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -2
 				},
@@ -13570,7 +13570,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ジャイロック (Gyroc)"
+						"qualifier": "ロケット銃 (Gyroc)"
 					},
 					"modifier": -4
 				},
@@ -13618,7 +13618,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "拳銃 (Pistol)"
+						"qualifier": "ピストル (Pistol)"
 					},
 					"modifier": -2
 				},
@@ -13789,7 +13789,7 @@
 		},
 		{
 			"id": "suh8p7dvxGAH0tzsX",
-			"name": "薬草知識 (Herb Lore)",
+			"name": "草木秘伝 (Herb Lore)",
 			"reference": "B199",
 			"tags": [
 				"Plant"
@@ -13843,7 +13843,7 @@
 				"Magical",
 				"Occult"
 			],
-			"specialization": "悪魔知識 (Demon Lore)",
+			"specialization": "悪魔伝承 (Demon Lore)",
 			"difficulty": "iq/a",
 			"points": 1
 		},
@@ -13867,7 +13867,7 @@
 				"Magical",
 				"Occult"
 			],
-			"specialization": "妖精知識 (Faerie Lore)",
+			"specialization": "妖精伝承 (Faerie Lore)",
 			"difficulty": "iq/a",
 			"points": 1
 		},
@@ -13880,7 +13880,7 @@
 				"Magical",
 				"Occult"
 			],
-			"specialization": "精霊知識 (Spirit Lore)",
+			"specialization": "霊伝承 (Spirit Lore)",
 			"difficulty": "iq/a",
 			"points": 1
 		},
@@ -14081,11 +14081,11 @@
 				"type": "skill",
 				"name": {
 					"compare": "is",
-					"qualifier": "物真似 (Mimicry)"
+					"qualifier": "声まね (Mimicry)"
 				},
 				"specialization": {
 					"compare": "is",
-					"qualifier": "話し言葉 (Speech)"
+					"qualifier": "声帯模写 (Speech)"
 				},
 				"modifier": -3
 			},
@@ -14128,7 +14128,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "ブレス (Breath)",
+			"specialization": "息 (Breath)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -14202,7 +14202,7 @@
 		},
 		{
 			"id": "sPyZ0zxFI-Kygrzie",
-			"name": "情報分析 (Intelligence Analysis)",
+			"name": "諜報分析 (Intelligence Analysis)",
 			"reference": "B201",
 			"tags": [
 				"Military",
@@ -14215,7 +14215,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "情報分析 (Intelligence Analysis)"
+						"qualifier": "諜報分析 (Intelligence Analysis)"
 					},
 					"modifier": -2
 				},
@@ -14237,7 +14237,7 @@
 		},
 		{
 			"id": "sUGrqFOK8iCyjAOiq",
-			"name": "情報分析 (Intelligence Analysis)",
+			"name": "諜報分析 (Intelligence Analysis)",
 			"reference": "B201",
 			"tags": [
 				"Military",
@@ -14265,7 +14265,7 @@
 		},
 		{
 			"id": "sDWPPGbydybj2llAe",
-			"name": "情報分析 (Intelligence Analysis)",
+			"name": "諜報分析 (Intelligence Analysis)",
 			"reference": "B201",
 			"tags": [
 				"Military",
@@ -14310,7 +14310,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "威圧 (Intimidation)"
+						"qualifier": "脅迫 (Intimidation)"
 					},
 					"modifier": -3
 				},
@@ -14327,7 +14327,7 @@
 		},
 		{
 			"id": "shun-iitiwyWbrGcF",
-			"name": "威圧 (Intimidation)",
+			"name": "脅迫 (Intimidation)",
 			"reference": "B202",
 			"tags": [
 				"Criminal",
@@ -14354,7 +14354,7 @@
 		},
 		{
 			"id": "s95OvIZ9p5QRj0cz6",
-			"name": "隠形術 (Invisibility Art)",
+			"name": "不可視 (Invisibility Art)",
 			"reference": "B202",
 			"tags": [
 				"Esoteric"
@@ -14779,7 +14779,7 @@
 		},
 		{
 			"id": "sM7ZMtDfhhFCJkt1X",
-			"name": "結び (Knot-Tying)",
+			"name": "紐結び (Knot-Tying)",
 			"reference": "B203,MA58",
 			"tags": [
 				"Everyman"
@@ -14933,7 +14933,7 @@
 		},
 		{
 			"id": "sSxGnNPMXyZpZKoFZ",
-			"name": "指導力 (Leadership)",
+			"name": "指揮 (Leadership)",
 			"reference": "B204",
 			"tags": [
 				"Military",
@@ -15279,7 +15279,7 @@
 		},
 		{
 			"id": "s_KN_9-Qka4xk40ns",
-			"name": "機械工 (Machinist)",
+			"name": "修理工 (Machinist)",
 			"reference": "B206",
 			"tags": [
 				"Maintenance",
@@ -15476,7 +15476,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "応用 (Applied)",
+			"specialization": "応用数学 (Applied)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -15510,7 +15510,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "計算機科学 (Computer Science)",
+			"specialization": "コンピュータ科学 (Computer Science)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -15536,7 +15536,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "暗号学 (Cryptology)",
+			"specialization": "暗号研究 (Cryptology)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -15562,7 +15562,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "純粋 (Pure)",
+			"specialization": "純粋数学 (Pure)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -15598,7 +15598,7 @@
 			"tags": [
 				"Natural Science"
 			],
-			"specialization": "統計学 (Statistics)",
+			"specialization": "統計 (Statistics)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -15628,7 +15628,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地図作成 (Cartography)"
+						"qualifier": "地図作製 (Cartography)"
 					},
 					"modifier": -3
 				},
@@ -15675,7 +15675,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -15722,7 +15722,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -15746,7 +15746,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "反物質炉 (Antimatter Reactor)",
+			"specialization": "反物質反応炉 (Antimatter Reactor)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -15769,7 +15769,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -15816,7 +15816,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -15863,7 +15863,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -15910,7 +15910,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -15957,7 +15957,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16004,7 +16004,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16051,7 +16051,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16075,7 +16075,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "核分裂炉 (Fission Reactor)",
+			"specialization": "核分裂反応炉 (Fission Reactor)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -16098,7 +16098,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16145,7 +16145,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16192,7 +16192,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16239,7 +16239,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16263,7 +16263,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "核融合炉 (Fusion Reactor)",
+			"specialization": "核融合反応炉 (Fusion Reactor)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -16286,7 +16286,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16333,7 +16333,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16380,7 +16380,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16427,7 +16427,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16474,7 +16474,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16521,7 +16521,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16568,7 +16568,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16615,7 +16615,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16662,7 +16662,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16709,7 +16709,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16756,7 +16756,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16803,7 +16803,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16850,7 +16850,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16897,7 +16897,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16944,7 +16944,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -16991,7 +16991,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17038,7 +17038,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17085,7 +17085,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17132,7 +17132,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17179,7 +17179,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17226,7 +17226,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17273,7 +17273,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17320,7 +17320,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17344,7 +17344,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "無反動推進器 (Reactionless Thrusters)",
+			"specialization": "無反動推進 (Reactionless Thrusters)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -17367,7 +17367,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17414,7 +17414,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17461,7 +17461,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17484,7 +17484,7 @@
 				"Maintenance",
 				"Repair"
 			],
-			"specialization": "蒸気機関 (Steam Engine)",
+			"specialization": "蒸気エンジン (Steam Engine)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -17507,7 +17507,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17554,7 +17554,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17601,7 +17601,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17648,7 +17648,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17695,7 +17695,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -17742,7 +17742,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "機械工 (Machinist)"
+						"qualifier": "修理工 (Machinist)"
 					},
 					"modifier": -5
 				},
@@ -18082,7 +18082,7 @@
 		},
 		{
 			"id": "stje_ceeRBjgTbsna",
-			"name": "物真似 (Mimicry)",
+			"name": "声まね (Mimicry)",
 			"reference": "B210",
 			"tags": [
 				"Animal",
@@ -18091,7 +18091,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "動物の鳴き声 (Animal Sounds)",
+			"specialization": "動物の声 (Animal Sounds)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -18110,11 +18110,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "物真似 (Mimicry)"
+						"qualifier": "声まね (Mimicry)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "鳥の鳴き声 (Bird Calls)"
+						"qualifier": "鳥の声 (Bird Calls)"
 					},
 					"modifier": -6
 				}
@@ -18123,7 +18123,7 @@
 		},
 		{
 			"id": "sgZ77vcEFm00N-2h9",
-			"name": "物真似 (Mimicry)",
+			"name": "声まね (Mimicry)",
 			"reference": "B210",
 			"tags": [
 				"Animal",
@@ -18132,7 +18132,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "鳥の鳴き声 (Bird Calls)",
+			"specialization": "鳥の声 (Bird Calls)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -18151,11 +18151,11 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "物真似 (Mimicry)"
+						"qualifier": "声まね (Mimicry)"
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "動物の鳴き声 (Animal Sounds)"
+						"qualifier": "動物の声 (Animal Sounds)"
 					},
 					"modifier": -6
 				}
@@ -18164,13 +18164,13 @@
 		},
 		{
 			"id": "sZUqmNvoPDU4lcBFr",
-			"name": "物真似 (Mimicry)",
+			"name": "声まね (Mimicry)",
 			"reference": "B210",
 			"tags": [
 				"Arts",
 				"Entertainment"
 			],
-			"specialization": "話し言葉 (Speech)",
+			"specialization": "声帯模写 (Speech)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -18278,7 +18278,7 @@
 				"type": "skill",
 				"name": {
 					"compare": "is",
-					"qualifier": "写真 (Photography)"
+					"qualifier": "写真撮影 (Photography)"
 				},
 				"modifier": -3
 			},
@@ -18323,7 +18323,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "詩作 (Poetry)"
+						"qualifier": "作詞 (Poetry)"
 					},
 					"modifier": -2
 				}
@@ -18332,7 +18332,7 @@
 		},
 		{
 			"id": "s9BP8qACIfSLdJ5Pk",
-			"name": "音楽の影響力 (Musical Influence)",
+			"name": "超演奏 (Musical Influence)",
 			"reference": "B210",
 			"tags": [
 				"Esoteric"
@@ -18632,7 +18632,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "陸上 (Land)"
+						"qualifier": "地上 (Land)"
 					},
 					"modifier": -2
 				},
@@ -18644,7 +18644,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "海 (Sea)"
+						"qualifier": "海上 (Sea)"
 					},
 					"modifier": -2
 				}
@@ -18681,7 +18681,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "陸上 (Land)"
+						"qualifier": "地上 (Land)"
 					},
 					"modifier": -2
 				},
@@ -18693,7 +18693,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "海 (Sea)"
+						"qualifier": "海上 (Sea)"
 					},
 					"modifier": -2
 				}
@@ -18711,7 +18711,7 @@
 				"Technical",
 				"Vehicle"
 			],
-			"specialization": "ハイパースペース (Hyperspace)",
+			"specialization": "超空間 (Hyperspace)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -18730,7 +18730,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "応用 (Applied)"
+						"qualifier": "応用数学 (Applied)"
 					},
 					"modifier": -4
 				},
@@ -18760,7 +18760,7 @@
 				"Technical",
 				"Vehicle"
 			],
-			"specialization": "陸上 (Land)",
+			"specialization": "地上 (Land)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -18771,7 +18771,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "地図作成 (Cartography)"
+						"qualifier": "地図作製 (Cartography)"
 					},
 					"modifier": -4
 				},
@@ -18807,7 +18807,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "海 (Sea)"
+						"qualifier": "海上 (Sea)"
 					},
 					"modifier": -2
 				},
@@ -18837,7 +18837,7 @@
 				"Technical",
 				"Vehicle"
 			],
-			"specialization": "海 (Sea)",
+			"specialization": "海上 (Sea)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -18876,7 +18876,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "陸上 (Land)"
+						"qualifier": "地上 (Land)"
 					},
 					"modifier": -2
 				}
@@ -18913,7 +18913,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "応用 (Applied)"
+						"qualifier": "応用数学 (Applied)"
 					},
 					"modifier": -4
 				},
@@ -18925,7 +18925,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ハイパースペース (Hyperspace)"
+						"qualifier": "超空間 (Hyperspace)"
 					},
 					"modifier": -5
 				}
@@ -19121,7 +19121,7 @@
 				},
 				"specialization": {
 					"compare": "is",
-					"qualifier": "拳銃 (Pistol)"
+					"qualifier": "ピストル (Pistol)"
 				},
 				"modifier": -4
 			},
@@ -19174,7 +19174,7 @@
 		},
 		{
 			"id": "sM7zEW0oDYHNZZuWo",
-			"name": "荷造り (Packing)",
+			"name": "荷役 (Packing)",
 			"reference": "B212",
 			"tags": [
 				"Animal"
@@ -19193,7 +19193,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ウマ科 (Equines)"
+						"qualifier": "馬 (Equines)"
 					},
 					"modifier": -5
 				}
@@ -19241,7 +19241,7 @@
 				"Natural Science",
 				"Social Sciences"
 			],
-			"specialization": "微古生物学 (Micropaleontology)",
+			"specialization": "古微生物学 (Micropaleontology)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -19273,7 +19273,7 @@
 				"Natural Science",
 				"Social Sciences"
 			],
-			"specialization": "古人類学 (Paleoanthropology)",
+			"specialization": "古代人類学 (Paleoanthropology)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -19469,7 +19469,7 @@
 		},
 		{
 			"id": "sgRw2JNHI1k5VE8K8",
-			"name": "説得 (Persuade)",
+			"name": "聴衆説得 (Persuade)",
 			"reference": "B191",
 			"tags": [
 				"Esoteric"
@@ -19536,7 +19536,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "薬草知識 (Herb Lore)"
+						"qualifier": "草木秘伝 (Herb Lore)"
 					},
 					"modifier": -5
 				},
@@ -19575,7 +19575,7 @@
 				"Invention",
 				"Medical"
 			],
-			"specialization": "合成 (Synthetic)",
+			"specialization": "化学薬 (Synthetic)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -19622,7 +19622,7 @@
 		},
 		{
 			"id": "sWZxYKexOd29DFrRI",
-			"name": "写真 (Photography)",
+			"name": "写真撮影 (Photography)",
 			"reference": "B213",
 			"tags": [
 				"Arts",
@@ -19728,7 +19728,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -19763,7 +19763,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "応用 (Applied)"
+							"qualifier": "応用数学 (Applied)"
 						}
 					}
 				]
@@ -19807,7 +19807,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"modifier": -5
 				}
@@ -19817,7 +19817,7 @@
 		},
 		{
 			"id": "ss81pfyKeFBFEpPw2",
-			"name": "スリ (Pickpocket)",
+			"name": "すり (Pickpocket)",
 			"reference": "B213",
 			"tags": [
 				"Criminal",
@@ -19833,7 +19833,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "くすねる (Filch)"
+						"qualifier": "窃盗 (Filch)"
 					},
 					"modifier": -5
 				},
@@ -20656,7 +20656,7 @@
 		},
 		{
 			"id": "sLieqGSSKI8lwEkv5",
-			"name": "詩作 (Poetry)",
+			"name": "作詞 (Poetry)",
 			"reference": "B214",
 			"tags": [
 				"Arts",
@@ -20672,7 +20672,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "文章作成 (Writing)"
+						"qualifier": "記録 (Writing)"
 					},
 					"modifier": -5
 				}
@@ -20962,7 +20962,7 @@
 		},
 		{
 			"id": "ssj5Oq-3-vH-bQ1AL",
-			"name": "探鉱 (Prospecting)",
+			"name": "採掘 (Prospecting)",
 			"reference": "B216",
 			"tags": [
 				"Exploration",
@@ -21449,7 +21449,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "文章作成 (Writing)"
+						"qualifier": "記録 (Writing)"
 					},
 					"modifier": -3
 				}
@@ -21766,7 +21766,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ウマ科 (Equines)"
+						"qualifier": "馬 (Equines)"
 					},
 					"modifier": -3
 				}
@@ -22087,7 +22087,7 @@
 				"Military",
 				"Social"
 			],
-			"specialization": "軍 (Military)",
+			"specialization": "軍隊 (Military)",
 			"difficulty": "iq/e",
 			"defaults": [
 				{
@@ -22173,7 +22173,7 @@
 		},
 		{
 			"id": "sQ2Nj_TqMYKV7skUF",
-			"name": "調達 (Scrounging)",
+			"name": "拾集 (Scrounging)",
 			"reference": "B218",
 			"tags": [
 				"Criminal",
@@ -22250,7 +22250,7 @@
 		},
 		{
 			"id": "sW_dr_6QZxz1zrODT",
-			"name": "捜索 (Search)",
+			"name": "発見 (Search)",
 			"reference": "B219",
 			"tags": [
 				"Police",
@@ -22292,7 +22292,7 @@
 				},
 				"specialization": {
 					"compare": "is",
-					"qualifier": "解体 (Demolition)"
+					"qualifier": "爆破 (Demolition)"
 				},
 				"modifier": -2
 			},
@@ -22319,7 +22319,7 @@
 		},
 		{
 			"id": "sLAU6vDBL4XaQNS0z",
-			"name": "色気 (Sex Appeal)",
+			"name": "性的誘惑 (Sex Appeal)",
 			"reference": "B219",
 			"tags": [
 				"Social"
@@ -22439,7 +22439,7 @@
 				"Melee Combat",
 				"Weapon"
 			],
-			"specialization": "盾 (Shield)",
+			"specialization": "シールド (Shield)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -22505,7 +22505,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					},
 					{
@@ -22577,7 +22577,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					},
 					{
@@ -22623,7 +22623,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "大型パワーボート (Large Powerboat)"
+						"qualifier": "大型発動機艇 (Large Powerboat)"
 					},
 					"modifier": -5
 				},
@@ -22661,7 +22661,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "海 (Sea)"
+							"qualifier": "海上 (Sea)"
 						}
 					},
 					{
@@ -22669,7 +22669,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					}
 				]
@@ -22753,7 +22753,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					}
 				]
@@ -22829,7 +22829,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "ハイパースペース (Hyperspace)"
+							"qualifier": "超空間 (Hyperspace)"
 						}
 					},
 					{
@@ -22837,7 +22837,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					}
 				]
@@ -22863,7 +22863,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "潜水艦乗り (Submariner)"
+						"qualifier": "潜水艦乗員 (Submariner)"
 					},
 					"modifier": -5
 				},
@@ -22889,7 +22889,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "潜水艦乗り (Submariner)"
+							"qualifier": "潜水艦乗員 (Submariner)"
 						}
 					},
 					{
@@ -22901,7 +22901,7 @@
 						},
 						"specialization": {
 							"compare": "is",
-							"qualifier": "海 (Sea)"
+							"qualifier": "海上 (Sea)"
 						}
 					},
 					{
@@ -22909,7 +22909,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "指導力 (Leadership)"
+							"qualifier": "指揮 (Leadership)"
 						}
 					}
 				]
@@ -23059,7 +23059,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "くすねる (Filch)"
+						"qualifier": "窃盗 (Filch)"
 					},
 					"modifier": -5
 				}
@@ -23391,7 +23391,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "槍 (Spear)"
+						"qualifier": "槍投げ (Spear)"
 					},
 					"modifier": -4
 				}
@@ -23546,7 +23546,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "情報分析 (Intelligence Analysis)"
+						"qualifier": "諜報分析 (Intelligence Analysis)"
 					},
 					"modifier": -6
 				},
@@ -23576,7 +23576,7 @@
 			"tags": [
 				"Military"
 			],
-			"specialization": "陸上 (Land)",
+			"specialization": "地上戦 (Land)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -23587,7 +23587,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "情報分析 (Intelligence Analysis)"
+						"qualifier": "諜報分析 (Intelligence Analysis)"
 					},
 					"modifier": -6
 				},
@@ -23617,7 +23617,7 @@
 			"tags": [
 				"Military"
 			],
-			"specialization": "海軍 (Naval)",
+			"specialization": "海戦 (Naval)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -23628,7 +23628,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "情報分析 (Intelligence Analysis)"
+						"qualifier": "諜報分析 (Intelligence Analysis)"
 					},
 					"modifier": -6
 				},
@@ -23658,7 +23658,7 @@
 			"tags": [
 				"Military"
 			],
-			"specialization": "宇宙 (Space)",
+			"specialization": "宇宙戦 (Space)",
 			"difficulty": "iq/h",
 			"defaults": [
 				{
@@ -23669,7 +23669,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "情報分析 (Intelligence Analysis)"
+						"qualifier": "諜報分析 (Intelligence Analysis)"
 					},
 					"modifier": -6
 				},
@@ -23845,7 +23845,7 @@
 		},
 		{
 			"id": "saSMvQLBSkJb2Ln1l",
-			"name": "潜水艦乗り (Submariner)",
+			"name": "潜水艦乗員 (Submariner)",
 			"reference": "B185",
 			"tags": [
 				"Vehicle"
@@ -23862,7 +23862,7 @@
 		},
 		{
 			"id": "skzdPnREyz9GqC1Kg",
-			"name": "暗示 (Suggest)",
+			"name": "聴衆教唆 (Suggest)",
 			"reference": "B191",
 			"tags": [
 				"Esoteric"
@@ -23877,7 +23877,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "説得 (Persuade)"
+							"qualifier": "聴衆説得 (Persuade)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -23926,7 +23926,7 @@
 		},
 		{
 			"id": "sgrDrFiOdLC9njqnC",
-			"name": "外科手術 (Surgery)",
+			"name": "手術 (Surgery)",
 			"reference": "B223",
 			"tags": [
 				"Medical"
@@ -23993,7 +23993,7 @@
 		},
 		{
 			"id": "saj9W_CJzsy9wTWmv",
-			"name": "外科手術 (Surgery)",
+			"name": "手術 (Surgery)",
 			"reference": "B223",
 			"tags": [
 				"Medical"
@@ -24061,7 +24061,7 @@
 		},
 		{
 			"id": "sDBopoRbLn7X-VUv6",
-			"name": "外科手術 (Surgery)",
+			"name": "手術 (Surgery)",
 			"reference": "B223",
 			"tags": [
 				"Medical"
@@ -24158,7 +24158,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -24170,7 +24170,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -24194,7 +24194,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -24206,7 +24206,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -24230,7 +24230,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -24242,7 +24242,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -24306,7 +24306,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -24330,7 +24330,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -24390,7 +24390,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -24405,7 +24405,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "北極 (Arctic)",
+			"specialization": "極地 (Arctic)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -24440,7 +24440,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -24500,7 +24500,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -24515,7 +24515,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "銀行 (Bank)",
+			"specialization": "浅瀬 (Bank)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -24538,7 +24538,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -24562,7 +24562,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -24574,7 +24574,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -24598,7 +24598,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -24610,7 +24610,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -24625,7 +24625,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "深海熱水噴出孔 (Deep Ocean Vent)",
+			"specialization": "深海 (Deep Ocean Vent)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -24648,7 +24648,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -24672,7 +24672,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -24684,7 +24684,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -24708,7 +24708,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -24720,7 +24720,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -24758,7 +24758,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -24770,7 +24770,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -24818,7 +24818,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -3
 				},
@@ -24830,7 +24830,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -24868,7 +24868,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -24880,7 +24880,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -24892,7 +24892,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -24904,7 +24904,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -24928,7 +24928,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -24940,7 +24940,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -24955,7 +24955,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "島／浜辺 (Island/Beach)",
+			"specialization": "島・海岸 (Island/Beach)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -24978,7 +24978,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				},
@@ -24990,7 +24990,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -25050,7 +25050,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -3
 				},
@@ -25062,7 +25062,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -25100,7 +25100,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -25148,7 +25148,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -3
 				},
@@ -25160,7 +25160,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -25172,7 +25172,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -25210,7 +25210,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -25234,7 +25234,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -25270,7 +25270,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -3
 				},
@@ -25282,7 +25282,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -25297,7 +25297,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "外洋 (Open Ocean)",
+			"specialization": "海洋 (Open Ocean)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -25320,7 +25320,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -25332,7 +25332,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -25356,7 +25356,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -25380,7 +25380,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -25392,7 +25392,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -25430,7 +25430,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -25454,7 +25454,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -25490,7 +25490,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -3
 				},
@@ -25502,7 +25502,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -25517,7 +25517,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "珊瑚礁 (Reef)",
+			"specialization": "暗礁 (Reef)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -25540,7 +25540,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -25552,7 +25552,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -25576,7 +25576,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -25600,7 +25600,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -25612,7 +25612,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -25650,7 +25650,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -4
 				},
@@ -25662,7 +25662,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -25674,7 +25674,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -25698,7 +25698,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -25710,7 +25710,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -25722,7 +25722,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -25734,7 +25734,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -25749,7 +25749,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "塩水海 (Salt-Water Sea)",
+			"specialization": "塩水湖 (Salt-Water Sea)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -25772,7 +25772,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -25784,7 +25784,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -25808,7 +25808,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -25820,7 +25820,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -25844,7 +25844,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "熱帯ラグーン (Tropical Lagoon)"
+						"qualifier": "熱帯潟 (Tropical Lagoon)"
 					},
 					"modifier": -4
 				}
@@ -25859,7 +25859,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "湿地 (Swampland)",
+			"specialization": "沼地 (Swampland)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -25894,7 +25894,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -25954,7 +25954,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -25966,7 +25966,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "森林 (Woodlands)"
+						"qualifier": "森 (Woodlands)"
 					},
 					"modifier": -3
 				}
@@ -25981,7 +25981,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "熱帯ラグーン (Tropical Lagoon)",
+			"specialization": "熱帯潟 (Tropical Lagoon)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -26004,7 +26004,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -4
 				},
@@ -26016,7 +26016,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "銀行 (Bank)"
+						"qualifier": "浅瀬 (Bank)"
 					},
 					"modifier": -4
 				},
@@ -26028,7 +26028,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "深海熱水噴出孔 (Deep Ocean Vent)"
+						"qualifier": "深海 (Deep Ocean Vent)"
 					},
 					"modifier": -4
 				},
@@ -26052,7 +26052,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "外洋 (Open Ocean)"
+						"qualifier": "海洋 (Open Ocean)"
 					},
 					"modifier": -4
 				},
@@ -26064,7 +26064,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "珊瑚礁 (Reef)"
+						"qualifier": "暗礁 (Reef)"
 					},
 					"modifier": -4
 				},
@@ -26076,7 +26076,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "塩水海 (Salt-Water Sea)"
+						"qualifier": "塩水湖 (Salt-Water Sea)"
 					},
 					"modifier": -4
 				},
@@ -26103,7 +26103,7 @@
 				"Exploration",
 				"Outdoor"
 			],
-			"specialization": "森林 (Woodlands)",
+			"specialization": "森 (Woodlands)",
 			"difficulty": "per/a",
 			"defaults": [
 				{
@@ -26126,7 +26126,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "北極 (Arctic)"
+						"qualifier": "極地 (Arctic)"
 					},
 					"modifier": -3
 				},
@@ -26150,7 +26150,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "島／浜辺 (Island/Beach)"
+						"qualifier": "島・海岸 (Island/Beach)"
 					},
 					"modifier": -3
 				},
@@ -26198,7 +26198,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "湿地 (Swampland)"
+						"qualifier": "沼地 (Swampland)"
 					},
 					"modifier": -3
 				}
@@ -26207,7 +26207,7 @@
 		},
 		{
 			"id": "sCTUQ-jjrenvzMrlJ",
-			"name": "感情操作 (Sway Emotions)",
+			"name": "聴衆情動 (Sway Emotions)",
 			"reference": "B192",
 			"tags": [
 				"Esoteric"
@@ -26412,7 +26412,7 @@
 		},
 		{
 			"id": "sgngatQDC6icBlUJt",
-			"name": "象徴描画 (Symbol Drawing)",
+			"name": "魔法シンボル (Symbol Drawing)",
 			"reference": "B224",
 			"tags": [
 				"Magical",
@@ -26449,7 +26449,7 @@
 		},
 		{
 			"id": "sHJ4snJkuJRXIT85e",
-			"name": "教授 (Teaching)",
+			"name": "指導 (Teaching)",
 			"reference": "B224",
 			"tags": [
 				"Scholarly",
@@ -26466,7 +26466,7 @@
 		},
 		{
 			"id": "ssWT3XuSJs8HE9sXX",
-			"name": "荷馬車御者 (Teamster)",
+			"name": "御者 (Teamster)",
 			"reference": "B225",
 			"tags": [
 				"Animal",
@@ -26507,7 +26507,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "荷馬車御者 (Teamster)"
+						"qualifier": "御者 (Teamster)"
 					},
 					"modifier": -3
 				}
@@ -26516,13 +26516,13 @@
 		},
 		{
 			"id": "srVjaLyr4BDOXaytJ",
-			"name": "荷馬車御者 (Teamster)",
+			"name": "御者 (Teamster)",
 			"reference": "B225",
 			"tags": [
 				"Animal",
 				"Vehicle"
 			],
-			"specialization": "ウマ科 (Equines)",
+			"specialization": "馬 (Equines)",
 			"difficulty": "iq/a",
 			"defaults": [
 				{
@@ -26537,7 +26537,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "ウマ科 (Equines)"
+						"qualifier": "馬 (Equines)"
 					},
 					"modifier": -4
 				},
@@ -26690,7 +26690,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "斧/棍棒 (Axe/Mace)",
+			"specialization": "斧・メイス投げ (Axe/mace)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -26751,7 +26751,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "槍 (Spear)"
+						"qualifier": "槍投げ (Spear)"
 					},
 					"modifier": -2
 				}
@@ -26767,7 +26767,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "ナイフ (Knife)",
+			"specialization": "ナイフ投げ (Knife)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -26813,7 +26813,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "槍 (Spear)",
+			"specialization": "槍投げ (Spear)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -26852,7 +26852,7 @@
 				"Ranged Combat",
 				"Weapon"
 			],
-			"specialization": "スティック (Stick)",
+			"specialization": "棒投げ (Stick)",
 			"difficulty": "dx/e",
 			"defaults": [
 				{
@@ -27078,7 +27078,7 @@
 		},
 		{
 			"id": "sNx2U5ErYC6YZ-zbF",
-			"name": "都市サバイバル (Urban Survival)",
+			"name": "都市生活 (Urban Survival)",
 			"reference": "B228",
 			"tags": [
 				"Criminal",
@@ -27176,7 +27176,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"modifier": -5
 				}
@@ -27214,7 +27214,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "外科手術 (Surgery)"
+						"qualifier": "手術 (Surgery)"
 					},
 					"modifier": -5
 				}
@@ -27225,7 +27225,7 @@
 		},
 		{
 			"id": "sZ7oOvV6nD6kNxovk",
-			"name": "天候察知 (Weather Sense)",
+			"name": "天候予測 (Weather Sense)",
 			"reference": "B209",
 			"tags": [
 				"Everyman",
@@ -27462,7 +27462,7 @@
 		},
 		{
 			"id": "sHuT7RWMID47mVbzP",
-			"name": "文章作成 (Writing)",
+			"name": "記録 (Writing)",
 			"reference": "B228",
 			"tags": [
 				"Arts",

@@ -327,7 +327,7 @@ k:" whose power source "
 v:" 動力源が "
 
 k:" whose relative skill level "
-v:" 関連技能レベルが "
+v:" 相対的技能レベルが "
 
 k:" whose tag "
 v:" タグが "
@@ -977,7 +977,7 @@ k:"+ combined with"
 v:"+ 組み合わせ"
 
 k:"+ damage type"
-v:"+ ダメージタイプ"
+v:"+ 攻撃型"
 
 k:"+ description"
 v:"+ 説明"
@@ -992,7 +992,7 @@ k:"+ level"
 v:"+ レベル"
 
 k:"+ limitation"
-v:"+ 制限"
+v:"+ 限定"
 
 k:"+ modifier name"
 v:"+ 修正名"
@@ -1037,7 +1037,7 @@ k:"+ power source"
 v:"+ 動力源"
 
 k:"+ relative skill level"
-v:"+ 関連技能レベル"
+v:"+ 相対的技能レベル"
 
 k:"+ skill specialization"
 v:"+ 技能の専門化"
@@ -1248,7 +1248,7 @@ k:"a trait"
 v:"特徴"
 
 k:"A trait whose prerequisites are not met, or whose level exceeds its maximum, is treated as disabled: it contributes no points, features or weapons to the sheet until they are met. The trait keeps its own enabled state and comes back into play on its own once its prerequisites are satisfied. Where prerequisites contradict one another, such as two traits that each require the other's absence, no choice satisfies them all, so the traits caught in the contradiction are left enabled and flagged as such."
-v:"前提条件を満たしていない、またはレベルが最大を超えている特徴は無効として扱われ、満たされるまでポイント・特性・武器をシートに与えません。特徴自体の有効状態は保たれ、前提条件が満たされると自動的に再び有効になります。前提条件が互いに矛盾する場合 (例: 互いの不在を必要とする2つの特徴) は、すべてを満たす選択がないため、矛盾に巻き込まれた特徴は有効のまま、その旨のフラグが付きます。"
+v:"前提条件を満たしていない、またはレベルが最大を超えている特徴は無効として扱われ、満たされるまでポイント・特色・武器をシートに与えません。特徴自体の有効状態は保たれ、前提条件が満たされると自動的に再び有効になります。前提条件が互いに矛盾する場合 (例: 互いの不在を必要とする2つの特徴) は、すべてを満たす選択がないため、矛盾に巻き込まれた特徴は有効のまま、その旨のフラグが付きます。"
 
 k:"a trait's level"
 v:"特徴のレベル"
@@ -1293,7 +1293,7 @@ k:"Add a description"
 v:"説明を追加"
 
 k:"Add a feature"
-v:"特性を追加"
+v:"特色を追加"
 
 k:"Add a nameable"
 v:"入力項目を追加"
@@ -1341,7 +1341,7 @@ k:"Add eye option"
 v:"目のオプションを追加"
 
 k:"Add Feature"
-v:"特性を追加"
+v:"特色を追加"
 
 k:"Add Filter"
 v:"フィルタを追加"
@@ -1392,7 +1392,7 @@ k:"Add Library"
 v:"ライブラリを追加"
 
 k:"Add Limitation"
-v:"制限を追加"
+v:"限定を追加"
 
 k:"Add Name Generator"
 v:"名前ジェネレータを追加"
@@ -1428,7 +1428,7 @@ k:"Add Prerequisite"
 v:"前提条件を追加"
 
 k:"Add Relative Skill Level"
-v:"関連技能レベルを追加"
+v:"相対的技能レベルを追加"
 
 k:"Add Requirement"
 v:"要件を追加"
@@ -1452,7 +1452,7 @@ k:"Add sub-table"
 v:"サブテーブルを追加"
 
 k:"Add Switchable"
-v:"切り替え可能な特性を追加"
+v:"切り替え可能な特色を追加"
 
 k:"Add Tech Level"
 v:"文明レベルを追加"
@@ -1479,10 +1479,10 @@ k:"Adding %s to %s"
 v:"%s を %s に追加"
 
 k:"Adding a grant to the features of an item or pool threshold"
-v:"項目またはプールのしきい値の特性に付与を追加"
+v:"項目またはプールのしきい値の特色に付与を追加"
 
 k:"Adding grants to the features of an item or pool threshold"
-v:"項目またはプールのしきい値の特性に付与を追加"
+v:"項目またはプールのしきい値の特色に付与を追加"
 
 k:"Adding, removing & rearranging items is disabled while filtering"
 v:"フィルタ中は、項目の追加・削除・並べ替えができません"
@@ -1497,7 +1497,7 @@ v:""
 v:"%s"
 
 k:"Additional notes for your own reference. These only exist in character sheets and will be removed if transferred to a data list or template"
-v:"自分用の追加ノート。キャラクターシートにのみ存在し、データリストやテンプレートに移すと削除されます"
+v:"自分用の追加ノート。キャラクター・シートにのみ存在し、データリストやテンプレートに移すと削除されます"
 
 k:"Adds %s to %s when already present, though too few to grant it"
 v:"%s を %s に加える (すでにあるが、付与するには足りない)"
@@ -1676,7 +1676,7 @@ k:"An explanation of the effects of the threshold state. This field will be inte
 v:"しきい値状態の効果の説明。このフィールドはMarkdownとして解釈され、各スクリプトを <script>ここにスクリプトを書く</script> タグで囲むことで埋め込めます。"
 
 k:"An explosion set off inside the target is worked out as an attack on the vitals, with a ×3 wounding modifier and no DR at all."
-v:"目標の体内で起こした爆発は、傷害修正x3、DRなしの重要器官への攻撃として扱います。"
+v:"目標の体内で起こした爆発は、致傷修正x3、DRなしの重要器官への攻撃として扱います。"
 
 k:"An explosive that lists no fragmentation still throws whatever it was sitting on: 1d-4 for ordinary earth, up to 1d for loose scrap."
 v:"破片が記載されていない爆薬でも、置かれていたものは飛び散ります: 通常の土なら1d-4、散らばったがれきなら最大1dです。"
@@ -1745,10 +1745,10 @@ k:"and if already present"
 v:"かつすでにある場合"
 
 k:"and its damage type"
-v:"かつそのダメージタイプ"
+v:"かつその攻撃型"
 
 k:"and whose damage type"
-v:"かつダメージタイプが"
+v:"かつ攻撃型が"
 
 k:"and whose level"
 v:"かつレベルが"
@@ -1787,7 +1787,7 @@ k:"and whose power source is the same as this spell's"
 v:"かつ動力源がこの呪文と同じ"
 
 k:"and whose relative skill level"
-v:"かつ関連技能レベルが"
+v:"かつ相対的技能レベルが"
 
 k:"and whose specialization"
 v:"かつ専門化が"
@@ -1861,7 +1861,7 @@ k:"Apply Template"
 v:"テンプレートを適用"
 
 k:"Apply Template to Character Sheet"
-v:"キャラクターシートにテンプレートを適用"
+v:"キャラクター・シートにテンプレートを適用"
 
 k:"Applying %s"
 v:"%s を適用中"
@@ -2371,10 +2371,10 @@ k:"Changing fonts usually requires restarting the app to see content laid out co
 v:"フォントを変更すると、内容が正しくレイアウトされるにはアプリの再起動が必要なことが多いです。"
 
 k:"Character Sheets"
-v:"キャラクターシート"
+v:"キャラクター・シート"
 
 k:"Character Templates"
-v:"キャラクターテンプレート"
+v:"キャラクター・テンプレート"
 
 k:"Check at least one library, folder or file."
 v:"ライブラリ、フォルダ、またはファイルを少なくとも1つチェックしてください。"
@@ -2503,16 +2503,16 @@ k:"Click to show the attribute settings, where the pool threshold that grants it
 v:"クリックすると、属性設定が表示されます。それを付与するプールのしきい値はそこで編集します。"
 
 k:"Click to toggle whether this item's switchable features are on. Features marked as switchable only take effect while the item's switch is on."
-v:"クリックして、この項目の切り替え可能な特性のオン／オフを切り替えます。切り替え可能とされた特性は、項目のスイッチがオンのときだけ有効になります。"
+v:"クリックして、この項目の切り替え可能な特色のオン／オフを切り替えます。切り替え可能とされた特色は、項目のスイッチがオンのときだけ有効になります。"
 
 k:"Click to toggle whether this piece of equipment is equipped or just carried. Items that are not equipped do not apply any features they may normally contribute to the character. Note that if a parent container is not equipped, none of its contents are considered to be equipped either and any checkmark here will be dimmed to reflect this."
-v:"クリックして、この装備を装備中にするか、持ち運ぶだけにするかを切り替えます。装備していないアイテムは、通常キャラクターに与える特性を一切適用しません。親コンテナが装備中でない場合、その中身も装備中とは見なされず、ここのチェックマークは薄く表示されます。"
+v:"クリックして、この装備を装備中にするか、持ち運ぶだけにするかを切り替えます。装備していないアイテムは、通常キャラクターに与える特色を一切適用しません。親コンテナが装備中でない場合、その中身も装備中とは見なされず、ここのチェックマークは薄く表示されます。"
 
 k:"Clockwise"
 v:"時計回り"
 
 k:"Clone Character Sheet & Re-Randomize Fields"
-v:"キャラクターシートを複製してフィールドを再ランダム化"
+v:"キャラクター・シートを複製してフィールドを再ランダム化"
 
 k:"Close"
 v:"閉じる"
@@ -2521,7 +2521,7 @@ k:"Close All Tabs"
 v:"すべてのタブを閉じる"
 
 k:"Close Combat"
-v:"接近戦"
+v:"近接戦闘"
 
 k:"Close Other Tabs"
 v:"他のタブを閉じる"
@@ -2698,7 +2698,7 @@ k:"Copy Default"
 v:"技能なし値をコピー"
 
 k:"Copy Feature"
-v:"特性をコピー"
+v:"特色をコピー"
 
 k:"Copy Points Record"
 v:"ポイント記録をコピー"
@@ -2719,10 +2719,10 @@ k:"Copy the translations path to the clipboard"
 v:"翻訳のパスをクリップボードにコピー"
 
 k:"Copy to Character Sheet"
-v:"キャラクターシートへコピー"
+v:"キャラクター・シートへコピー"
 
 k:"Copy to Other Character Sheet"
-v:"他のキャラクターシートへコピー"
+v:"他のキャラクター・シートへコピー"
 
 k:"Copy to Template"
 v:"テンプレートへコピー"
@@ -2881,10 +2881,10 @@ k:"Damage to the surface:"
 v:"表面へのダメージ:"
 
 k:"Damage Type"
-v:"ダメージタイプ"
+v:"攻撃型"
 
 k:"damage type, e.g. cr"
-v:"ダメージタイプ、例: cr"
+v:"攻撃型、例: cr"
 
 k:"Damage:"
 v:"ダメージ:"
@@ -3019,7 +3019,7 @@ k:"Delete Default"
 v:"技能なし値を削除"
 
 k:"Delete Feature"
-v:"特性を削除"
+v:"特色を削除"
 
 k:"Delete Filter"
 v:"フィルタを削除"
@@ -3372,7 +3372,7 @@ k:"Duplicate Default"
 v:"技能なし値を複製"
 
 k:"Duplicate Feature"
-v:"特性を複製"
+v:"特色を複製"
 
 k:"Duplicate Filter"
 v:"フィルタを複製"
@@ -3408,7 +3408,7 @@ k:"Each generated name starts with an uppercase letter, whatever case the traini
 v:"訓練名の大文字小文字に関係なく、生成された各名前は大文字で始まる"
 
 k:"Each hour of hiking costs 1 FP, plus 1 per level of encumbrance, plus 1 on a hot day or 2 in plate armor, an overcoat, etc. (B426)."
-v:"ハイキング1時間ごとにFP1、荷重レベル1ごとに1、暑い日は1、板金鎧・オーバーコートなどでは2を追加で消費する (B426)。"
+v:"行軍1時間ごとにFP1、荷重レベル1ごとに1、暑い日は1、板金鎧・オーバーコートなどでは2を追加で消費する (B426)。"
 
 k:"Eats a decent meal while resting (+1 FP)"
 v:"休息中にまともな食事をとる (+1 FP)"
@@ -3683,16 +3683,16 @@ k:"External PDF Viewer"
 v:"外部PDFビューア"
 
 k:"Extra effort adds 5% to the distance per -1 taken on a Will roll, or a Will-based Jumping roll if that is better, for 1 FP per attempt (B357)."
-v:"全力を出すと、意志力判定 (またはそれが有利なら意志力ベースの「跳躍」判定) の-1ごとに距離が5%増え、試行ごとにFP1を消費する (B357)。"
+v:"さらなる努力を出すと、意志力判定 (またはそれが有利なら意志力ベースの「跳躍」判定) の-1ごとに距離が5%増え、試行ごとにFP1を消費する (B357)。"
 
 k:"Extra effort adds 5% to the ST the distance and damage are worked out from per -1 taken on a Will roll, or a Will-based Throwing roll if that is better, for 1 FP per attempt (B357)."
-v:"全力を出すと、意志力判定 (またはそれが有利なら意志力ベースの「投げ」判定) の-1ごとに、距離とダメージの算出に使うSTが5%増え、試行ごとにFP1を消費する (B357)。"
+v:"さらなる努力を出すと、意志力判定 (またはそれが有利なら意志力ベースの「投げ」判定) の-1ごとに、距離とダメージの算出に使うSTが5%増え、試行ごとにFP1を消費する (B357)。"
 
 k:"Extra effort adds 5%% to the distance per -1 taken on the Hiking roll, made as a single Will-based Hiking roll, and %d FP to the loss when the hiker stops (B357)."
-v:"全力を出すと、「行軍」判定 (意志力ベースの単一の「行軍」判定) の-1ごとに距離が5%%増え、ハイカーが止まるときにFP %d の損失が加わる (B357)。"
+v:"さらなる努力を出すと、「行軍」判定 (意志力ベースの単一の「行軍」判定) の-1ごとに距離が5%%増え、ハイカーが止まるときにFP %d の損失が加わる (B357)。"
 
 k:"Extra effort needs the Hiking roll, which it makes a single Will-based Hiking roll at -1 per 5% of distance beyond the +20% a success gives (B357)."
-v:"全力を出すには「行軍」判定が必要で、成功で得られる+20%を超えた距離の5%ごとに-1の、意志力ベースの単一の「行軍」判定を行う (B357)。"
+v:"さらなる努力を出すには「行軍」判定が必要で、成功で得られる+20%を超えた距離の5%ごとに-1の、意志力ベースの単一の「行軍」判定を行う (B357)。"
 
 k:"Extra-Black"
 v:"エクストラブラック"
@@ -3725,10 +3725,10 @@ k:"Failed"
 v:"失敗"
 
 k:"Failed attack roll"
-v:"攻撃判定に失敗"
+v:"命中判定に失敗"
 
 k:"Failed attack roll, squared miss"
-v:"攻撃判定に失敗、外れ幅の2乗"
+v:"命中判定に失敗、外れ幅の2乗"
 
 k:"Failed: %s"
 v:"失敗: %s"
@@ -3755,13 +3755,13 @@ k:"Favorites"
 v:"お気に入り"
 
 k:"Feature Type"
-v:"特性の種類"
+v:"特色の種類"
 
 k:"Features"
 v:"特色"
 
 k:"features"
-v:"特性"
+v:"特色"
 
 k:"Feet & Inches"
 v:"フィート&インチ"
@@ -3879,7 +3879,7 @@ k:"for striking only"
 v:"打撃のみ"
 
 k:"for throwing only"
-v:"投擲のみ"
+v:"投げのみ"
 
 k:"Foraging"
 v:"採集"
@@ -4242,7 +4242,7 @@ k:"Grouping 2"
 v:"グルーピング2"
 
 k:"GURPS Character Sheet is an interactive character sheet editor for the GURPS Fourth Edition roleplaying game."
-v:"GURPS Character Sheet は、GURPS 第4版ロールプレイングゲーム用の対話式キャラクターシートエディタです。"
+v:"GURPS Character Sheet は、GURPS 第4版ロールプレイングゲーム用の対話式キャラクター・シートエディタです。"
 
 k:"Hair"
 v:"髪"
@@ -4452,10 +4452,10 @@ k:"Hiker"
 v:"ハイカー"
 
 k:"Hiking"
-v:"ハイキング"
+v:"行軍"
 
 k:"Hiking Extra Effort Penalty"
-v:"ハイキングの全力ペナルティ"
+v:"行軍のさらなる努力ペナルティ"
 
 k:"Hills, Rolling"
 v:"丘陵地 (なだらか)"
@@ -4506,7 +4506,7 @@ k:"Hours"
 v:"時間"
 
 k:"hours of hiking per day"
-v:"1日あたりのハイキング時間"
+v:"1日あたりの行軍時間"
 
 k:"Hours of Study"
 v:"学習時間"
@@ -4647,7 +4647,7 @@ k:"Includes modifiers from:"
 v:"次からの修正を含む:"
 
 k:"Includes static text and disabled controls in the Tab order for screen readers. When enabled and a screen reader is in use, labels, other static text and disabled controls become Tab stops, as do the buttons a character sheet otherwise leaves out of the Tab order, such as its randomize buttons, so they can be reached by moving the keyboard focus alone. A disabled control reached this way is announced as unavailable and still cannot be changed. Nothing changes when no assistive technology is in use."
-v:"静的テキストと無効なコントロールを、スクリーンリーダー用のTab順に含めます。有効にしてスクリーンリーダーを使用している場合、ラベルなどの静的テキストと無効なコントロールがTabストップになります。キャラクターシートが通常Tab順から外しているボタン (ランダム化ボタンなど) も同様で、キーボードフォーカスの移動だけで到達できます。この方法で到達した無効なコントロールは「利用不可」と読み上げられ、変更はできません。支援技術を使っていない場合は何も変わりません。"
+v:"静的テキストと無効なコントロールを、スクリーンリーダー用のTab順に含めます。有効にしてスクリーンリーダーを使用している場合、ラベルなどの静的テキストと無効なコントロールがTabストップになります。キャラクター・シートが通常Tab順から外しているボタン (ランダム化ボタンなど) も同様で、キーボードフォーカスの移動だけで到達できます。この方法で到達した無効なコントロールは「利用不可」と読み上げられ、変更はできません。支援技術を使っていない場合は何も変わりません。"
 
 k:"including disabled modifiers"
 v:"無効な修正を含む"
@@ -4809,7 +4809,7 @@ k:"is"
 v:"次のものである"
 
 k:"Is an unknown feature type"
-v:"不明な特性の種類です"
+v:"不明な特色の種類です"
 
 k:"is anything"
 v:"任意である"
@@ -4875,10 +4875,10 @@ k:"JPEG"
 v:"JPEG"
 
 k:"Jump"
-v:"ジャンプ"
+v:"跳躍"
 
 k:"Jump Running Start"
-v:"ジャンプの助走"
+v:"跳躍の助走"
 
 k:"Jump to Search/Filter Field"
 v:"検索／フィルタ欄へ移動"
@@ -4887,10 +4887,10 @@ k:"Jumper"
 v:"ジャンパー"
 
 k:"Jumping"
-v:"ジャンプ"
+v:"跳躍"
 
 k:"Jumping Extra Effort Penalty"
-v:"ジャンプの全力ペナルティ"
+v:"跳躍のさらなる努力ペナルティ"
 
 k:"Jumping Skill"
 v:"「跳躍」技能"
@@ -4956,10 +4956,10 @@ k:"Large"
 v:"大"
 
 k:"Large-Area Injury (BX400): treat the damage as a torso hit, with no hit location wounding modifier, unless only one location is exposed. Only the locations facing the attack are exposed; those behind cover or masked by the body are not."
-v:"広範囲負傷 (BX400): 露出している部位が1つだけの場合を除き、ダメージは命中部位の傷害修正なしの胴体への命中として扱う。攻撃に面した部位だけが露出しており、遮蔽物の陰や体で隠れた部位は露出していない。"
+v:"広範囲負傷 (BX400): 露出している部位が1つだけの場合を除き、ダメージは命中部位の致傷修正なしの胴体への命中として扱う。攻撃に面した部位だけが露出しており、遮蔽物の陰や体で隠れた部位は露出していない。"
 
 k:"Large-Area Injury (BX400): treat the damage as a torso hit, with no hit location wounding modifier, unless only one location is exposed. Only the locations facing the blast are exposed; those behind cover or masked by the body are not."
-v:"広範囲負傷 (BX400): 露出している部位が1つだけの場合を除き、ダメージは命中部位の傷害修正なしの胴体への命中として扱う。爆風に面した部位だけが露出しており、遮蔽物の陰や体で隠れた部位は露出していない。"
+v:"広範囲負傷 (BX400): 露出している部位が1つだけの場合を除き、ダメージは命中部位の致傷修正なしの胴体への命中として扱う。爆風に面した部位だけが露出しており、遮蔽物の陰や体で隠れた部位は露出していない。"
 
 k:"Last Page"
 v:"最後のページ"
@@ -5003,7 +5003,7 @@ k:"Leave blank to use the standard text for the spell's level, enter \"-\" to le
 v:"空欄にすると、呪文のレベルに応じた標準のテキストを使います。\"-\" を入力するとこの部分を省略し、テキストを入力するとすべてのレベルでそれを表示します"
 
 k:"Leave field blank to auto-populate with the character's TL when added to a character sheet."
-v:"空欄にすると、キャラクターシートに追加したときにキャラクターのTLで自動入力されます。"
+v:"空欄にすると、キャラクター・シートに追加したときにキャラクターのTLで自動入力されます。"
 
 k:"Leave the GitHub Account blank for local directories not on GitHub"
 v:"GitHub上にないローカルディレクトリの場合は、GitHubアカウントを空欄にしてください"
@@ -5048,7 +5048,7 @@ k:"Level Adjustment"
 v:"レベル調整"
 
 k:"Level can be used with features and modifiers that have per-level effects"
-v:"レベルは、レベルごとの効果を持つ特性や修正で使用できます"
+v:"レベルは、レベルごとの効果を持つ特色や修正で使用できます"
 
 k:"Level exceeds the maximum of "
 v:"レベルが上限を超えています: "
@@ -5066,7 +5066,7 @@ k:"levels of Enhanced Move (Ground)"
 v:"強化移動力 (地上) のレベル"
 
 k:"levels of Super Jump"
-v:"スーパージャンプのレベル"
+v:"スーパー跳躍のレベル"
 
 k:"Libraries"
 v:"ライブラリ"
@@ -5126,7 +5126,7 @@ k:"Limit"
 v:"上限"
 
 k:"Limitation"
-v:"制限"
+v:"限定"
 
 k:"Linear"
 v:"線形"
@@ -5202,7 +5202,7 @@ k:"lost by the end of the day (%s per hour)"
 v:"その日の終わりまでに失われる (1時間ごとに %s)"
 
 k:"lost by the end of the day (%s per hour, plus %d for extra effort)"
-v:"その日の終わりまでに失われる (1時間ごとに %s、全力につき %d を加算)"
+v:"その日の終わりまでに失われる (1時間ごとに %s、さらなる努力につき %d を加算)"
 
 k:"Lowercase training names before use"
 v:"使用前に訓練名を小文字にする"
@@ -5592,7 +5592,7 @@ k:"Move Equipment"
 v:"装備を移動"
 
 k:"Move Feature"
-v:"特性を移動"
+v:"特色を移動"
 
 k:"Move Filter"
 v:"フィルタを移動"
@@ -5744,13 +5744,13 @@ k:"New Carried Equipment Group"
 v:"新規携帯中の装備グループ"
 
 k:"New Character Sheet"
-v:"新規キャラクターシート"
+v:"新規キャラクター・シート"
 
 k:"New Character Sheet from Template"
-v:"テンプレートから新規キャラクターシート"
+v:"テンプレートから新規キャラクター・シート"
 
 k:"New Character Template"
-v:"新規キャラクターテンプレート"
+v:"新規キャラクター・テンプレート"
 
 k:"New Choice"
 v:"新規選択肢"
@@ -5945,10 +5945,10 @@ k:"No exportable files were provided"
 v:"エクスポート可能なファイルが指定されていません"
 
 k:"No features."
-v:"特性がありません。"
+v:"特色がありません。"
 
 k:"No features. Click here to add one."
-v:"特性がありません。ここをクリックして追加します。"
+v:"特色がありません。ここをクリックして追加します。"
 
 k:"No files to process."
 v:"処理するファイルがありません。"
@@ -5972,7 +5972,7 @@ k:"No nameables. Click here to add one."
 v:"入力項目がありません。ここをクリックして追加します。"
 
 k:"No other character sheets are open!"
-v:"ほかに開いているキャラクターシートがありません！"
+v:"ほかに開いているキャラクター・シートがありません！"
 
 k:"No PDF has been chosen. Choose one or remove the mapping."
 v:"PDFが選択されていません。PDFを選ぶか、マッピングを削除してください。"
@@ -6008,7 +6008,7 @@ k:"No skill or spell levels are capped. Use the add button below to add a cap."
 v:"技能や呪文のレベルに上限はありません。下の追加ボタンで上限を追加してください。"
 
 k:"No state of this sheet satisfies all of its prerequisites, defaults, features and scripts at once, so it has been left in one of the states it cycles through. A trait caught in a contradiction among the prerequisites is flagged in the Traits table, but the cycle need not involve any trait, in which case this is the only sign of it. Look for prerequisites, defaults or scripts that depend on one another in a circle."
-v:"このシートには、前提条件・技能なし値・特性・スクリプトのすべてを同時に満たす状態がないため、循環する状態のいずれかで止めています。前提条件の矛盾に巻き込まれた特徴は特徴の表でフラグが付きますが、循環に特徴が関わっていない場合もあり、その場合はこれだけが手がかりです。前提条件・技能なし値・スクリプトが互いに循環して依存していないか探してください。"
+v:"このシートには、前提条件・技能なし値・特色・スクリプトのすべてを同時に満たす状態がないため、循環する状態のいずれかで止めています。前提条件の矛盾に巻き込まれた特徴は特徴の表でフラグが付きますが、循環に特徴が関わっていない場合もあり、その場合はこれだけが手がかりです。前提条件・技能なし値・スクリプトが互いに循環して依存していないか探してください。"
 
 k:"no training data has been provided"
 v:"学習データが提供されていません"
@@ -6302,7 +6302,7 @@ k:"Open in separate windows"
 v:"別ウィンドウで開く"
 
 k:"Open one or more other character sheets first."
-v:"先に他のキャラクターシートを1つ以上開いてください。"
+v:"先に他のキャラクター・シートを1つ以上開いてください。"
 
 k:"Open Page Reference"
 v:"ページリファレンスを開く"
@@ -6547,10 +6547,10 @@ k:"PDFs"
 v:"PDF"
 
 k:"penalty taken for extra effort (+5% distance per -1)"
-v:"全力によるペナルティ (-1ごとに距離+5%)"
+v:"さらなる努力によるペナルティ (-1ごとに距離+5%)"
 
 k:"penalty taken for extra effort (+5% ST per -1)"
-v:"全力によるペナルティ (-1ごとにST+5%)"
+v:"さらなる努力によるペナルティ (-1ごとにST+5%)"
 
 k:"Penetrating (average):"
 v:"貫通 (平均):"
@@ -7028,7 +7028,7 @@ k:"relative explosive force (REF), with TNT as 1"
 v:"相対爆発力 (REF)。TNTを1とする"
 
 k:"Relative Skill Level"
-v:"関連技能レベル"
+v:"相対的技能レベル"
 
 k:"Release Notes"
 v:"リリースノート"
@@ -7124,7 +7124,7 @@ k:"Remove hit location"
 v:"命中部位を削除"
 
 k:"Remove Limitation"
-v:"制限を削除"
+v:"限定を削除"
 
 k:"Remove Name Generator"
 v:"名前ジェネレータを削除"
@@ -7139,7 +7139,7 @@ k:"Remove pool threshold"
 v:"プールのしきい値を削除"
 
 k:"Remove Relative Skill Level"
-v:"関連技能レベルを削除"
+v:"相対的技能レベルを削除"
 
 k:"Remove Selected Eye Options"
 v:"選択した目のオプションを削除"
@@ -7178,7 +7178,7 @@ k:"Remove sub-table"
 v:"サブテーブルを削除"
 
 k:"Remove Switchable"
-v:"切り替え可能な特性を削除"
+v:"切り替え可能な特色を削除"
 
 k:"Remove Tech Level"
 v:"文明レベルを削除"
@@ -8278,7 +8278,7 @@ k:"Suggested values: %s"
 v:"推奨値: %s"
 
 k:"Super Jump"
-v:"スーパージャンプ"
+v:"スーパー跳躍"
 
 k:"Supernatural"
 v:"超常的"
@@ -8347,7 +8347,7 @@ k:"Syncing with the source replaces this weapon."
 v:"ソースと同期すると、この武器が置き換えられます。"
 
 k:"Syncs all character sheet (%s), template (%s), and loot (%s) files specified on the command line with their library sources. If a directory is specified, it will be traversed recursively and all files found will be converted. After all files have been processed, GCS will exit"
-v:"コマンドラインで指定したすべてのキャラクターシート (%s)、テンプレート (%s)、戦利品 (%s) のファイルを、ライブラリのソースと同期します。ディレクトリを指定すると再帰的に走査し、見つかったすべてのファイルを変換します。すべての処理が終わるとGCSは終了します"
+v:"コマンドラインで指定したすべてのキャラクター・シート (%s)、テンプレート (%s)、戦利品 (%s) のファイルを、ライブラリのソースと同期します。ディレクトリを指定すると再帰的に走査し、見つかったすべてのファイルを変換します。すべての処理が終わるとGCSは終了します"
 
 k:"System"
 v:"システム"
@@ -8581,13 +8581,13 @@ k:"The explosive went off inside him"
 v:"爆薬が体内で爆発した"
 
 k:"The extra effort makes the Hiking roll a single Will-based Hiking roll at %d for the +%d%% beyond the +20%% a successful roll gives, and adds %d FP to the loss when the hiker stops. A failure leaves the day at the +20%% alone: %s. A critical failure turns the whole loss, %s FP, into HP of injury at the end of the day, and on a natural 18 a HT roll is needed as well to avoid a temporary disadvantage (B357)."
-v:"全力により、「行軍」判定は、成功で得られる+20%%を超える+%d%%分について、意志力ベースの単一の「行軍」判定 (%d) になり、ハイカーが止まるときにFP %d の損失が加わる。失敗した場合、その日は+20%%のみとなる: %s。大失敗の場合は、損失全体 (FP %s) がその日の終わりにHPの負傷に変わり、自然な18の目ではさらにHT判定に成功しないと一時的な不利な特徴を負う (B357)。"
+v:"さらなる努力により、「行軍」判定は、成功で得られる+20%%を超える+%d%%分について、意志力ベースの単一の「行軍」判定 (%d) になり、ハイカーが止まるときにFP %d の損失が加わる。失敗した場合、その日は+20%%のみとなる: %s。大失敗の場合は、損失全体 (FP %s) がその日の終わりにHPの負傷に変わり、自然な18の目ではさらにHT判定に成功しないと一時的な不利な特徴を負う (B357)。"
 
 k:"The extra effort takes a Will roll, or a Will-based Jumping roll if that is better, at %d for the +%d%% shown, and costs 1 FP whether it succeeds or fails. A failure leaves the jump as it would be without it: %s high and %s broad. A critical failure costs 1 HP of injury to a foot or leg instead and the jump fails, and on a natural 18 a HT roll is needed as well to avoid a temporary Crippled Leg (B357)."
-v:"全力には意志力判定 (またはそれが有利なら意志力ベースの「跳躍」判定) (%d) が必要で、表示の+%d%%を得るために、成功しても失敗してもFP1を消費する。失敗した場合、ジャンプは全力なしの結果になる: 高さ %s、幅 %s。大失敗の場合は、代わりに足または脚にHP1の負傷を受け、ジャンプは失敗する。自然な18の目ではさらにHT判定に成功しないと、一時的な「脚の使用不能」を負う (B357)。"
+v:"さらなる努力には意志力判定 (またはそれが有利なら意志力ベースの「跳躍」判定) (%d) が必要で、表示の+%d%%を得るために、成功しても失敗してもFP1を消費する。失敗した場合、跳躍はさらなる努力なしの結果になる: 高さ %s、幅 %s。大失敗の場合は、代わりに足または脚にHP1の負傷を受け、跳躍は失敗する。自然な18の目ではさらにHT判定に成功しないと、一時的な「脚の使用不能」を負う (B357)。"
 
 k:"The extra effort takes a Will roll, or a Will-based Throwing roll if that is better, at %d for the +%d%% ST shown, and costs 1 FP whether it succeeds or fails. A failure leaves the throw as it would be without it: %s for %s. A critical failure costs 1 HP of injury instead and the throw fails, and on a natural 18 a HT roll is needed as well to avoid a temporary disadvantage (B357)."
-v:"全力には意志力判定 (またはそれが有利なら意志力ベースの「投げ」判定) (%d) が必要で、表示のST+%d%%を得るために、成功しても失敗してもFP1を消費する。失敗した場合、投擲は全力なしの結果になる: %s、%s。大失敗の場合は、代わりにHP1の負傷を受け、投擲は失敗する。自然な18の目ではさらにHT判定に成功しないと、一時的な不利な特徴を負う (B357)。"
+v:"さらなる努力には意志力判定 (またはそれが有利なら意志力ベースの「投げ」判定) (%d) が必要で、表示のST+%d%%を得るために、成功しても失敗してもFP1を消費する。失敗した場合、投げはさらなる努力なしの結果になる: %s、%s。大失敗の場合は、代わりにHP1の負傷を受け、投げは失敗する。自然な18の目ではさらにHT判定に成功しないと、一時的な不利な特徴を負う (B357)。"
 
 k:"The fall is limited to the terminal velocity of %s yards/second (BX431)."
 v:"落下は終端速度 %sヤード/秒に制限される (BX431)。"
@@ -8596,7 +8596,7 @@ k:"the faller"
 v:"落下する者"
 
 k:"The falling object is at least as big as the victim, so on the victim's next turn he may move only one yard and his active defenses are at -3 (BX431)."
-v:"落下する物体は被害者と同じ大きさ以上のため、被害者は次のターンに1ヤードしか移動できず、積極的防御は-3となる (BX431)。"
+v:"落下する物体は被害者と同じ大きさ以上のため、被害者は次のターンに1ヤードしか移動できず、能動防御は-3となる (BX431)。"
 
 k:"The file holds %q data, but %q data was expected."
 v:"ファイルには %q のデータが入っていますが、%q のデータが想定されていました。"
@@ -8753,7 +8753,7 @@ k:"The name of this body type"
 v:"この身体タイプの名前"
 
 k:"The name of this gender, as it will appear on the character sheet when chosen"
-v:"この性別の名前。選択されたときにキャラクターシートに表示されます"
+v:"この性別の名前。選択されたときにキャラクター・シートに表示されます"
 
 k:"The name of this hit location as it should appear in choice lists"
 v:"選択リストに表示するこの命中部位の名前"
@@ -8906,7 +8906,7 @@ k:"The teacher must have the skill/spell/trait being taught at the same or highe
 v:"教える側は、教える技能／呪文／特徴があなたと同じかより高いレベルであるか、あなたと同じかより多くのポイントを費やしている必要がある"
 
 k:"The teacher must have the Teaching skill at 12+"
-v:"教える側は「教授」技能が12以上である必要がある"
+v:"教える側は「指導」技能が12以上である必要がある"
 
 k:"the technique %s"
 v:"テクニック %s"
@@ -8915,7 +8915,7 @@ k:"The template presents choices that haven't been made yet, so what it costs de
 v:"テンプレートにはまだ行われていない選択があるため、コストは選んだものによって変わります。"
 
 k:"The text placed on the character sheet when this option is chosen"
-v:"このオプションが選ばれたときにキャラクターシートに表示されるテキスト"
+v:"このオプションが選ばれたときにキャラクター・シートに表示されるテキスト"
 
 k:"The time required to cast the spell"
 v:"呪文の詠唱に必要な時間"
@@ -9061,7 +9061,7 @@ k:"This is the pick of a choice that must be made, so it can't be turned off. Pi
 v:"これは必ず行う選択のうちの選ばれたものなので、オフにできません。代わりに、その選択の別の修正を選んでください。"
 
 k:"This item presents choices that haven't been made yet, so what it costs depends on what is picked. The choices are made when it is added to a character sheet."
-v:"この項目にはまだ行われていない選択があるため、コストは選んだものによって変わります。選択は、キャラクターシートに追加するときに行います。"
+v:"この項目にはまだ行われていない選択があるため、コストは選んだものによって変わります。選択は、キャラクター・シートに追加するときに行います。"
 
 k:"This marker holds its own definition, written in the text."
 v:"このマーカーは、テキストの中に書かれた独自の定義を持っています。"
@@ -9112,31 +9112,31 @@ k:"Threw himself on the explosive"
 v:"爆薬に身を投げた"
 
 k:"Throw"
-v:"投擲"
+v:"投げ"
 
 k:"Thrower"
 v:"投げる者"
 
 k:"Throwing"
-v:"投擲"
+v:"投げ"
 
 k:"Throwing Art:"
 v:"「投器術」:"
 
 k:"Throwing Extra Effort Penalty"
-v:"投擲の全力ペナルティ"
+v:"投げのさらなる努力ペナルティ"
 
 k:"Throwing himself onto the explosive is a Sacrificial Dodge and Drop (BX377). He takes the maximum possible damage, with his DR protecting normally, and his body gives everyone else cover DR %d (his torso DR plus his HP)."
 v:"爆薬に身を投げるのは、自己犠牲的な「回避して伏せる」(BX377) である。可能な最大ダメージを受け、DRは通常どおり防護し、その体は他の全員にDR %d の遮蔽を与える (胴体DR+HP)。"
 
 k:"Throwing:"
-v:"投擲:"
+v:"投げ:"
 
 k:"Thrown"
-v:"投擲"
+v:"投げ"
 
 k:"Thrown Weapon"
-v:"投擲武器"
+v:"武器投げ"
 
 k:"Thrust = Swing-2"
 v:"突き = 振り-2"
@@ -9235,7 +9235,7 @@ k:"to final weight"
 v:"最終重量へ"
 
 k:"to hike"
-v:"ハイキングするには"
+v:"行軍するには"
 
 k:"to leveled cost only"
 v:"レベルつきコストのみへ"
@@ -9534,7 +9534,7 @@ k:"Unable to check for library updates"
 v:"ライブラリのアップデートを確認できません"
 
 k:"Unable to clone character sheet"
-v:"キャラクターシートを複製できません"
+v:"キャラクター・シートを複製できません"
 
 k:"Unable to create file dialog."
 v:"ファイルダイアログを作成できません。"
@@ -9587,7 +9587,7 @@ k:"Unable to load "
 v:"読み込めません: "
 
 k:"Unable to load character sheet"
-v:"キャラクターシートを読み込めません"
+v:"キャラクター・シートを読み込めません"
 
 k:"Unable to load image"
 v:"画像を読み込めません"
@@ -9720,7 +9720,7 @@ k:"Unknown"
 v:"不明"
 
 k:"Unknown feature type %q; it will be preserved, but ignored"
-v:"不明な特性の種類 %q。保持されますが、無視されます"
+v:"不明な特色の種類 %q。保持されますが、無視されます"
 
 k:"Unknown filter node type %q; it will be preserved, but can't be checked"
 v:"不明なフィルタノードの種類 %q。保持されますが、確認できません"
@@ -9933,13 +9933,13 @@ k:"weapon damage strength multiplier"
 v:"武器ダメージのST倍率"
 
 k:"weapon damage type"
-v:"武器のダメージタイプ"
+v:"武器の攻撃型"
 
 k:"weapon fragmentation armor divisor"
 v:"武器の破片の徹甲除数"
 
 k:"weapon fragmentation damage type"
-v:"武器の破片のダメージタイプ"
+v:"武器の破片の攻撃型"
 
 k:"weapon fragmentation dice"
 v:"武器の破片のダイス"
@@ -10008,28 +10008,28 @@ k:"When"
 v:"条件"
 
 k:"When added, this feature only takes effect while the switch of the trait, skill, spell or piece of equipment it belongs to is on. For a feature on a modifier, that is the item the modifier belongs to. The switch can be toggled from the character sheet or the item's editor."
-v:"追加すると、この特性は、所属する特徴・技能・呪文・装備のスイッチがオンのときだけ有効になります。修正に付いた特性の場合は、その修正が属する項目が対象です。スイッチはキャラクターシートまたは項目のエディタで切り替えられます。"
+v:"追加すると、この特色は、所属する特徴・技能・呪文・装備のスイッチがオンのときだけ有効になります。修正に付いた特色の場合は、その修正が属する項目が対象です。スイッチはキャラクター・シートまたは項目のエディタで切り替えられます。"
 
 k:"When Already Present"
 v:"すでにある場合"
 
 k:"When checked, a leveled modifier's cost adjustment is multiplied by its level. For a modifier that takes its level from its owner, that is the owner's purchased level, not counting any levels granted by bonuses. Uncheck it to leave the cost adjustment unmultiplied, while any per-level features the modifier carries still scale with the level. Either way, a point adjustment that affects levels only is added to the owner's cost per level, so it is still charged for each of the owner's levels."
-v:"チェックすると、レベルありの修正のコスト調整にレベルが掛けられます。所有者からレベルを引き継ぐ修正では、ボーナスで得たレベルを除いた、所有者の購入レベルが対象です。チェックを外すとコスト調整は乗算されませんが、修正が持つレベルごとの特性は引き続きレベルに応じて拡大します。どちらの場合も、レベルだけに影響するポイント調整は所有者のレベルごとのコストに加算されるため、所有者のレベルごとに課金されます。"
+v:"チェックすると、レベルありの修正のコスト調整にレベルが掛けられます。所有者からレベルを引き継ぐ修正では、ボーナスで得たレベルを除いた、所有者の購入レベルが対象です。チェックを外すとコスト調整は乗算されませんが、修正が持つレベルごとの特色は引き続きレベルに応じて拡大します。どちらの場合も、レベルだけに影響するポイント調整は所有者のレベルごとのコストに加算されるため、所有者のレベルごとに課金されます。"
 
 k:"When checked, the per-level damage of the attacks this modifier provides is multiplied by this modifier's level rather than its owner's. It only applies while the modifier has levels of its own, since one that takes its level from its owner has the owner's level anyway."
 v:"チェックすると、この修正が提供する攻撃のレベルごとのダメージには、所有者のレベルではなく、この修正のレベルが掛けられます。修正が自分のレベルを持っている場合にのみ適用されます。所有者からレベルを引き継ぐ修正は、所有者のレベルがそのまま使われるためです。"
 
 k:"When enabled, character sheets open as pages of the paper's size, as many across as fit. Unlike the printed pages, they show an empty list you can add to, such as Spells for a character without any, so their page breaks can differ from the print's. Each sheet's toolbar can switch between pages and a single continuous page."
-v:"有効にすると、キャラクターシートは用紙サイズのページとして、横に収まるだけ並べて開きます。印刷されるページと違い、呪文のない人物の「呪文」のように、追加できる空のリストも表示されるため、改ページが印刷と異なる場合があります。各シートのツールバーで、ページ表示と1枚の連続したページを切り替えられます。"
+v:"有効にすると、キャラクター・シートは用紙サイズのページとして、横に収まるだけ並べて開きます。印刷されるページと違い、呪文のない人物の「呪文」のように、追加できる空のリストも表示されるため、改ページが印刷と異なる場合があります。各シートのツールバーで、ページ表示と1枚の連続したページを切り替えられます。"
 
 k:"When enabled, list files open locked, so that nothing changes them until they are unlocked with the lock button in their toolbar. A new list opens unlocked, and lists already open keep their state."
 v:"有効にすると、リストファイルはロックされた状態で開き、ツールバーのロックボタンで解除するまで何も変更できません。新しいリストはロック解除の状態で開き、すでに開いているリストは状態を保ちます。"
 
 k:"When enabled, the page reference column on character sheets, loot sheets, and templates will display more than one page reference when there is room, rather than always collapsing to a single reference. Standalone lists are unaffected, since their columns can be resized directly."
-v:"有効にすると、キャラクターシート、戦利品シート、テンプレートのページ参照列は、余裕があるとき常に1つにまとめず、複数のページ参照を表示します。単独のリストは列幅を直接変えられるため影響を受けません。"
+v:"有効にすると、キャラクター・シート、戦利品シート、テンプレートのページ参照列は、余裕があるとき常に1つにまとめず、複数のページ参照を表示します。単独のリストは列幅を直接変えられるため影響を受けません。"
 
 k:"when its damage type"
-v:"ダメージタイプが次のとき"
+v:"攻撃型が次のとき"
 
 k:"when its usage"
 v:"使用法が次のとき"
@@ -10077,16 +10077,16 @@ k:"Where to display"
 v:"表示場所"
 
 k:"Whether the switchable features of an item are currently on. Features marked as switchable only take effect while the item's switch is on. Items with no switchable features have nothing to switch, so this column is blank for them."
-v:"項目の切り替え可能な特性が現在オンかどうか。切り替え可能とされた特性は、項目のスイッチがオンのときだけ有効になります。切り替え可能な特性がない項目は切り替えるものがないため、この列は空白になります。"
+v:"項目の切り替え可能な特色が現在オンかどうか。切り替え可能とされた特色は、項目のスイッチがオンのときだけ有効になります。切り替え可能な特色がない項目は切り替えるものがないため、この列は空白になります。"
 
 k:"Whether the switchable features of this item are currently on. This only matters if at least one feature is marked as switchable, since features marked as switchable only take effect while the item's switch is on."
-v:"この項目の切り替え可能な特性が現在オンかどうか。切り替え可能とされた特性は項目のスイッチがオンのときだけ有効になるため、少なくとも1つが切り替え可能とされている場合にのみ意味があります。"
+v:"この項目の切り替え可能な特色が現在オンかどうか。切り替え可能とされた特色は項目のスイッチがオンのときだけ有効になるため、少なくとも1つが切り替え可能とされている場合にのみ意味があります。"
 
 k:"Whether this modifier is enabled. Modifiers that are not enabled do not apply any features they may normally contribute."
-v:"この修正が有効かどうか。有効でない修正は、通常与える特性を一切適用しません。"
+v:"この修正が有効かどうか。有効でない修正は、通常与える特色を一切適用しません。"
 
 k:"Whether this piece of equipment is equipped or just carried. Items that are not equipped do not apply any features they may normally contribute to the character."
-v:"この装備品を装備しているか持っているだけか。装備していないアイテムは、通常はキャラクターに寄与する特性を生かすことはできません。"
+v:"この装備品を装備しているか持っているだけか。装備していないアイテムは、通常はキャラクターに寄与する特色を生かすことはできません。"
 
 k:"which"
 v:"その値が"
@@ -10104,7 +10104,7 @@ k:"whose college name"
 v:"その系統(college) 名が"
 
 k:"whose damage type"
-v:"ダメージタイプが"
+v:"攻撃型が"
 
 k:"whose name"
 v:"その名前は"
@@ -10331,7 +10331,7 @@ k:"½ Damage Range"
 v:"½ダメージ射程"
 
 k:"×3 wounding (vitals), DR does not apply"
-v:"x3傷害 (重要器官)、DRは適用されない"
+v:"x3致傷 (重要器官)、DRは適用されない"
 
 k:"†: Requires two hands. If you have at least ST %v, you can use it one-handed, but it becomes unready after you attack with it. If you have at least ST %v, you can use it one-handed with no readiness penalty."
 v:"†: 両手が必要。ST %v 以上なら片手で使えるが、攻撃後は構えなし状態になる。ST %v 以上なら、構えなしのペナルティなしに片手で使える。"

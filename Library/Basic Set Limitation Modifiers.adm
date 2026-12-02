@@ -1,0 +1,1082 @@
+{
+	"file_type": "trait_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "m2IwCpU9KwYmjiSSA",
+			"name": "利用条件 (@条件@) (Accessibility)",
+			"reference": "B110,P99",
+			"local_notes": "レベルごとに1ポイント",
+			"cost_adj": "-1%",
+			"hide_notes": true
+		},
+		{
+			"id": "mjuUqIZoOHqvugUN1",
+			"name": "常時起動 (Always On)",
+			"reference": "B110,P99",
+			"local_notes": "自分にとって危険",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "mrEfoyLZCXW9x6Skg",
+			"name": "常時起動 (Always On)",
+			"reference": "B110,P99",
+			"local_notes": "身体的に不便",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m5htqAO8ALS-lTG_P",
+			"name": "常時起動 (Always On)",
+			"reference": "B110,P99",
+			"local_notes": "社会的または外見上のもの",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mamiwClCwXH9ZrOKV",
+			"name": "徹甲除数 (0.1) (Armor Divisor (0.1))",
+			"reference": "B110",
+			"cost_adj": "-70%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "0.1",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "miemwwFj1CggW6Wbg",
+			"name": "徹甲除数 (0.2) (Armor Divisor (0.2))",
+			"reference": "B110",
+			"cost_adj": "-50%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "0.2",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "mMxeLBDhFxzj_SAXu",
+			"name": "徹甲除数 (0.5) (Armor Divisor (0.5))",
+			"reference": "B110",
+			"cost_adj": "-30%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "0.5",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "m9qu6zy-gjsxl3Jjw",
+			"name": "血液感染 (Blood Agent)",
+			"reference": "B110,P100",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "me33hNk1luwNjwBhh",
+			"name": "爆撃 (Bombardment)",
+			"reference": "B111,P100",
+			"local_notes": "実効技能8",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mX5Xr_NBp31LFIdmZ",
+			"name": "爆撃 (Bombardment)",
+			"reference": "B111,P100",
+			"local_notes": "実効技能10",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mTIb2SMVZtgmg5wEe",
+			"name": "爆撃 (Bombardment)",
+			"reference": "B111,P100",
+			"local_notes": "実効技能12",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "msVtoiBCKzsbr27oT",
+			"name": "爆撃 (Bombardment)",
+			"reference": "B111,P100",
+			"local_notes": "実効技能14",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "m96FyUzUxgC8ysy7i",
+			"name": "接触感染 (Contact Agent)",
+			"reference": "B111,P101",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mb8dKIbPtFmqDLYaM",
+			"name": "FP消費 （疲労する） (Costs Fatigue)",
+			"reference": "B111,P101",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "m3JXyTOmjIZwhY1_g",
+			"name": "FP消費 （疲労する） (Costs Fatigue)",
+			"reference": "B111,P101",
+			"local_notes": "維持コストがある",
+			"cost_adj": "-10%",
+			"levels": 1
+		},
+		{
+			"id": "mGF7gi5Vs6ey7S9D_",
+			"name": "減衰 (Dissipation)",
+			"reference": "B112",
+			"cost_adj": "-50%"
+		},
+		{
+			"id": "mk76f3SlpNhhWuzRi",
+			"name": "放射 (Emanation)",
+			"reference": "B112,P102",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m5NmnYfBmmJqwzSnv",
+			"name": "非常時のみ (Emergencies Only)",
+			"reference": "B112,P102",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "m9RJTHrPHAauyrvAJ",
+			"name": "照射時間 (Exposure Time)",
+			"reference": "B113",
+			"local_notes": "1日",
+			"cost_adj": "-50%"
+		},
+		{
+			"id": "mqsaIGQ8Dopv0J5QU",
+			"name": "照射時間 (Exposure Time)",
+			"reference": "B113",
+			"local_notes": "1時間",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "mR5wvPMS2vo3UJa92",
+			"name": "照射時間 (Exposure Time)",
+			"reference": "B113",
+			"local_notes": "1分",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mWhTYv87az7667PWY",
+			"name": "照射時間 (Exposure Time)",
+			"reference": "B113",
+			"local_notes": "1週間",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mQZe8ac78QJj3FsEo",
+			"name": "追加反動 (Extra Recoil)",
+			"reference": "B112,P102",
+			"cost_adj": "-10%",
+			"features": [
+				{
+					"type": "weapon_recoil_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1,
+					"leveled": true
+				}
+			],
+			"levels": 1
+		},
+		{
+			"id": "mHGpYfPpTxJ8KT7J_",
+			"name": "追加発動 (@運び手の攻撃@) (Follow-Up)",
+			"reference": "B105,P102",
+			"local_notes": "レベルごとに-1ポイント",
+			"cost_adj": "-1%",
+			"hide_notes": true,
+			"levels": 1
+		},
+		{
+			"id": "mi0GLwUMSp46WDrSF",
+			"name": "緊急時のみ全力 (Full Power in Emergencies Only)",
+			"reference": "B112",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "MTjXOvzuJiv474-T7",
+			"name": "発明品の限定 (Gadget Limitations)",
+			"children": [
+				{
+					"id": "Mkkng6FDSYudX3M9G",
+					"name": "盗まれる (Can be Stolen)",
+					"children": [
+						{
+							"id": "mq9bsqJDNDcJrNHVU",
+							"name": "盗まれる (Can be Stolen)",
+							"reference": "B117",
+							"local_notes": "簡単に奪われる",
+							"cost_adj": "-40%"
+						},
+						{
+							"id": "mi6XeX7ODQazjyugi",
+							"name": "盗まれる (Can be Stolen)",
+							"reference": "B117",
+							"local_notes": "力ずくで外される",
+							"cost_adj": "-10%"
+						},
+						{
+							"id": "mAwmoRhb3h7hBG2lb",
+							"name": "盗まれる (Can be Stolen)",
+							"reference": "B117",
+							"local_notes": "忍びまたはごまかし",
+							"cost_adj": "-20%"
+						},
+						{
+							"id": "maM66XUPf48q05UWS",
+							"name": "盗まれる (Can be Stolen)",
+							"reference": "B117",
+							"local_notes": "即決勝負に勝つ",
+							"cost_adj": "-30%"
+						}
+					]
+				},
+				{
+					"id": "M3CHIXXDvlcGvhhmB",
+					"name": "発明品の限定 - 壊れやすい (Gadget Limitations - Breakable)",
+					"children": [
+						{
+							"id": "mOKzuc7qto1f2RCEJ",
+							"name": "発明品の限定 - 壊れやすい (Gadget Limitations - Breakable)",
+							"reference": "B117",
+							"local_notes": "DR2以下",
+							"cost_adj": "-20%"
+						},
+						{
+							"id": "m5-BUzlcq67FhxgFH",
+							"name": "発明品の限定 - 壊れやすい (Gadget Limitations - Breakable)",
+							"reference": "B117",
+							"local_notes": "DR3〜5",
+							"cost_adj": "-15%"
+						},
+						{
+							"id": "maFvrtf1dkiJa3RrK",
+							"name": "発明品の限定 - 壊れやすい (Gadget Limitations - Breakable)",
+							"reference": "B117",
+							"local_notes": "DR6〜15",
+							"cost_adj": "-10%"
+						},
+						{
+							"id": "mpf6X4Ozrzx2SLqiT",
+							"name": "発明品の限定 - 壊れやすい (Gadget Limitations - Breakable)",
+							"reference": "B117",
+							"local_notes": "DR16〜25",
+							"cost_adj": "-5%"
+						},
+						{
+							"id": "my2MOIGlXT4KcQI73",
+							"name": "発明品の限定 - 壊れやすい (Gadget Limitations - Breakable)",
+							"reference": "B117",
+							"local_notes": "DR26以上"
+						},
+						{
+							"id": "mHfuZ_Fy_SsmM_RkG",
+							"name": "発明品の限定 - 壊れやすい (修理不能) (Gadget Limitations - Breakable (Cannot Repair))",
+							"reference": "B117",
+							"cost_adj": "-15%"
+						},
+						{
+							"id": "m5vBEj5oOWHyzBVRr",
+							"name": "発明品の限定 - 壊れやすい (機械) (Gadget Limitations - Breakable (Machine))",
+							"reference": "B117",
+							"local_notes": "その物体が故障しうる機械である場合",
+							"cost_adj": "-5%"
+						},
+						{
+							"id": "mcnKuzENxadbFJmHZ",
+							"name": "発明品の限定 - 壊れやすい (サイズ) (Gadget Limitations - Breakable (Size))",
+							"reference": "B117",
+							"local_notes": "0以上",
+							"cost_adj": "-25%"
+						},
+						{
+							"id": "mJ4_ScbvATPVt3OOT",
+							"name": "発明品の限定 - 壊れやすい (サイズ) (Gadget Limitations - Breakable (Size))",
+							"reference": "B117",
+							"local_notes": "-1か-2",
+							"cost_adj": "-20%"
+						},
+						{
+							"id": "me6aWm83dJBCSj2DH",
+							"name": "発明品の限定 - 壊れやすい (サイズ) (Gadget Limitations - Breakable (Size))",
+							"reference": "B117",
+							"local_notes": "-3か-4",
+							"cost_adj": "-15%"
+						},
+						{
+							"id": "mfVTSyvnX8HYbsWzG",
+							"name": "発明品の限定 - 壊れやすい (サイズ) (Gadget Limitations - Breakable (Size))",
+							"reference": "B117",
+							"local_notes": "-5か-6",
+							"cost_adj": "-10%"
+						},
+						{
+							"id": "m5Xpuukkz-fJXKmgO",
+							"name": "発明品の限定 - 壊れやすい (サイズ) (Gadget Limitations - Breakable (Size))",
+							"reference": "B117",
+							"local_notes": "-7か-8",
+							"cost_adj": "-5%"
+						},
+						{
+							"id": "mBfiS4wGqaQwKgBjU",
+							"name": "発明品の限定 - 壊れやすい (サイズ) (Gadget Limitations - Breakable (Size))",
+							"reference": "B117",
+							"local_notes": "-9以下"
+						}
+					]
+				},
+				{
+					"id": "mfis0PWj017_IUatO",
+					"name": "代わりがない (Unique)",
+					"cost_adj": "-25%"
+				}
+			]
+		},
+		{
+			"id": "mw2_S_lyvJkLu-2Z3",
+			"name": "違法なトリガー (Illegal Trigger)",
+			"reference": "B115",
+			"local_notes": "@一般的なトリガー@",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mQJJA7ihzvrq2atyY",
+			"name": "違法なトリガー (Illegal Trigger)",
+			"reference": "B115",
+			"local_notes": "@ときどきあるトリガー@",
+			"cost_adj": "-45%"
+		},
+		{
+			"id": "mjQTWYfxju8tt6BwY",
+			"name": "違法なトリガー (Illegal Trigger)",
+			"reference": "B115",
+			"local_notes": "@まれなトリガー@",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mgWE9M2lUPI7i3_Xs",
+			"name": "違法なトリガー (Illegal Trigger)",
+			"reference": "B115",
+			"local_notes": "@非常に一般的なトリガー@",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mCQQumJbdkZnaPoNN",
+			"name": "不正確 (Inaccurate)",
+			"reference": "B112",
+			"cost_adj": "-5%",
+			"features": [
+				{
+					"type": "weapon_acc_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -1,
+					"leveled": true
+				}
+			],
+			"levels": 1
+		},
+		{
+			"id": "mSAFsJswgoMiiLLNm",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日2回使用",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mTPds75vOI3n-9Rkn",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日2回使用、素早い再装填",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "myzOVnbuN_V8IMZjE",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日2回使用、遅い再装填",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "mHAcnFAukyEISop_h",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日@3-4@回使用",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mLCe9eJQUMsTQizoW",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日@3-4@回使用、素早い再装填",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "m-ADPhL5mImLcXdeQ",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日@3-4@回使用、遅い再装填",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mlh_0hHKF2oeickUF",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日@5-10@回使用",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "m0ZEVe3qovuJemuv5",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日@5-10@回使用、素早い再装填",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mf1VeW2CQWxxFkVT3",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日@5-10@回使用、遅い再装填",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "m8LxjxHIi55QbM1I0",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日1回",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "m2YE9N6zpNnMWSjO0",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日1回、素早い再装填",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mlvSITxaT36xMKCU_",
+			"name": "回数制限 (Limited Use)",
+			"reference": "B112,P103",
+			"local_notes": "1日1回、遅い再装填",
+			"cost_adj": "-35%"
+		},
+		{
+			"id": "m6pU09qTmV5dvX1ER",
+			"name": "マナが必要 (Mana Sensitive)",
+			"reference": "B34",
+			"local_notes": "マナがない場所では働かず、マナが低い場所では判定に-5",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mD7av5EStOA-XVMmd",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲1-4",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mydb4tYqYAV6ZlpOP",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲1-4、受け不可",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mXTNeW5jEm5pKTwMp",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲@1か2@",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "mbFrPGCc7TaDbUSRc",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲@1か2@、受け不可",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "m2K4CGDNP6jatsFym",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲@C,1か1,2か2,3@",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "me1PJOcJIPPK0BvL2",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲@C,1か1,2か2,3@、受け不可",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "mVtDQj3J1f5GAAQ-J",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲C",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "m8-UMyfuvDT_GbWFH",
+			"name": "白兵攻撃 (Melee Attack)",
+			"reference": "B112,P103",
+			"local_notes": "攻撃範囲C、受け不可",
+			"cost_adj": "-35%"
+		},
+		{
+			"id": "mGDgk4wUacUd_r2lz",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@薬または治療@による毎日の治療",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mDBKz-2o0yyRr-AHT",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@実験的/単一供給源の薬または治療@による毎日の治療",
+			"cost_adj": "-50%"
+		},
+		{
+			"id": "mDO6Lcb0ouqNs0Lod",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@特殊/高価な薬または治療@による毎日の治療",
+			"cost_adj": "-55%"
+		},
+		{
+			"id": "mCuloKoI9eF1fHQl_",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@薬または治療@による毎月の治療",
+			"cost_adj": "-70%"
+		},
+		{
+			"id": "m2mwsTyj-Tp29Vbxx",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@実験的/単一供給源の薬または治療@による毎月の治療",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "m28DqCLj5qwkQulEQ",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@特殊/高価な薬または治療@による毎月の治療",
+			"cost_adj": "-65%"
+		},
+		{
+			"id": "mBG6fk-2fLYjrTaw9",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "弱み、@それは何か@",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mHnpnYVPMpV-S-yaZ",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@薬または治療@による毎週の治療",
+			"cost_adj": "-65%"
+		},
+		{
+			"id": "mIfOk7NjliiLFux4x",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@実験的/単一供給源の薬または治療@による毎週の治療",
+			"cost_adj": "-55%"
+		},
+		{
+			"id": "mzATgUJvDTPM5sY8U",
+			"name": "緩和条件 (Mitigator)",
+			"reference": "B112",
+			"local_notes": "@特殊/高価な薬または治療@による毎週の治療",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mxx75H4uU6aNHnB6p",
+			"name": "鈍的外傷なし (nbt) (No Blunt Trauma (nbt))",
+			"reference": "B111",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mkm-2zZQLCio_8RYl",
+			"name": "着火なし (No Incendiary Effect)",
+			"reference": "B105",
+			"reference_highlight": "Incendiary (inc)",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mE-U_o2GcTPUA8Zsd",
+			"name": "突き飛ばしなし (nkb) (No Knockback (nkb))",
+			"reference": "B111",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mdb3qHhepRhuNFFGA",
+			"name": "負傷なし (nw) (No Wounding (nw))",
+			"reference": "B111",
+			"cost_adj": "-50%"
+		},
+		{
+			"id": "mKEOStlk_5M2lC_K3",
+			"name": "迷惑 （不快な副作用） (Nuisance Effect)",
+			"reference": "B112,P104",
+			"local_notes": "コストを手動で入力すること"
+		},
+		{
+			"id": "mVltL5jdUpclE-mMM",
+			"name": "遅効 (Onset)",
+			"reference": "B113,P104",
+			"local_notes": "1日",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mv6VetbdPLdJwn_Wi",
+			"name": "遅効 (Onset)",
+			"reference": "B113,P104",
+			"local_notes": "1時間",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m35mRHt7D1uGCmYeA",
+			"name": "遅効 (Onset)",
+			"reference": "B113,P104",
+			"local_notes": "1分",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "meMM47ANapG2M_YWQ",
+			"name": "遅効 (Onset)",
+			"reference": "B113,P104",
+			"local_notes": "1週間",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "mFPcNXwjyvWcTU10n",
+			"name": "盟約 (Pact)",
+			"reference": "B113,P104",
+			"local_notes": "コストを手動で入力すること"
+		},
+		{
+			"id": "mwEPpeFuiS_zvwxid",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "1時間",
+			"cost_adj": "-50%"
+		},
+		{
+			"id": "mS7BwGbUeWqlzj_8V",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "1時間、不用意時半減",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "mcfLZ6AS9zwwdEtKv",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "1分",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m6EQkDWd1Dj1uaRPv",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "1分、不用意時半減",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mF5qjxcYCP3LqFt8F",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "8時間",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mOe9bSVGMuSY0rvEn",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "8時間、不用意時半減",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "minsVQc89zfX4oxg7",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "10分",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mPBhhit8JeCG8RQhX",
+			"name": "要事前準備 （準備が必要） (Preparation Required)",
+			"reference": "B114",
+			"local_notes": "10分、不用意時半減",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mK6fZeW4XvvIWw5rn",
+			"name": "半減ダメージ射程の短縮 (Reduced 1/2D Range)",
+			"reference": "B115,P105",
+			"local_notes": "1/2",
+			"cost_adj": "-5%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -50
+				}
+			]
+		},
+		{
+			"id": "mcAt8NNLDtTXEsAKu",
+			"name": "半減ダメージ射程の短縮 (Reduced 1/2D Range)",
+			"reference": "B115,P105",
+			"local_notes": "1/5",
+			"cost_adj": "-10%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -80
+				}
+			]
+		},
+		{
+			"id": "mPO4_46YMWNzsttr7",
+			"name": "半減ダメージ射程の短縮 (Reduced 1/2D Range)",
+			"reference": "B115,P105",
+			"local_notes": "1/10",
+			"cost_adj": "-15%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -90
+				}
+			]
+		},
+		{
+			"id": "muEHnnBcFvKfMCDHp",
+			"name": "射程減少 (Reduced Range)",
+			"reference": "B115,P105",
+			"local_notes": "1/2",
+			"cost_adj": "-10%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -50
+				},
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -50
+				}
+			]
+		},
+		{
+			"id": "mBiJCN2DvROTZnYPj",
+			"name": "射程減少 (Reduced Range)",
+			"reference": "B115,P105",
+			"local_notes": "1/5",
+			"cost_adj": "-20%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -80
+				},
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -80
+				}
+			]
+		},
+		{
+			"id": "m0Eb74zIwgb-E30D1",
+			"name": "射程減少 (Reduced Range)",
+			"reference": "B115,P105",
+			"local_notes": "1/10",
+			"cost_adj": "-30%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -90
+				},
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": -90
+				}
+			]
+		},
+		{
+			"id": "m-F3ACfcl680ioFta",
+			"name": "抵抗可能 (Resistible)",
+			"reference": "B115,P105",
+			"local_notes": "HT<script>self.attachedTo ? signedValue(self.level-6) : \" + (level - 6)\"</script>で抵抗",
+			"cost_adj": "-5%",
+			"levels": 1,
+			"calc": {
+				"resolved_notes": "HT + (level - 6) で抵抗"
+			}
+		},
+		{
+			"id": "mwOn3HOcXabGaSQBP",
+			"name": "感覚依存 (@感覚@) (Sense-Based)",
+			"reference": "B115",
+			"local_notes": "最初の1つを超える感覚1つにつき-5%を手動で加えること",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m1DilmWqMoaHpQb90",
+			"name": "準備時間増加 (Takes Extra Time)",
+			"reference": "B115,P106",
+			"cost_adj": "-10%",
+			"levels": 1
+		},
+		{
+			"id": "m5paE5onpJ-kpaPlv",
+			"name": "要再充電 （再チャージが必要） (Takes Recharge)",
+			"reference": "B115,P106",
+			"local_notes": "使用間隔は1時間、または能力の使用にかかる時間の10倍のいずれか長い方",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "myEztjO4DilC6AdoN",
+			"name": "要再充電 （再チャージが必要） (Takes Recharge)",
+			"reference": "B115,P106",
+			"local_notes": "使用間隔は5秒、または能力の使用にかかる時間の2倍のいずれか長い方",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mmDKV7Oodu-gYw7Rd",
+			"name": "要再充電 （再チャージが必要） (Takes Recharge)",
+			"reference": "B115,P106",
+			"local_notes": "使用間隔は15秒、または能力の使用にかかる時間の5倍のいずれか長い方",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mdoMyuuoZBbQiTi3L",
+			"name": "一時的不利な特徴 (@一時的不利な特徴@) (Temporary Disadvantage)",
+			"reference": "B115,P106",
+			"local_notes": "レベルごとに1ポイント",
+			"cost_adj": "-1%",
+			"hide_notes": true
+		},
+		{
+			"id": "mQjsgnm-42rgt94Au",
+			"name": "トリガー (Trigger)",
+			"reference": "B115,P106",
+			"local_notes": "@一般的なトリガー@",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mzpUgBlF3kdVzpSTC",
+			"name": "トリガー (Trigger)",
+			"reference": "B115,P106",
+			"local_notes": "@ときどきあるトリガー@",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "m0cfjIdrrzqkYqA1s",
+			"name": "トリガー (Trigger)",
+			"reference": "B115,P106",
+			"local_notes": "@まれなトリガー@",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "mnE0Q7VyJ3DeukpFO",
+			"name": "トリガー (Trigger)",
+			"reference": "B115,P106",
+			"local_notes": "@非常に一般的なトリガー@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mubvZew3d5GYkJFuZ",
+			"name": "無意識のみ (Unconscious Only)",
+			"reference": "B115",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m_ziVNWLkvkPHTNAC",
+			"name": "制御できない (Uncontrollable)",
+			"reference": "B116,P106",
+			"local_notes": "破壊的",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "miJyLAW4GqHR4zRqn",
+			"name": "制御できない (Uncontrollable)",
+			"reference": "B116,P106",
+			"local_notes": "無害",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mgY2HeadLECz4FET9",
+			"name": "信頼できない (Unreliable)",
+			"reference": "B116,P107",
+			"local_notes": "起動5",
+			"cost_adj": "-80%"
+		},
+		{
+			"id": "mxAoMfeZOtjN169vh",
+			"name": "信頼できない (Unreliable)",
+			"reference": "B116,P107",
+			"local_notes": "起動8",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "mXX-PvsQHnXcTkdDx",
+			"name": "信頼できない (Unreliable)",
+			"reference": "B116,P107",
+			"local_notes": "起動11",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mQVNDZC2zT9lrUBP-",
+			"name": "信頼できない (Unreliable)",
+			"reference": "B116,P107",
+			"local_notes": "起動14",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mRWANuCvHCQ_QCXIk",
+			"name": "信頼できない発明品 (Unreliable Gadget)",
+			"reference": "B116",
+			"local_notes": "故障12",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "mhOfbrKjE9aUtqxvY",
+			"name": "信頼できない発明品 (Unreliable Gadget)",
+			"reference": "B116",
+			"local_notes": "故障13",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m0gTR6ZT2JUwcanpw",
+			"name": "信頼できない発明品 (Unreliable Gadget)",
+			"reference": "B116",
+			"local_notes": "故障14",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mVBLvbjkIzsQGdiRx",
+			"name": "信頼できない発明品 (Unreliable Gadget)",
+			"reference": "B116",
+			"local_notes": "故障15",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mDgC4BcwJB4FkB2je",
+			"name": "信頼できない発明品 (Unreliable Gadget)",
+			"reference": "B116",
+			"local_notes": "故障16",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mhl-tz2uPdF4Bg5OC",
+			"name": "訓練できない (Untrainable)",
+			"reference": "B116,P107",
+			"cost_adj": "-40%"
+		}
+	]
+}

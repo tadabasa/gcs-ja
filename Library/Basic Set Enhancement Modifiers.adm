@@ -1,0 +1,1220 @@
+{
+	"file_type": "trait_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "Mqb9tJcYmw5RpDY0d",
+			"name": "サイズ修正と攻撃範囲修正 (Size Modifier and Reach modifiers)",
+			"reference": "BX402",
+			"reference_highlight": "Size Modifier and Reach",
+			"local_notes": "自分がSM+0より大きい場合、白兵攻撃を与える特徴にこれらを追加する。\n\n> [!NOTE]\n> SM+1の攻撃範囲ボーナスは、攻撃範囲がCより大きい攻撃を与える特徴には追加しないこと (キックや爪は問題ない)",
+			"children": [
+				{
+					"id": "mw_Qgg67cQLZjxM9z",
+					"name": "SM+1 攻撃範囲ボーナス (SM+1 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"specialization": {
+								"compare": "is_not",
+								"qualifier": "Kick"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 1
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "m_qH7fH1YkiYqRMIB",
+					"name": "SM+2 攻撃範囲ボーナス (SM+2 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 1
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "mS-APF5jd7TmzdOQb",
+					"name": "SM+3 攻撃範囲ボーナス (SM+3 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 2
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "mSx0si4gvxw_JdLre",
+					"name": "SM+4 攻撃範囲ボーナス (SM+4 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 3
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "moQAPmvXQaOsLVm3F",
+					"name": "SM+5 攻撃範囲ボーナス (SM+5 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 5
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "mQ3nItBV7EMbW9CFp",
+					"name": "SM+6 攻撃範囲ボーナス (SM+6 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 7
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "moN7q6uEULFoUtV-5",
+					"name": "SM+7 攻撃範囲ボーナス (SM+7 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 10
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "m-BLLo_LpGHFd1eeD",
+					"name": "SM+8 攻撃範囲ボーナス (SM+8 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 15
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "mkHRLNbWcMWCdunzs",
+					"name": "SM+9 攻撃範囲ボーナス (SM+9 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 20
+						}
+					],
+					"levels": 1
+				},
+				{
+					"id": "mLZy5fMHYI68v_9rq",
+					"name": "SM+10 攻撃範囲ボーナス (SM+10 Reach Bonus)",
+					"reference": "BX402",
+					"features": [
+						{
+							"type": "weapon_max_reach_bonus",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 30
+						}
+					],
+					"levels": 1
+				}
+			]
+		},
+		{
+			"id": "m5qUBbGg9xeI4r3J2",
+			"name": "半減ダメージ射程2倍 (2x Increased 1/2 D Range)",
+			"reference": "B106",
+			"cost_adj": "5%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				}
+			]
+		},
+		{
+			"id": "m67BP0mtOdGQ8i2sV",
+			"name": "最大射程2倍 (2x Increased Maximum Range)",
+			"reference": "B106",
+			"cost_adj": "+5%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				}
+			]
+		},
+		{
+			"id": "mIgewYjuzmPvs7Jx9",
+			"name": "射程2倍 (2x Increased Range)",
+			"reference": "B106",
+			"cost_adj": "10%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				}
+			]
+		},
+		{
+			"id": "mibbcaZA6iq5s3ETp",
+			"name": "持続時間3倍 (3x Duration)",
+			"reference": "B105",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mQ81Xfa00tiKIE3rq",
+			"name": "半減ダメージ射程5倍 (5x Increased 1/2 D Range)",
+			"reference": "B106",
+			"cost_adj": "10%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				}
+			]
+		},
+		{
+			"id": "memmYES3r0GPfLA0R",
+			"name": "最大射程5倍 (5x Increased Maximum Range)",
+			"reference": "B106",
+			"cost_adj": "+10%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				}
+			]
+		},
+		{
+			"id": "mZK4bwt1NTuzRaUUs",
+			"name": "射程5倍 (5x Increased Range)",
+			"reference": "B106",
+			"cost_adj": "20%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				}
+			]
+		},
+		{
+			"id": "mQ7yALf2YtsIN3s3k",
+			"name": "持続時間10倍 (10x Duration)",
+			"reference": "B105",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "mBGfUgwdVmDu-JkEa",
+			"name": "半減ダメージ射程10倍 (10x Increased 1/2 D Range)",
+			"reference": "B106",
+			"cost_adj": "15%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				}
+			]
+		},
+		{
+			"id": "mCv68Y4HfYDGmDq6C",
+			"name": "最大射程10倍 (10x Increased Maximum Range)",
+			"reference": "B106",
+			"cost_adj": "+15%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				}
+			]
+		},
+		{
+			"id": "mpGDFBAfsyxU5j-2Z",
+			"name": "射程10倍 (10x Increased Range)",
+			"reference": "B106",
+			"cost_adj": "30%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				}
+			]
+		},
+		{
+			"id": "m5y2Xcf9MbjWqT7wv",
+			"name": "最大射程20倍 (20x Increased Maximum Range)",
+			"reference": "B106",
+			"cost_adj": "+20%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1900
+				}
+			]
+		},
+		{
+			"id": "mQ_2bajRRS_CtkWAn",
+			"name": "射程20倍 (20x Increased Range)",
+			"reference": "B106",
+			"cost_adj": "40%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1900
+				}
+			]
+		},
+		{
+			"id": "m5gGQNcBlZ5FzYfqz",
+			"name": "持続時間30倍 (30x Duration)",
+			"reference": "B105",
+			"cost_adj": "60%"
+		},
+		{
+			"id": "mUXr_mRZtQoonWFZf",
+			"name": "最大射程50倍 (50x Increased Maximum Range)",
+			"reference": "B106",
+			"cost_adj": "+25%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 4900
+				}
+			]
+		},
+		{
+			"id": "m-AnXjtgyaWQKXuDo",
+			"name": "射程50倍 (50x Increased Range)",
+			"reference": "B106",
+			"cost_adj": "50%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 4900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 4900
+				}
+			]
+		},
+		{
+			"id": "mAGTsEtAWMD2ns712",
+			"name": "持続時間100倍 (100x Duration)",
+			"reference": "B105",
+			"cost_adj": "80%"
+		},
+		{
+			"id": "mc53zVIK8ImwirG9N",
+			"name": "最大射程100倍 (100x Increased Maximum Range)",
+			"reference": "B106",
+			"cost_adj": "+30%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 9900
+				}
+			]
+		},
+		{
+			"id": "mpImIeHrC-EfHWB2p",
+			"name": "射程100倍 (100x Increased Range)",
+			"reference": "B106",
+			"cost_adj": "60%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 9900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 9900
+				}
+			]
+		},
+		{
+			"id": "m8p4KceOcvYiszehA",
+			"name": "持続時間300倍 (300x Duration)",
+			"reference": "B105",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "mQW2dYrkBBMPu6n1B",
+			"name": "持続時間1000倍 (1000x Duration)",
+			"reference": "B105",
+			"cost_adj": "120%"
+		},
+		{
+			"id": "mVP0kyIRXqPj6Gt7X",
+			"name": "正確 (Accurate)",
+			"reference": "B102,P99",
+			"cost_adj": "5%",
+			"features": [
+				{
+					"type": "weapon_acc_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1,
+					"leveled": true
+				}
+			],
+			"levels": 1
+		},
+		{
+			"id": "mk3_FZMdqbSwuYgrQ",
+			"name": "非実体に影響 (Affects Insubstantial)",
+			"reference": "B102,P99",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mFvh3SifEGgwaOnbw",
+			"name": "実体に影響 (Affects Substantial)",
+			"reference": "B102,P99",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "mbO8GjGu_NuPTLz6e",
+			"name": "範囲に効果 (Area Effect)",
+			"reference": "B102,P100",
+			"local_notes": "<script>self.attachedTo ? `${2**self.level} ヤード` : \"2^level\"</script> 半径",
+			"cost_adj": "50%",
+			"levels": 1,
+			"calc": {
+				"resolved_notes": "2^level ヤード半径"
+			}
+		},
+		{
+			"id": "mA3P30XALk8RFhXPu",
+			"name": "徹甲除数 (2) (Armor Divisor (2))",
+			"reference": "B102",
+			"cost_adj": "50%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "2",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "mQfaGES8eczw5tTm8",
+			"name": "徹甲除数 (3) (Armor Divisor (3))",
+			"reference": "B102",
+			"cost_adj": "100%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "3",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "mPgo9nVLD1zpboOGa",
+			"name": "徹甲除数 (5) (Armor Divisor (5))",
+			"reference": "B102",
+			"cost_adj": "150%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "5",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "mvK1VHqf6irw2gc9u",
+			"name": "徹甲除数 (10) (Armor Divisor (10))",
+			"reference": "B102",
+			"cost_adj": "200%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "10",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "mszPouI4XpFXHn0RW",
+			"name": "オーラ (Aura)",
+			"reference": "B102,P100",
+			"cost_adj": "80%"
+		},
+		{
+			"id": "m6a1aTfBRAaUvv1sr",
+			"name": "@能力値@を基準に (Based on)",
+			"reference": "B102",
+			"local_notes": "選んだ能力値に合わせて、特徴を手動で調整すること",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mdn1OHeccz8Z4Y2hF",
+			"name": "血液感染 (Blood Agent)",
+			"reference": "B102,P100",
+			"local_notes": "範囲に効果、または円錐形",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "muDAxZNeL4XJH-bvG",
+			"name": "焼き放射線 (rad) (Burning Radiation (rad))",
+			"reference": "B105",
+			"local_notes": "通常のダメージに加えて",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "mbOVt7gPY2KL845le",
+			"name": "円錐状 (Cone)",
+			"reference": "B103,P100",
+			"local_notes": "最大幅1ヤードごとにコストを+10%、手動で上方修正すること",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mCsIKBy7rW_6bXh1d",
+			"name": "宇宙パワー (Cosmic)",
+			"reference": "B103",
+			"local_notes": "攻撃でも防御でもない能力",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mZ-J37L41NpReTEAw",
+			"name": "宇宙パワー (Cosmic)",
+			"reference": "B103",
+			"local_notes": "後に残る特殊効果を伴う攻撃",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "m56RTS8tdjEpgwES-",
+			"name": "宇宙パワー (Cosmic)",
+			"reference": "B103",
+			"local_notes": "防御または対抗手段",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mfjt9i15mmJoQfSGf",
+			"name": "宇宙パワー (Cosmic)",
+			"reference": "B103",
+			"local_notes": "抵抗できない攻撃",
+			"cost_adj": "300%"
+		},
+		{
+			"id": "m7Bu1aTw0jsTSYcyx",
+			"name": "周期的 - 1日 (Cyclic - 1 day)",
+			"reference": "B103",
+			"local_notes": "@周期を止めるもの@で止まる",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "ma93LzTqJJkCIStl5",
+			"name": "周期的 - 1時間 (Cyclic - 1 hour)",
+			"reference": "B103",
+			"local_notes": "@周期を止めるもの@で止まる",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mT9LEsOYSepVpZqN-",
+			"name": "周期的 - 1分 (Cyclic - 1 minute)",
+			"reference": "B103",
+			"local_notes": "@周期を止めるもの@で止まる",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "mtM34CBT5ETDAJNf1",
+			"name": "周期的 - 1秒 (Cyclic - 1 second)",
+			"reference": "B103",
+			"local_notes": "@周期を止めるもの@で止まる",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "moVGZ_gMyN4oggnMu",
+			"name": "周期的 - 10秒 (Cyclic - 10 seconds)",
+			"reference": "B103",
+			"local_notes": "@周期を止めるもの@で止まる",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mVCsuiLV54uJwPiRW",
+			"name": "鈍的外傷2倍 (dbt) (Double Blunt Trauma (dbt))",
+			"reference": "B104",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mSxJOxRX3Ci8DV3bd",
+			"name": "突き飛ばし2倍 (dkb) (Double Knockback (dkb))",
+			"reference": "B104",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mjeVKcJIxCfom4LQu",
+			"name": "浮遊 (Drifting)",
+			"reference": "B105",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mAmLI16ETMfKM3iLL",
+			"name": "爆発 (exp) (Explosion (exp))",
+			"reference": "B104",
+			"cost_adj": "50%",
+			"levels": 1
+		},
+		{
+			"id": "mLjJxe22i_DVrVu-X",
+			"name": "固定遅延 (Fixed Delay)",
+			"reference": "B105",
+			"local_notes": "@遅延期間@、@無効化の方法@"
+		},
+		{
+			"id": "mcXN1MCeZnZB4Jz2e",
+			"name": "追加発動 (@運び手の攻撃@) (Follow-Up)",
+			"reference": "B105,P102",
+			"local_notes": "レベルごとに1ポイント",
+			"cost_adj": "1%",
+			"hide_notes": true,
+			"levels": 1
+		},
+		{
+			"id": "m1nJdcOiKLxg7pXwe",
+			"name": "追加発動 (@運び手の攻撃@) (Follow-Up)",
+			"reference": "B105,P102"
+		},
+		{
+			"id": "mwT-SCDV2GwvCcnJ6",
+			"name": "破片 (frag) (Fragmentation (frag))",
+			"reference": "B104",
+			"local_notes": "ダイスの数と同じレベルを取る",
+			"cost_adj": "15%",
+			"levels": 1
+		},
+		{
+			"id": "mHyzNtZ8fKqIhzKil",
+			"name": "誘導 (Guided)",
+			"reference": "B105,P103",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mkI4HtJjQE8N22-qe",
+			"name": "危険 (Hazard)",
+			"reference": "B104",
+			"local_notes": "脱水",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "m90th2mlh924TXxZE",
+			"name": "危険 (Hazard)",
+			"reference": "B104",
+			"local_notes": "溺水"
+		},
+		{
+			"id": "mzKuR9JXsc-23WNz6",
+			"name": "危険 (Hazard)",
+			"reference": "B104",
+			"local_notes": "凍結",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mMimR1a-YpLm7u8im",
+			"name": "危険 (Hazard)",
+			"reference": "B104",
+			"local_notes": "睡眠不足",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "myg2VvEF1wn90_tkt",
+			"name": "危険 (Hazard)",
+			"reference": "B104",
+			"local_notes": "飢餓",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "md7qIQ7wriw-mabkQ",
+			"name": "危険 (Hazard)",
+			"reference": "B104",
+			"local_notes": "窒息"
+		},
+		{
+			"id": "mcbR2hn-OMSzhW7gf",
+			"name": "追尾 (@感覚@) (Homing)",
+			"reference": "B105",
+			"local_notes": "選んだ感覚のコスト1ポイントごとに、追尾のコストへ+1%を手動で加えること",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mdKm7Qs5kZUfi4kXH",
+			"name": "着火 (inc) (Incendiary (inc))",
+			"reference": "B105",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "m6WObJI1VTU-Wto4A",
+			"name": "噴射 (Jet)",
+			"reference": "B106,P103"
+		},
+		{
+			"id": "muqsnVAYgouFexO3h",
+			"name": "連動 (Link)",
+			"reference": "B106,P103",
+			"local_notes": "@連動する能力@",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mVIPwP64p4POxRhkL",
+			"name": "連動 (Link)",
+			"reference": "B106,P103",
+			"local_notes": "@連動する能力@、1つの能力として使わなければならない",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "mOOXs9a3zPcpXiyBt",
+			"name": "感知されにくい (Low Signature)",
+			"reference": "B106,P103",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "mwYBuNRe3OO7f3KNJ",
+			"name": "呪文状 （呪い） (Malediction)",
+			"reference": "B106,P103",
+			"local_notes": "射程1ヤードごとに-1",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "mgoMzmGtd5meGGC3u",
+			"name": "呪文状 （呪い） (Malediction)",
+			"reference": "B106,P103",
+			"local_notes": "SSRTの射程ペナルティを使う",
+			"cost_adj": "150%"
+		},
+		{
+			"id": "mrQbJZqh8LqLTSlSm",
+			"name": "呪文状 （呪い） (Malediction)",
+			"reference": "B106,P103",
+			"local_notes": "長距離修正を使う",
+			"cost_adj": "200%"
+		},
+		{
+			"id": "mGNCk-qsf9MkDYVMK",
+			"name": "移動可能 (Mobile)",
+			"reference": "B107,P104",
+			"cost_adj": "40%",
+			"levels": 1
+		},
+		{
+			"id": "mlMAMv0A4zOUT52xH",
+			"name": "感知されない (No Signature)",
+			"reference": "B106,P103",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mCPxCRKZnlZ0kKiQA",
+			"name": "曲射 (Overhead)",
+			"reference": "B107,P104",
+			"cost_adj": "30%"
+		},
+		{
+			"id": "mFyrfmQT6yefaKkKV",
+			"name": "永続的な持続 (Permanent Duration)",
+			"reference": "B105",
+			"cost_adj": "300%"
+		},
+		{
+			"id": "mYy9QsOSLgMl0nT0B",
+			"name": "永続的な持続 (Permanent Duration)",
+			"reference": "B105",
+			"local_notes": "@効果を解除する方法@で解除される",
+			"cost_adj": "150%"
+		},
+		{
+			"id": "moTuqcYG2YtE_AXbk",
+			"name": "持続 (Persistent)",
+			"reference": "B107,P104",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "mlMYKfQnlVJoEWb5w",
+			"name": "離れた地点に効果 (Ranged)",
+			"reference": "B107,P105",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "mSnn3sk1Bm6j6laQ8",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射2",
+			"cost_adj": "40%"
+		},
+		{
+			"id": "m6aVS62LA9baoZhA-",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射3",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mmt5fNJE9id8AS9Vs",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射@4-7@",
+			"cost_adj": "70%"
+		},
+		{
+			"id": "m_qWRLVUfM1oOJHfp",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射@8-15@",
+			"cost_adj": "100%"
+		},
+		{
+			"id": "mvIs2mory8fojYpYC",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射@16-30@",
+			"cost_adj": "150%"
+		},
+		{
+			"id": "mPBnhDlBSAQELx4gL",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射@31-70@",
+			"cost_adj": "200%"
+		},
+		{
+			"id": "mylkdCNCbMia4K8i6",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射@71-150@",
+			"cost_adj": "250%"
+		},
+		{
+			"id": "mjSbA98V3wr-oBt-e",
+			"name": "速射 (Rapid Fire)",
+			"reference": "B108,P105",
+			"local_notes": "連射@151-300@",
+			"cost_adj": "300%"
+		},
+		{
+			"id": "mN8uzsyp52XUdqRIb",
+			"name": "疲労減少 (Reduced Fatigue Cost)",
+			"reference": "B108,P105",
+			"cost_adj": "20%",
+			"levels": 1
+		},
+		{
+			"id": "mdF_YOT8TLBmhnsO-",
+			"name": "準備時間減少 (Reduced Time)",
+			"reference": "B108",
+			"cost_adj": "20%",
+			"levels": 1
+		},
+		{
+			"id": "mfSKVn0A3lPpXVVF1",
+			"name": "呼吸感染 (Respiratory Agent)",
+			"reference": "B108",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mUCjV40yAeps5rjRS",
+			"name": "範囲内選択 (Selective Area)",
+			"reference": "B108,P105",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "myv_1K0nBmjFVR7z1",
+			"name": "選択射撃 (Selective Fire)",
+			"reference": "B108",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "mCygOZY2iH1tva7XM",
+			"name": "増強選択 (Selectivity)",
+			"reference": "B108,P105",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "mR2B49Uxlo3jsnYYq",
+			"name": "感覚依存 (@感覚@) (Sense-Based)",
+			"reference": "B109",
+			"local_notes": "最初の1つを超える感覚1つにつき+50%を手動で加えること",
+			"cost_adj": "150%"
+		},
+		{
+			"id": "msnycFZUVspQ77fd7",
+			"name": "副次効果 (@副次効果の特殊効果@) (Side Effect)",
+			"reference": "B109,P106",
+			"local_notes": "レベルを50に設定し、含まれる特殊効果の増強1パーセントポイントごとに1を加える (指定がなければ朦朧で、+0%)",
+			"cost_adj": "1%",
+			"hide_notes": true,
+			"levels": 50
+		},
+		{
+			"id": "mzUmNTI_isgbeOkEY",
+			"name": "サージ (sur) (Surge (sur))",
+			"reference": "B105",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "md0iavn_lCSnS1Xkf",
+			"name": "徴候 (@HPのしきい値と効果@) (Symptoms)",
+			"reference": "B109",
+			"local_notes": "レベルごとに1ポイント",
+			"cost_adj": "1%",
+			"hide_notes": true
+		},
+		{
+			"id": "mdFYMCDPzqbAuFeAd",
+			"name": "毒放射線 (rad) (Toxic Radiation (rad))",
+			"reference": "B105",
+			"local_notes": "通常のダメージの代わりに",
+			"cost_adj": "25%"
+		},
+		{
+			"id": "m3A48zHquWfNeelzk",
+			"name": "トリガー遅延 (Triggered Delay)",
+			"reference": "B105",
+			"local_notes": "@トリガー@、@無効化の方法@",
+			"cost_adj": "50%"
+		},
+		{
+			"id": "mwM5wj8iL4Ge9R5Or",
+			"name": "水中 (Underwater)",
+			"reference": "B109,P107",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "mBUqeaOCkjZbdZXTV",
+			"name": "手加減可能 (Variable)",
+			"reference": "B109,P107",
+			"cost_adj": "5%"
+		},
+		{
+			"id": "mjBdbifcxJyFaeSnE",
+			"name": "可変遅延 (Variable Delay)",
+			"reference": "B105",
+			"local_notes": "@無効化の方法@",
+			"cost_adj": "20%"
+		},
+		{
+			"id": "meYofadqZTnrsh5ij",
+			"name": "可変遅延 (Variable Delay)",
+			"reference": "B105",
+			"local_notes": "最大10秒の遅延、@無効化の方法@",
+			"cost_adj": "10%"
+		},
+		{
+			"id": "mM8MRSlOQI44EULzW",
+			"name": "壁 (Wall)",
+			"reference": "B109",
+			"local_notes": "透過性",
+			"cost_adj": "60%"
+		},
+		{
+			"id": "my6imxyabGFVse6U-",
+			"name": "壁 (Wall)",
+			"reference": "B109",
+			"local_notes": "透過性の線",
+			"cost_adj": "30%"
+		},
+		{
+			"id": "mq-HFdIq9fTztSLQV",
+			"name": "壁 (Wall)",
+			"reference": "B109",
+			"local_notes": "硬質",
+			"cost_adj": "60%"
+		},
+		{
+			"id": "mnZ3z-oUTHAP_KE85",
+			"name": "壁 (Wall)",
+			"reference": "B109",
+			"local_notes": "硬質の線",
+			"cost_adj": "30%"
+		}
+	]
+}

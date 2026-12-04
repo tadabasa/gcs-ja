@@ -650,11 +650,11 @@
 			"id": "mbO8GjGu_NuPTLz6e",
 			"name": "範囲に効果 (Area Effect)",
 			"reference": "B102,P100",
-			"local_notes": "<script>self.attachedTo ? `${2**self.level} ヤード` : \"2^level\"</script> 半径",
+			"local_notes": "<script>self.attachedTo ? `${(2**self.level * 0.9144).toFixed(1)} m` : \"2^level × 0.91 m\"</script> 半径",
 			"cost_adj": "50%",
 			"levels": 1,
 			"calc": {
-				"resolved_notes": "2^level ヤード半径"
+				"resolved_notes": "2^level × 0.91 m 半径"
 			}
 		},
 		{
@@ -756,7 +756,7 @@
 			"id": "mbOVt7gPY2KL845le",
 			"name": "円錐状 (Cone)",
 			"reference": "B103,P100",
-			"local_notes": "最大幅1ヤードごとにコストを+10%、手動で上方修正すること",
+			"local_notes": "最大幅0.91mごとにコストを+10%、手動で上方修正すること",
 			"cost_adj": "50%"
 		},
 		{
@@ -963,7 +963,7 @@
 			"id": "mwYBuNRe3OO7f3KNJ",
 			"name": "呪文状 （呪い） (Malediction)",
 			"reference": "B106,P103",
-			"local_notes": "射程1ヤードごとに-1",
+			"local_notes": "射程0.91mごとに-1",
 			"cost_adj": "100%"
 		},
 		{

@@ -390,10 +390,10 @@ k:"!: This weapon can only fire on full automatic. Minimum RoF is %v."
 v:"!: この武器はフルオートでのみ射撃できます。最小RoFは %v です。"
 
 k:"\"+5 lb\", \"-5 lb\", \"+10%\", \"-10%\""
-v:"\"+5 lb\", \"-5 lb\", \"+10%\", \"-10%\""
+v:"\"+2 kg\", \"-2 kg\", \"+10%\", \"-10%\""
 
 k:"\"+5 lb\", \"-5 lb\", \"x10%\", \"x3\", \"x2/3\""
-v:"\"+5 lb\", \"-5 lb\", \"x10%\", \"x3\", \"x2/3\""
+v:"\"+2 kg\", \"-2 kg\", \"x10%\", \"x3\", \"x2/3\""
 
 k:"\"+5\", \"-5\", \"+10%\", \"-10%\", \"x3.2\""
 v:"\"+5\", \"-5\", \"+10%\", \"-10%\", \"x3.2\""
@@ -1212,10 +1212,10 @@ k:"a script"
 v:"スクリプト"
 
 k:"A script that produces a height in inches, such as entity.randomHeightInInches($st). A gender leaves this empty to use the common options; when neither provides a script, 64 inches is used."
-v:"身長 (インチ) を返すスクリプト。例: entity.randomHeightInInches($st)。性別側を空にすると共通オプションが使われ、どちらにもない場合は64インチになります。"
+v:"身長 (インチ) を返すスクリプト。例: entity.randomHeightInInches($st)。性別側を空にすると共通オプションが使われ、どちらにもない場合は64インチ (163cm) になります。"
 
 k:"A script that produces a weight in pounds, such as entity.randomWeightInPounds($st). A gender leaves this empty to use the common options; when neither provides a script, 140 pounds is used."
-v:"体重 (ポンド) を返すスクリプト。例: entity.randomWeightInPounds($st)。性別側を空にすると共通オプションが使われ、どちらにもない場合は140ポンドになります。"
+v:"体重 (ポンド) を返すスクリプト。例: entity.randomWeightInPounds($st)。性別側を空にすると共通オプションが使われ、どちらにもない場合は140ポンド (64kg) になります。"
 
 k:"A script that produces an age in years, such as dice.roll(\"1d102+140\"). A gender leaves this empty to use the common options; when neither provides a script, 18 is used."
 v:"年齢 (年) を返すスクリプト。例: dice.roll(\"1d102+140\")。性別側を空にすると共通オプションが使われ、どちらにもない場合は18になります。"
@@ -3519,7 +3519,7 @@ k:"Enter a standard paper size (e.g., one of %s) or a custom size (e.g., \"8.5in
 v:"標準の用紙サイズ (例: %s のいずれか) またはカスタムサイズ (例: \"8.5in x 11in\"、\"210mm x 297mm\") を入力してください"
 
 k:"Enter a weight or percentage, e.g. \"2 lb\" or \"5%\""
-v:"重量またはパーセンテージを入力してください。例: \"2 lb\" または \"5%\""
+v:"重量またはパーセンテージを入力してください。例: \"2 kg\" または \"5%\""
 
 k:"Environment:"
 v:"環境:"
@@ -5223,7 +5223,7 @@ k:"M: Mounted. Ignore listed ST and Bulk when firing from its mount. Takes at le
 v:"M: 据え付け。据え付け台から撃つときは、記載のSTとかさを無視する。武器を取り外す・取り付けるには、最低3回の「準備」の行動が必要。"
 
 k:"Made a successful Acrobatics roll for a controlled fall (-5 yards)"
-v:"「軽業」判定に成功し、制御された落下をした (-5ヤード)"
+v:"「軽業」判定に成功し、制御された落下をした (-4.6m)"
 
 k:"Made a successful Hiking roll"
 v:"「行軍」判定に成功した"
@@ -8596,7 +8596,7 @@ k:"the faller"
 v:"落下する者"
 
 k:"The falling object is at least as big as the victim, so on the victim's next turn he may move only one yard and his active defenses are at -3 (BX431)."
-v:"落下する物体は被害者と同じ大きさ以上のため、被害者は次のターンに1ヤードしか移動できず、能動防御は-3となる (BX431)。"
+v:"落下する物体は被害者と同じ大きさ以上のため、被害者は次のターンに0.91mしか移動できず、能動防御は-3となる (BX431)。"
 
 k:"The file holds %q data, but %q data was expected."
 v:"ファイルには %q のデータが入っていますが、%q のデータが想定されていました。"
@@ -8786,7 +8786,7 @@ k:"the occupant"
 v:"搭乗者"
 
 k:"The only defense is Dodge and Drop (BX377): a dodge at +3 that leaves the target prone. With cover a step away, success reaches it in time; even without cover, the step puts the target a yard farther from the blast."
-v:"唯一の防御は「回避して伏せる」(BX377): よけ+3で、目標は伏せた状態になる。1歩先に遮蔽物があれば、成功すれば間に合う。遮蔽物がなくても、その1歩で目標は爆風から1ヤード遠ざかる。"
+v:"唯一の防御は「回避して伏せる」(BX377): よけ+3で、目標は伏せた状態になる。1歩先に遮蔽物があれば、成功すれば間に合う。遮蔽物がなくても、その1歩で目標は爆風から0.91m遠ざかる。"
 
 k:"The output file may not be an empty path."
 v:"出力ファイルのパスは空にできません。"

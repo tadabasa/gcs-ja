@@ -395,7 +395,7 @@
 			"id": "tEO6O06rHnIkHPOmM",
 			"name": "高所恐怖症 (Acrophobia (Heights))",
 			"reference": "B150",
-			"local_notes": "建物の中で窓から離れている場合を除き、自らの意思で地上15フィート (約4.5m) を超える高さには行けない。実際に落ちる可能性が少しでもあるなら、自制判定は-5。",
+			"local_notes": "建物の中で窓から離れている場合を除き、自らの意思で地上4.6mを超える高さには行けない。実際に落ちる可能性が少しでもあるなら、自制判定は-5。",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -1484,7 +1484,7 @@
 			"id": "taFPI7E0PJwXbS5nL",
 			"name": "広場恐怖症 (Agoraphobia (Open Spaces))",
 			"reference": "B150",
-			"local_notes": "屋外にいると落ち着かず、50フィート (約15m) 以内に壁がないと本当に怯える。",
+			"local_notes": "屋外にいると落ち着かず、15m以内に壁がないと本当に怯える。",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -2885,7 +2885,7 @@
 			"features": [
 				{
 					"type": "conditional_modifier",
-					"situation": "1ヤード以内のものを見つける視覚判定に",
+					"situation": "0.91m以内のものを見つける視覚判定に",
 					"amount": -6
 				},
 				{
@@ -2920,7 +2920,7 @@
 			"features": [
 				{
 					"type": "conditional_modifier",
-					"situation": "1ヤードより遠くのものを見つける視覚判定に",
+					"situation": "0.91mより遠くのものを見つける視覚判定に",
 					"amount": -6
 				},
 				{
@@ -7943,7 +7943,7 @@
 			"id": "tCM86nTmt4WVP1tI7",
 			"name": "嫌悪 (Dread)",
 			"reference": "B132",
-			"local_notes": "@対象@に、レベルヤード以内に近づけない",
+			"local_notes": "@対象@に、レベル×0.91m以内に近づけない",
 			"tags": [
 				"Disadvantage",
 				"Mental",
@@ -27433,7 +27433,7 @@
 			"id": "tK3S6AFjeQgu4gPRi",
 			"name": "炎恐怖症 (Pyrophobia (Fire))",
 			"reference": "B150",
-			"local_notes": "燃えているタバコでも、5ヤード以内に近づけば気になる。",
+			"local_notes": "燃えているタバコでも、4.6m以内に近づけば気になる。",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -30153,7 +30153,7 @@
 					"id": "mfaYgJ-yF_MPrNILo",
 					"name": "軽量 (Less Weight)",
 					"reference": "B86",
-					"local_notes": "3ポンド",
+					"local_notes": "1.4kg",
 					"cost_adj": "-5%",
 					"disabled": true
 				},
@@ -30161,7 +30161,7 @@
 					"id": "m7e8iNx6-43OwY5Zf",
 					"name": "軽量 (Less Weight)",
 					"reference": "B86",
-					"local_notes": "2ポンド",
+					"local_notes": "910g",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -30169,7 +30169,7 @@
 					"id": "m4ApX0HbpncgQRa8k",
 					"name": "軽量 (Less Weight)",
 					"reference": "B86",
-					"local_notes": "1ポンド",
+					"local_notes": "450g",
 					"cost_adj": "-15%",
 					"disabled": true
 				},
@@ -30177,7 +30177,7 @@
 					"id": "mmNuYCE9ArLpI9tIl",
 					"name": "軽量 (Less Weight)",
 					"reference": "B86",
-					"local_notes": "4オンス",
+					"local_notes": "110g",
 					"cost_adj": "-25%",
 					"disabled": true
 				},
@@ -30185,7 +30185,7 @@
 					"id": "mzxgpA6GAE_wjjjjp",
 					"name": "軽量 (Less Weight)",
 					"reference": "B86",
-					"local_notes": "1オンス",
+					"local_notes": "28g",
 					"cost_adj": "-30%",
 					"disabled": true
 				},
@@ -35915,7 +35915,7 @@
 					"id": "mONoOF6ZkHHRqICGl",
 					"name": "最大高度 (Maximum Height)",
 					"reference": "P87",
-					"local_notes": "30フィート",
+					"local_notes": "9.1m",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -35923,7 +35923,7 @@
 					"id": "m_YpNysRQIqg8-Mzk",
 					"name": "最大高度 (Maximum Height)",
 					"reference": "P87",
-					"local_notes": "10フィート",
+					"local_notes": "3m",
 					"cost_adj": "-20%",
 					"disabled": true
 				},
@@ -35931,7 +35931,7 @@
 					"id": "mFlL129NIEEPUPZis",
 					"name": "最大高度 (Maximum Height)",
 					"reference": "P87",
-					"local_notes": "5フィート",
+					"local_notes": "1.5m",
 					"cost_adj": "-25%",
 					"disabled": true
 				},
@@ -36070,7 +36070,7 @@
 					"id": "mOph-29hINZhe-y5w",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "10ヤード",
+					"local_notes": "9.1m",
 					"cost_adj": "-50%",
 					"disabled": true
 				},
@@ -36078,7 +36078,7 @@
 					"id": "manugddUNWFvttz-i",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "20ヤード",
+					"local_notes": "18m",
 					"cost_adj": "-45%",
 					"disabled": true
 				},
@@ -36086,7 +36086,7 @@
 					"id": "mnTZMJOwpUXWZmSmg",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "100ヤード",
+					"local_notes": "91m",
 					"cost_adj": "-40%",
 					"disabled": true
 				},
@@ -36094,7 +36094,7 @@
 					"id": "mG0z6RSCDe0pnFgWE",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "500ヤード",
+					"local_notes": "460m",
 					"cost_adj": "-35%",
 					"disabled": true
 				},
@@ -36102,7 +36102,7 @@
 					"id": "mLkG8CFdr8Ar8Y5ra",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "2マイル",
+					"local_notes": "3.2km",
 					"cost_adj": "-30%",
 					"disabled": true
 				},
@@ -36110,7 +36110,7 @@
 					"id": "me0iLHx0pvp28yxsN",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "10マイル",
+					"local_notes": "16km",
 					"cost_adj": "-25%",
 					"disabled": true
 				},
@@ -36118,7 +36118,7 @@
 					"id": "mFqedcPTEKxga8cLr",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "100マイル",
+					"local_notes": "160km",
 					"cost_adj": "-20%",
 					"disabled": true
 				},
@@ -36126,7 +36126,7 @@
 					"id": "m2WObJdYsiXGDwvoa",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "1000マイル",
+					"local_notes": "1600km",
 					"cost_adj": "-15%",
 					"disabled": true
 				},
@@ -36134,7 +36134,7 @@
 					"id": "mN-o0rgm8uo2X3Ypg",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "10000マイル",
+					"local_notes": "16000km",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -36142,7 +36142,7 @@
 					"id": "mEO70kWAct2je2WcR",
 					"name": "射程制限 (Range Limit)",
 					"reference": "B99",
-					"local_notes": "100000マイル",
+					"local_notes": "160000km",
 					"cost_adj": "-5%",
 					"disabled": true
 				},
@@ -36246,7 +36246,7 @@
 					"id": "mxcnaT9oUKPMUkNe2",
 					"name": "精神の運搬能力 (Mental Carrying Capacity)",
 					"reference": "SU29",
-					"local_notes": "MBL: @MBL@ ポンド",
+					"local_notes": "MBL: @MBL@ kg",
 					"cost_adj": "20%",
 					"disabled": true
 				},
@@ -36260,7 +36260,7 @@
 					"id": "mHB5z1FQzir3jf87W",
 					"name": "念動の運搬能力 (Telekinetic Carrying Capacity)",
 					"reference": "SU29",
-					"local_notes": "TBL: @TBL@ ポンド",
+					"local_notes": "TBL: @TBL@ kg",
 					"cost_adj": "20%",
 					"disabled": true
 				},

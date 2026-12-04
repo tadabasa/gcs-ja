@@ -61,7 +61,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -77,7 +77,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -190,7 +190,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -206,7 +206,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -240,7 +240,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -286,7 +286,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -302,7 +302,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -362,7 +362,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -553,7 +553,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -569,7 +569,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -655,7 +655,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -685,7 +685,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "マイル毎に1",
+			"casting_cost": "1.6km毎に1",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -745,7 +745,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -761,7 +761,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -777,7 +777,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1021,7 +1021,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1037,7 +1037,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1664,7 +1664,7 @@
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
 			"resist": "特殊",
-			"casting_cost": "1/5 ポンド",
+			"casting_cost": "1/2.3kg",
 			"maintenance_cost": "同",
 			"casting_time": "3秒",
 			"duration": "1分",
@@ -1695,7 +1695,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1711,7 +1711,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1890,7 +1890,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1906,7 +1906,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1956,7 +1956,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -1972,7 +1972,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -2666,7 +2666,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -2682,7 +2682,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -2989,7 +2989,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "動物への共感 (Animal Empathy)"
+							"qualifier": "動物共感 (Animal Empathy)"
 						}
 					}
 				]
@@ -3112,7 +3112,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "動物への共感 (Animal Empathy)"
+							"qualifier": "動物共感 (Animal Empathy)"
 						}
 					},
 					{
@@ -3395,7 +3395,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -3411,7 +3411,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -3614,7 +3614,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -3630,7 +3630,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -3840,7 +3840,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -3890,7 +3890,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -3906,7 +3906,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -3996,7 +3996,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4012,7 +4012,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4028,7 +4028,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4069,7 +4069,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -4133,7 +4133,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4149,7 +4149,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4212,7 +4212,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4228,7 +4228,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4277,7 +4277,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4293,7 +4293,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4394,7 +4394,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4410,7 +4410,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4574,7 +4574,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4590,7 +4590,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4652,7 +4652,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -4668,7 +4668,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5144,7 +5144,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5160,7 +5160,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5220,7 +5220,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -5280,7 +5280,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5296,7 +5296,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5344,7 +5344,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5360,7 +5360,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5420,7 +5420,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -5516,7 +5516,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "盲目 (Blindness)"
+							"qualifier": "視覚障害 (Blindness)"
 						}
 					},
 					{
@@ -5615,7 +5615,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5631,7 +5631,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5647,7 +5647,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5689,7 +5689,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -5738,7 +5738,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5754,7 +5754,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -5822,7 +5822,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -5984,7 +5984,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6000,7 +6000,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6074,7 +6074,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6090,7 +6090,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6165,7 +6165,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6181,7 +6181,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6229,7 +6229,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6245,7 +6245,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6417,7 +6417,7 @@
 			"casting_cost": "7",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
-			"duration": "1秒/100マイル",
+			"duration": "1秒/160km",
 			"prereq_count": 12,
 			"prereqs": {
 				"type": "prereq_list",
@@ -6458,7 +6458,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6474,7 +6474,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6490,7 +6490,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6778,7 +6778,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -6794,7 +6794,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7015,7 +7015,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7031,7 +7031,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7050,7 +7050,7 @@
 						"has": true,
 						"qualifier": {
 							"compare": "is",
-							"qualifier": "嘘看破 (Truthsayer)"
+							"qualifier": "嘘発見 (Truthsayer)"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -7177,7 +7177,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7193,7 +7193,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7281,7 +7281,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -7393,7 +7393,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7409,7 +7409,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7570,7 +7570,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "同",
 			"casting_time": "3秒",
 			"duration": "1時間",
@@ -7601,7 +7601,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7617,7 +7617,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7839,7 +7839,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7855,7 +7855,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7983,7 +7983,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -7999,7 +7999,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -8179,7 +8179,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -8195,7 +8195,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -8538,7 +8538,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -8554,7 +8554,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -8649,7 +8649,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -8665,7 +8665,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -8693,7 +8693,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "4/ガロン",
+			"casting_cost": "1.1/L",
 			"maintenance_cost": "-",
 			"casting_time": "2秒",
 			"duration": "永久",
@@ -8815,7 +8815,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -8831,7 +8831,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9044,7 +9044,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9060,7 +9060,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9187,7 +9187,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9203,7 +9203,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9299,7 +9299,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1 x TL x ポンド",
+			"casting_cost": "2.2 x TL x kg",
 			"maintenance_cost": "-",
 			"casting_time": "30秒",
 			"duration": "永久",
@@ -9436,7 +9436,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/ガロン",
+			"casting_cost": "0.53/L",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "永久",
@@ -9506,7 +9506,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9522,7 +9522,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9552,7 +9552,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/5 ポンド",
+			"casting_cost": "2/2.3kg",
 			"maintenance_cost": "-",
 			"casting_time": "1秒/コスト",
 			"duration": "誰かに触れている間",
@@ -9596,7 +9596,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9612,7 +9612,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9673,7 +9673,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9689,7 +9689,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9759,7 +9759,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9775,7 +9775,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -9935,7 +9935,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/ガロン",
+			"casting_cost": "0.53/L",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "永久",
@@ -9992,7 +9992,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10008,7 +10008,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10264,7 +10264,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10280,7 +10280,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10328,7 +10328,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10344,7 +10344,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10387,7 +10387,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "250/ポンド#",
+			"casting_cost": "550/kg#",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -10439,7 +10439,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "1000/ポンド#",
+			"casting_cost": "2200/kg#",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -10635,7 +10635,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -10651,7 +10651,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -10730,7 +10730,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -10799,7 +10799,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -10815,7 +10815,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11058,7 +11058,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11074,7 +11074,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11252,7 +11252,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11268,7 +11268,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11342,7 +11342,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11358,7 +11358,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11479,7 +11479,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -11495,7 +11495,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -11700,7 +11700,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -11716,7 +11716,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -12039,7 +12039,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -12055,7 +12055,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -12100,7 +12100,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/クォート",
+			"casting_cost": "1.1/L",
 			"maintenance_cost": "-",
 			"casting_time": "10秒",
 			"duration": "永久",
@@ -12173,7 +12173,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -12189,7 +12189,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -12205,7 +12205,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -13176,7 +13176,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "象徴描画 (Symbol Drawing)"
+							"qualifier": "魔法シンボル (Symbol Drawing)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -13218,7 +13218,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -13234,7 +13234,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -13335,7 +13335,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -13351,7 +13351,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -13600,7 +13600,7 @@
 						"has": true,
 						"qualifier": {
 							"compare": "is",
-							"qualifier": "嘘看破 (Truthsayer)"
+							"qualifier": "嘘発見 (Truthsayer)"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -13862,7 +13862,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "3/5 ポンド",
+			"casting_cost": "3/2.3kg",
 			"maintenance_cost": "-",
 			"casting_time": "1秒/コスト",
 			"duration": "誰かに触れている間",
@@ -14038,7 +14038,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14054,7 +14054,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14117,7 +14117,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14133,7 +14133,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14149,7 +14149,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14207,7 +14207,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/10 ヤード#",
+			"casting_cost": "2/9.1m#",
 			"maintenance_cost": "同",
 			"casting_time": "1秒",
 			"duration": "30秒",
@@ -14264,7 +14264,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14280,7 +14280,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14356,7 +14356,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14372,7 +14372,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14388,7 +14388,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14476,7 +14476,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14492,7 +14492,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14540,7 +14540,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14556,7 +14556,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14705,7 +14705,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14721,7 +14721,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14808,7 +14808,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14824,7 +14824,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14867,7 +14867,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "同",
 			"casting_time": "3秒",
 			"duration": "1時間",
@@ -14925,7 +14925,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -14941,7 +14941,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15175,7 +15175,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15191,7 +15191,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15265,7 +15265,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15281,7 +15281,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15311,7 +15311,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "8/ガロン",
+			"casting_cost": "2.1/L",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "永久",
@@ -15454,7 +15454,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "立方ヤード毎に8",
+			"casting_cost": "10/m³",
 			"maintenance_cost": "-",
 			"casting_time": "30秒",
 			"duration": "永久",
@@ -15599,7 +15599,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド の燃料",
+			"casting_cost": "2.2/kg の燃料",
 			"maintenance_cost": "-",
 			"casting_time": "10秒",
 			"duration": "永久",
@@ -15639,7 +15639,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "3/ガロン",
+			"casting_cost": "0.79/L",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "永久",
@@ -15678,7 +15678,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "立方ヤード毎に8",
+			"casting_cost": "10/m³",
 			"maintenance_cost": "-",
 			"casting_time": "30秒",
 			"duration": "永久",
@@ -15735,7 +15735,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15751,7 +15751,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15858,7 +15858,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -15874,7 +15874,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16043,7 +16043,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16059,7 +16059,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16145,7 +16145,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -16218,7 +16218,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -16246,7 +16246,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "同",
 			"casting_time": "3秒",
 			"duration": "1時間",
@@ -16277,7 +16277,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16293,7 +16293,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16420,7 +16420,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16436,7 +16436,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16638,7 +16638,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -16654,7 +16654,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -16717,7 +16717,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "聾 (Deafness)"
+							"qualifier": "聴覚障害 (Deafness)"
 						}
 					},
 					{
@@ -16729,7 +16729,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16745,7 +16745,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16835,7 +16835,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16851,7 +16851,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -16867,7 +16867,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17077,7 +17077,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "霊への共感 (Spirit Empathy)"
+							"qualifier": "精霊共感 (Spirit Empathy)"
 						}
 					},
 					{
@@ -17089,7 +17089,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17105,7 +17105,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17121,7 +17121,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17164,7 +17164,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -17180,7 +17180,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -17370,7 +17370,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17386,7 +17386,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17446,7 +17446,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -17569,7 +17569,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -17616,7 +17616,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17632,7 +17632,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17747,7 +17747,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17763,7 +17763,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17878,7 +17878,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -17894,7 +17894,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18008,7 +18008,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18024,7 +18024,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18067,7 +18067,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/平方フィート の表面",
+			"casting_cost": "11/m² の表面",
 			"maintenance_cost": "半",
 			"casting_time": "5秒",
 			"duration": "10分",
@@ -18089,7 +18089,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -18105,7 +18105,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -18248,7 +18248,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18264,7 +18264,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18347,7 +18347,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18363,7 +18363,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18537,7 +18537,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -18553,7 +18553,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -19078,7 +19078,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -19094,7 +19094,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -19221,7 +19221,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "250/ポンド #",
+			"casting_cost": "550/kg #",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -19766,7 +19766,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "150/ポンド",
+			"casting_cost": "330/kg",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -19902,7 +19902,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -19918,7 +19918,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -19980,7 +19980,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -19996,7 +19996,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20066,7 +20066,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20082,7 +20082,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20130,7 +20130,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20146,7 +20146,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20242,7 +20242,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20258,7 +20258,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20372,7 +20372,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20388,7 +20388,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20446,7 +20446,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20462,7 +20462,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20711,7 +20711,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20727,7 +20727,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -20920,7 +20920,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "盲目 (Blindness)"
+							"qualifier": "視覚障害 (Blindness)"
 						}
 					},
 					{
@@ -21030,7 +21030,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21046,7 +21046,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21284,7 +21284,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "同",
 			"casting_time": "10秒",
 			"duration": "1時間",
@@ -21390,7 +21390,7 @@
 						"has": true,
 						"qualifier": {
 							"compare": "is",
-							"qualifier": "嘘看破 (Truthsayer)"
+							"qualifier": "嘘発見 (Truthsayer)"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -21601,7 +21601,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21617,7 +21617,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21730,7 +21730,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21746,7 +21746,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21797,7 +21797,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21813,7 +21813,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -21829,7 +21829,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22021,7 +22021,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -22131,7 +22131,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -22177,7 +22177,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22193,7 +22193,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22253,7 +22253,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -22339,7 +22339,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22355,7 +22355,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22410,7 +22410,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -22780,7 +22780,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22796,7 +22796,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22812,7 +22812,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -22882,7 +22882,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "20/ポンド",
+			"casting_cost": "44/kg",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -23275,7 +23275,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23291,7 +23291,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23352,7 +23352,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23368,7 +23368,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23429,7 +23429,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23445,7 +23445,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23978,7 +23978,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -23994,7 +23994,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24213,7 +24213,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24229,7 +24229,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24315,7 +24315,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24331,7 +24331,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24453,7 +24453,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24469,7 +24469,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24589,7 +24589,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24605,7 +24605,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24692,7 +24692,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24708,7 +24708,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24796,7 +24796,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24812,7 +24812,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24882,7 +24882,7 @@
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
 			"resist": "体力か意志力",
-			"casting_cost": "80 ポンド毎に1",
+			"casting_cost": "36kg毎に1",
 			"maintenance_cost": "半",
 			"casting_time": "2秒",
 			"duration": "1分",
@@ -24980,7 +24980,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -24996,7 +24996,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25012,7 +25012,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25126,7 +25126,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -25304,7 +25304,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25320,7 +25320,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25336,7 +25336,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25383,7 +25383,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -25565,7 +25565,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -25614,7 +25614,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25630,7 +25630,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25646,7 +25646,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -25691,7 +25691,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2 ヤード毎に1",
+			"casting_cost": "1.8m毎に1",
 			"maintenance_cost": "同",
 			"casting_time": "2秒",
 			"duration": "10秒",
@@ -25740,7 +25740,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "鎖術 (Kusari)"
+								"qualifier": "鎖 (Kusari)"
 							},
 							"modifier": -3
 						},
@@ -25748,7 +25748,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "モノワイヤー・ウィップ (Monowire Whip)"
+								"qualifier": "単分子鞭 (Monowire Whip)"
 							},
 							"modifier": -3
 						}
@@ -25901,7 +25901,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -25917,7 +25917,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -26039,7 +26039,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26055,7 +26055,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26085,7 +26085,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "750/ポンド",
+			"casting_cost": "1700/kg",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -26694,7 +26694,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26710,7 +26710,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26784,7 +26784,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26800,7 +26800,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26927,7 +26927,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -26943,7 +26943,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -27071,7 +27071,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -27087,7 +27087,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -27517,7 +27517,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "-",
 			"casting_time": "10秒",
 			"duration": "永久",
@@ -27899,7 +27899,7 @@
 						"has": true,
 						"qualifier": {
 							"compare": "is",
-							"qualifier": "嘘看破 (Truthsayer)"
+							"qualifier": "嘘発見 (Truthsayer)"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -28047,7 +28047,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -28063,7 +28063,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -28424,7 +28424,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -28593,7 +28593,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -28609,7 +28609,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -28774,7 +28774,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -28790,7 +28790,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -28984,7 +28984,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29000,7 +29000,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29140,7 +29140,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29156,7 +29156,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29363,7 +29363,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29379,7 +29379,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29454,7 +29454,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29470,7 +29470,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29523,7 +29523,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -29573,7 +29573,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29589,7 +29589,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29711,7 +29711,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29727,7 +29727,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -29928,9 +29928,9 @@
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "特殊",
 			"resist": "それを越えようとする試み",
-			"casting_cost": "1/平方フィート",
+			"casting_cost": "11/m²",
 			"maintenance_cost": "-",
-			"casting_time": "1秒/平方フィート",
+			"casting_time": "11秒/m²",
 			"duration": "永久",
 			"prereq_count": 9,
 			"prereqs": {
@@ -29998,7 +29998,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30014,7 +30014,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30116,7 +30116,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30132,7 +30132,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30203,7 +30203,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30219,7 +30219,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30282,7 +30282,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30298,7 +30298,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30370,7 +30370,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30386,7 +30386,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30435,7 +30435,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30451,7 +30451,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30525,7 +30525,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30541,7 +30541,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30629,7 +30629,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30645,7 +30645,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30719,7 +30719,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30735,7 +30735,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30876,7 +30876,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -30892,7 +30892,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31011,7 +31011,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31027,7 +31027,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31116,7 +31116,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31132,7 +31132,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31220,7 +31220,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31236,7 +31236,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31350,7 +31350,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31366,7 +31366,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31428,7 +31428,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31444,7 +31444,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31584,7 +31584,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31600,7 +31600,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31645,7 +31645,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "10 ヤード毎に1",
+			"casting_cost": "9.1m毎に1",
 			"maintenance_cost": "同",
 			"casting_time": "1秒",
 			"duration": "30秒",
@@ -31809,7 +31809,7 @@
 			"id": "pLPefUneAlLnn_MCc",
 			"name": "騒霊 (Poltergeist)",
 			"reference": "M144",
-			"local_notes": "体力15で物体を投げる (B355)。コスト: 10ポンドまでの物は1 (ダメージ1d)、25ポンドまでの物は2 (ダメージ1d+1)。",
+			"local_notes": "体力15で物体を投げる (B355)。コスト: 4.5kgまでの物は1 (ダメージ1d)、11kgまでの物は2 (ダメージ1d+1)。",
 			"tags": [
 				"移動系 (Movement)"
 			],
@@ -31862,7 +31862,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "投擲 (Throwing)"
+								"qualifier": "投げ (Throwing)"
 							}
 						}
 					],
@@ -31905,7 +31905,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -31921,7 +31921,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -32285,7 +32285,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/ポンド",
+			"casting_cost": "4.4/kg",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1週間",
@@ -32325,7 +32325,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "4/ポンド の燃料",
+			"casting_cost": "8.8/kg の燃料",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1週間",
@@ -32605,7 +32605,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -32621,7 +32621,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -32751,7 +32751,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "永久",
@@ -32791,7 +32791,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "ポンド の材料毎に1/2",
+			"casting_cost": "1.1/kg の材料",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "永久",
@@ -32844,9 +32844,9 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "特殊",
-			"casting_cost": "1/ガロン",
+			"casting_cost": "0.26/L",
 			"maintenance_cost": "-",
-			"casting_time": "5-10/ガロン #",
+			"casting_time": "1.3-2.6/L #",
 			"duration": "永久",
 			"prereq_count": 1,
 			"prereqs": {
@@ -32901,7 +32901,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -32917,7 +32917,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33012,7 +33012,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "魔化",
-			"casting_cost": "300/ポンド #",
+			"casting_cost": "660/kg #",
 			"maintenance_cost": "-",
 			"casting_time": "-",
 			"duration": "永久",
@@ -33218,7 +33218,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33234,7 +33234,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33322,7 +33322,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33338,7 +33338,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33439,7 +33439,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33455,7 +33455,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33499,7 +33499,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "範囲",
-			"casting_cost": "10 ヤード毎に1",
+			"casting_cost": "9.1m毎に1",
 			"maintenance_cost": "同",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -33543,7 +33543,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33559,7 +33559,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33607,7 +33607,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33623,7 +33623,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33732,7 +33732,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33748,7 +33748,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33764,7 +33764,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33945,7 +33945,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33961,7 +33961,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -33977,7 +33977,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34054,7 +34054,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34070,7 +34070,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34086,7 +34086,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34134,7 +34134,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34150,7 +34150,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34224,7 +34224,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34240,7 +34240,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34486,7 +34486,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34502,7 +34502,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34545,9 +34545,9 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/10 ポンド",
+			"casting_cost": "1/4.5kg",
 			"maintenance_cost": "半",
-			"casting_time": "4秒/10 ポンド",
+			"casting_time": "4秒/4.5kg",
 			"duration": "10分",
 			"prereq_count": 8,
 			"prereqs": {
@@ -34628,7 +34628,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -34644,7 +34644,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35045,7 +35045,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35061,7 +35061,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35210,9 +35210,9 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/5 ポンド",
+			"casting_cost": "2/2.3kg",
 			"maintenance_cost": "-",
-			"casting_time": "1秒/ポンド",
+			"casting_time": "2.2秒/kg",
 			"duration": "永久",
 			"prereq_count": 9,
 			"prereqs": {
@@ -35241,7 +35241,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35257,7 +35257,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35330,7 +35330,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35346,7 +35346,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35764,7 +35764,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -35780,7 +35780,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -36083,7 +36083,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -36099,7 +36099,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37224,7 +37224,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37240,7 +37240,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37342,7 +37342,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37358,7 +37358,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37426,7 +37426,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -37497,9 +37497,9 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "2/ポンド",
+			"casting_cost": "4.4/kg",
 			"maintenance_cost": "同",
-			"casting_time": "5秒/ポンド",
+			"casting_time": "11秒/kg",
 			"duration": "1分",
 			"prereq_count": 8,
 			"prereqs": {
@@ -37541,7 +37541,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37557,7 +37557,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37681,7 +37681,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -37783,7 +37783,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37799,7 +37799,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -37815,7 +37815,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38034,7 +38034,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38050,7 +38050,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38164,7 +38164,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38180,7 +38180,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38228,7 +38228,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38244,7 +38244,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38650,7 +38650,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38666,7 +38666,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38963,7 +38963,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -38979,7 +38979,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39258,7 +39258,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -39274,7 +39274,7 @@
 										"has": true,
 										"name": {
 											"compare": "is",
-											"qualifier": "魔力 (Magery)"
+											"qualifier": "魔法の素質 (Magery)"
 										},
 										"level": {
 											"compare": "at_least",
@@ -39351,7 +39351,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39367,7 +39367,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39540,7 +39540,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "25 立方ヤード毎に1",
+			"casting_cost": "19m³毎に1",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -39658,7 +39658,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "立方ヤード (柔らかい金属は4)毎に6",
+			"casting_cost": "7.8/m³ (柔らかい金属は5.2)",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -39708,7 +39708,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39724,7 +39724,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39844,7 +39844,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39860,7 +39860,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39948,7 +39948,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -39964,7 +39964,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40025,7 +40025,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40041,7 +40041,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40229,7 +40229,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40245,7 +40245,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40353,7 +40353,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -40369,7 +40369,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -40443,7 +40443,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -40499,7 +40499,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40515,7 +40515,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40558,7 +40558,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "同",
 			"casting_time": "3秒",
 			"duration": "1時間",
@@ -40616,7 +40616,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40632,7 +40632,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40881,7 +40881,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -40897,7 +40897,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41117,7 +41117,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41133,7 +41133,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41189,7 +41189,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "50 ポンド毎に1",
+			"casting_cost": "23kg毎に1",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -41299,7 +41299,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41315,7 +41315,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41395,7 +41395,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41411,7 +41411,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41464,7 +41464,7 @@
 						"has": false,
 						"name": {
 							"compare": "is",
-							"qualifier": "盲目 (Blindness)"
+							"qualifier": "視覚障害 (Blindness)"
 						}
 					},
 					{
@@ -41693,7 +41693,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -41883,7 +41883,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41899,7 +41899,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -41987,7 +41987,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42003,7 +42003,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42120,7 +42120,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -42161,7 +42161,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "鋭敏な聴覚 (Acute Hearing)"
+							"qualifier": "鋭敏聴覚 (Acute Hearing)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -42270,7 +42270,7 @@
 			"spell_class": "範囲",
 			"casting_cost": "2/4/6",
 			"maintenance_cost": "半",
-			"casting_time": "秒=半径(ヤード)",
+			"casting_time": "秒数=半径(m)÷0.91",
 			"duration": "1分",
 			"prereq_count": 7,
 			"prereqs": {
@@ -42602,7 +42602,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42618,7 +42618,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42701,7 +42701,7 @@
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
 			"resist": "それを通して唱えられる呪文",
-			"casting_cost": "2/1 ヤード 壁",
+			"casting_cost": "2/0.91m 壁",
 			"maintenance_cost": "同",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -42780,7 +42780,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "射撃; 特殊",
-			"casting_cost": "5 yd 本; 最大100ヤード毎に1",
+			"casting_cost": "4.6m毎に1 (最大91m)",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -42798,7 +42798,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42814,7 +42814,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42859,7 +42859,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -42905,7 +42905,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42921,7 +42921,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -42981,7 +42981,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -43066,7 +43066,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43082,7 +43082,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43221,7 +43221,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43237,7 +43237,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43285,7 +43285,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43301,7 +43301,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43401,7 +43401,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43417,7 +43417,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43467,7 +43467,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43483,7 +43483,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43623,7 +43623,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43639,7 +43639,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43739,7 +43739,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43755,7 +43755,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43933,7 +43933,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -43980,7 +43980,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -43996,7 +43996,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44079,9 +44079,9 @@
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
 			"resist": "特殊",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "半",
-			"casting_time": "2秒/ポンド",
+			"casting_time": "4.4秒/kg",
 			"duration": "10分",
 			"prereq_count": 9,
 			"prereqs": {
@@ -44161,7 +44161,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -44259,7 +44259,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44275,7 +44275,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44525,7 +44525,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44541,7 +44541,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44712,7 +44712,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44728,7 +44728,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44779,7 +44779,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44795,7 +44795,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -44811,7 +44811,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45247,7 +45247,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45263,7 +45263,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45311,7 +45311,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45327,7 +45327,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45467,7 +45467,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45483,7 +45483,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45531,7 +45531,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45547,7 +45547,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45745,7 +45745,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45761,7 +45761,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45892,7 +45892,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45908,7 +45908,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -45994,7 +45994,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -46040,7 +46040,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46056,7 +46056,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46140,7 +46140,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46156,7 +46156,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46262,7 +46262,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46278,7 +46278,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46436,7 +46436,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46452,7 +46452,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46514,7 +46514,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46530,7 +46530,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46850,7 +46850,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -46866,7 +46866,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47021,7 +47021,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47037,7 +47037,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47053,7 +47053,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47432,7 +47432,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47448,7 +47448,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47464,7 +47464,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47550,7 +47550,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -47716,7 +47716,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47732,7 +47732,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47806,7 +47806,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -47822,7 +47822,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -48022,7 +48022,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -48271,7 +48271,7 @@
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
 			"resist": "特殊",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "同",
 			"casting_time": "コスト=秒",
 			"duration": "1時間",
@@ -48315,7 +48315,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -48331,7 +48331,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -48433,7 +48433,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -48449,7 +48449,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -48559,7 +48559,7 @@
 		},
 		{
 			"id": "pv7Avpte82Y8uE8st",
-			"name": "嘘看破 (Truthsayer)",
+			"name": "嘘発見 (Truthsayer)",
 			"reference": "M45",
 			"tags": [
 				"情報伝達系 (Communication & Empathy)"
@@ -48892,7 +48892,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -48908,7 +48908,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -49075,7 +49075,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -49091,7 +49091,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -49451,7 +49451,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -49467,7 +49467,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -49707,7 +49707,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "50 ポンド毎に1",
+			"casting_cost": "23kg毎に1",
 			"maintenance_cost": "半",
 			"casting_time": "1秒",
 			"duration": "1分",
@@ -49760,7 +49760,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -49776,7 +49776,7 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "魔力 (Magery)"
+							"qualifier": "魔法の素質 (Magery)"
 						},
 						"level": {
 							"compare": "at_least",
@@ -49981,7 +49981,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "生来の攻撃 (Innate Attack)"
+								"qualifier": "特殊攻撃 (Innate Attack)"
 							},
 							"specialization": {
 								"compare": "is",
@@ -50010,7 +50010,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "通常",
-			"casting_cost": "ガロン#毎に4",
+			"casting_cost": "1.1/L#",
 			"maintenance_cost": "-",
 			"casting_time": "10秒",
 			"duration": "永久",
@@ -50284,7 +50284,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -50300,7 +50300,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -50388,7 +50388,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -50404,7 +50404,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -50726,7 +50726,7 @@
 			],
 			"power_source": "秘術 (Arcane)",
 			"spell_class": "射撃",
-			"casting_cost": "1/ポンド",
+			"casting_cost": "2.2/kg",
 			"maintenance_cost": "-",
 			"casting_time": "1秒",
 			"duration": "一瞬",
@@ -50768,7 +50768,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "投擲 (Throwing)"
+								"qualifier": "投げ (Throwing)"
 							}
 						}
 					],
@@ -50898,7 +50898,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -50914,7 +50914,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -50969,7 +50969,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "喧嘩 (Brawling)"
+								"qualifier": "格闘 (Brawling)"
 							}
 						},
 						{
@@ -51392,7 +51392,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -51408,7 +51408,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -51465,7 +51465,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",
@@ -51481,7 +51481,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "魔力 (Magery)"
+									"qualifier": "魔法の素質 (Magery)"
 								},
 								"level": {
 									"compare": "at_least",

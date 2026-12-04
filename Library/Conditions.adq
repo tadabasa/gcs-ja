@@ -1,0 +1,528 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "TqoQCfezTPkq7OVRZ",
+			"name": "行動不能の状態 (Incapacitating Conditions)",
+			"reference": "B428",
+			"children": [
+				{
+					"id": "tWUGFGUUvPk9nMJaJ",
+					"name": "激痛 (Agony)",
+					"reference": "B428",
+					"local_notes": "<script>entity.hasTrait(\"痛みに強い (High Pain Threshold)\") ? \"DX・IQ・技能・自制判定に-3。\" : \"うめくか叫ぶ以外は何もできない。立っているか座っていれば倒れる。\"</script> 激痛が続く間、1分ごと (端数を含む) にFPを<script>entity.hasTrait(\"痛みに弱い (Low Pain Threshold)\") ? 2 : 1</script>失う。回復した後、痛みの再開を信じられる形でちらつかせられる者は、あなたに対する尋問と脅迫の技能判定に+<script>entity.hasTrait(\"痛みに弱い (Low Pain Threshold)\") ? 6 : 3</script>を得る。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tTcK-3Q0GYFnuWsdh",
+					"name": "窒息 (Choking)",
+					"reference": "B428",
+					"local_notes": "息も話もできない。落とす以外は何もできない。窒息が続く間、窒息の影響を受ける (B436)。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tXmu7pVKrIIZsCuyy",
+					"name": "朦朧 (Daze)",
+					"reference": "B428",
+					"local_notes": "何もできない。殴られる、叩かれる、揺さぶられると、次の手番に回復する。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tlXgjXn1FKFppQxDi",
+					"name": "恍惚 (Ecstasy)",
+					"reference": "B428",
+					"local_notes": "圧倒的な快感で行動不能になる。うめくか叫ぶ以外は何もできない。立っているか座っていれば倒れる。恍惚が続く間、1分ごと (端数を含む) にFPを1失う。回復した後、快感の続きを申し出る者は、あらゆる影響判定に+3を得る。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tuKdzqyHvUWmQl4OJ",
+					"name": "幻覚 (Hallucinating)",
+					"reference": "B429",
+					"local_notes": "行動するには意志力判定が必要。成功すると、2d秒間方向感覚を失い、必要な判定に-2を受ける。失敗すると、1d分間幻覚を見て、必要な判定に-5を受ける。クリティカル失敗では、3d分間取り乱す — B429参照。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tXJE5KJAerKT_U1Du",
+					"name": "麻痺 (Paralysis)",
+					"reference": "B429",
+					"local_notes": "随意筋を動かせず、バランスの取れた姿勢でなければ倒れる。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "t3IsOiqOHB8Tay9ie",
+					"name": "嘔吐 (Retching)",
+					"reference": "B429",
+					"local_notes": "「集中」の戦闘行動を要する行動には自動的に失敗する。嘔吐が終わるとFPを1失う。最近の食事や経口薬の恩恵を受けられない。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "per",
+							"amount": -5
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -5
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -5
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tlFaRyXUYuIdVW2ej",
+					"name": "発作 (Seizure)",
+					"reference": "B429",
+					"local_notes": "立っていれば倒れ、はっきり話すことも考えることもできない。何もできない。発作が終わるとFPを1d失う。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -4
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "T8oJGt5dq1ZUj4cyG",
+			"name": "不快な状態 (Irritating Conditions)",
+			"reference": "B428",
+			"children": [
+				{
+					"id": "t6XkkkHnWhcXqUT09",
+					"name": "咳 (Coughing)",
+					"reference": "B428",
+					"local_notes": "「忍び」を使えない",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -3
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tMdvfUXHGYcOg1_8u",
+					"name": "眠気 (Drowsy)",
+					"reference": "B428",
+					"local_notes": "行動しない状態で2時間経つごとに、眠りに落ちないよう意志力判定を行う",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -2
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -2
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "自制判定に",
+							"amount": -2
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tfVSkDm_P3qlsMg4r",
+					"name": "酩酊 (Drunk)",
+					"reference": "B428",
+					"local_notes": "<script>\\nif (entity.hasTrait(\"内気 (極度) (Crippling Shyness)\")) {\\n    \"極度の内気が軽度の内気になる — 酔っている間は、それを手動で無効にし、シートに軽度の内気を追加すること \"\\n} else if (entity.hasTrait(\"内気 (重度) (Severe Shyness)\")) {\\n    \"重度の内気がなくなる — 酔っている間は、手動で無効にすること\"\\n} else if (entity.hasTrait(\"内気 (軽度) (Mild Shyness)\")) {\\n    \"軽度の内気がなくなる — 酔っている間は、手動で無効にすること\"\\n} else {\\n    \"\"\\n}\\n</script>",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -2
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -2
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "臆病に抵抗する判定を除く自制判定に",
+							"amount": -4
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tUlyQ3H9k_j4rIImP",
+					"name": "多幸感 (Euphoria)",
+					"reference": "B428",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"amount": -3
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -3
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -3
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "自制判定に",
+							"amount": -3
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "ta82fnW1eQtF9R6kA",
+					"name": "軽い痛み (Mild Pain)",
+					"reference": "B428",
+					"local_notes": "<script>\\nif (entity.hasTrait(\"痛みに強い (High Pain Threshold)\")) {\\n    \"痛みに強いので、この影響を無視できる\";\\n} else {\\n    let penalty = -1;\\n    if (entity.hasTrait(\"痛みに弱い (Low Pain Threshold)\")) {\\n        penalty *= 2;\\n    }\\n    `${penalty} すべてのDX・IQ・技能・自制判定に`;\\n}\\n</script>",
+					"tags": [
+						"Condition"
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tMU0D5jPQ__aYiCy4",
+					"name": "中程度の痛み (Moderate Pain)",
+					"reference": "B428",
+					"local_notes": "<script>entity.hasTrait(\"痛みに強い (High Pain Threshold)\") ? -1 : (entity.hasTrait(\"痛みに弱い (Low Pain Threshold)\") ? -4 : -2)</script> すべてのDX・IQ・技能・自制判定に",
+					"tags": [
+						"Condition"
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tTJFogEi7XCsUGImp",
+					"name": "吐き気 (Nauseated)",
+					"reference": "B428",
+					"local_notes": "食事の後、悪臭にさらされたとき、恐怖判定に失敗したとき、朦朧としたとき、および無重力や乗り物酔いの起きうる状況では1時間ごとに、HT判定を行う。直近1時間に濃い食事をとっていれば-2、吐き気止めの薬を使えば+2。失敗すると (25-HT) 秒間嘔吐する — 嘔吐として扱う。",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "parry",
+							"amount": -1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "block",
+							"amount": -1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "dodge",
+							"amount": -1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"amount": -2
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "to all attribute rolls",
+							"amount": -2
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tnI32PnmSKr6Q1A46",
+					"name": "激しい痛み (Severe Pain)",
+					"reference": "B428",
+					"local_notes": "<script>entity.hasTrait(\"痛みに強い (High Pain Threshold)\") ? -2 : (entity.hasTrait(\"痛みに弱い (Low Pain Threshold)\") ? -8 : -4)</script> すべてのDX・IQ・技能・自制判定に",
+					"tags": [
+						"Condition"
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tP7JTIGz0bagc7hdD",
+					"name": "くしゃみ (Sneezing)",
+					"reference": "B428",
+					"local_notes": "「忍び」を使えない",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -3
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "ts4XQOviPMf6aqcsb",
+					"name": "大激痛 (Terrible Pain)",
+					"reference": "B428",
+					"local_notes": "<script>entity.hasTrait(\"痛みに強い (High Pain Threshold)\") ? -3 : (entity.hasTrait(\"痛みに弱い (Low Pain Threshold)\") ? -12 : -6)</script> すべてのDX・IQ・技能・自制判定に",
+					"tags": [
+						"Condition"
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tXuQDVZLskKVtKnwU",
+					"name": "ほろ酔い (Tipsy)",
+					"reference": "B428",
+					"local_notes": "<script>\\nif (entity.hasTrait(\"内気 (極度) (Crippling Shyness)\")) {\\n    \"極度の内気が重度の内気になる — 酔いが続く間は、それを手動で無効にし、シートに重度の内気を追加すること \"\\n} else if (entity.hasTrait(\"内気 (重度) (Severe Shyness)\")) {\\n    \"重度の内気が軽度の内気になる — 酔いが続く間は、それを手動で無効にし、シートに軽度の内気を追加すること \"\\n} else if (entity.hasTrait(\"内気 (軽度) (Mild Shyness)\")) {\\n    \"軽度の内気がなくなる — 酔っている間は、手動で無効にすること\"\\n} else {\\n    \"\"\\n}\\n</script>",
+					"tags": [
+						"Condition"
+					],
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"attribute": "dx",
+							"amount": -1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": -1
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "臆病に抵抗する判定を除く自制判定に",
+							"amount": -2
+						}
+					],
+					"calc": {
+						"points": 0
+					}
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		}
+	]
+}
